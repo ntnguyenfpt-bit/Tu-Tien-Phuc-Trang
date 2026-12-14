@@ -4,6 +4,7 @@
 *.csv -text whitespace=cr-at-eol
 *.txt -text whitespace=cr-at-eol
 *.png binary
+*.pdf binary
 *.jpg binary
 *.webp binary
 *.gif binary

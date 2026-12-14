@@ -3,6 +3,8 @@ HỌA PHỔ TU TIÊN
 
 Mở index.html bằng Chrome hoặc Edge. Giữ tệp Khung-hinh.js và các thư mục 00 đến 08 ở vị trí ban đầu. Thư viện dùng được khi không có mạng. Chỉ cần mạng khi chuyển đến các trang nguồn.
 
+Mở thư mục Xem-nhanh để xem bảng 25 mẫu và sổ tra PDF có mục lục tương tác. Trong PDF, bấm vào hình hoặc số nguồn để đến trang gốc. Gõ mã mẫu trong index.html để phát các hiệu ứng.
+
 ĐỌC NHANH
 • Theo cảnh có 24 gợi ý. Bấm từng hình để xem ghi chú và các góc khác. Ô tìm kiếm ở đây tra cả thư viện theo mã, tên tiếng Việt có dấu hoặc không dấu, tên gốc tiếng Trung và chi tiết tạo hình.
 • Trong một kho, bấm Tìm cả kho để mở rộng kết quả. Các nút hàng trên lọc theo nhóm. Trong thẻ ảnh có đường dẫn đến trang gốc.

@@ -2,6 +2,10 @@
 
 **651 mẫu · 813 ảnh tham khảo · 24 gợi ý phối cảnh**
 
+[Xem nhanh 25 mẫu](Xem-nhanh/Xem-truoc.png) · [Sổ tra 369 mẫu mới cho điện thoại, PDF 64 trang](Xem-nhanh/So-tra-369-mau.pdf)
+
+Trong sổ tra, chạm vào tên nhóm ở mục lục để nhảy tới phần cần xem. Người phàm bắt đầu ở trang 2, bối cảnh ở trang 13, pháp thuật ở trang 27, vật phẩm ở trang 44 và tóc ở trang 61. Mỗi ảnh động có một khung đại diện. Gõ mã mẫu vào thư viện HTML để xem chuyển động.
+
 Mở **index.html** trên máy để tra theo nhân vật, bối cảnh, pháp thuật hoặc vật phẩm. Trang **Theo cảnh** đặt mỗi địa điểm cạnh bốn mẫu có thể dùng chung. Gõ không dấu, mã mẫu hoặc tên gốc tiếng Trung để tìm trong toàn bộ thư viện.
 
 | Bến sông | Người chèo đò | Thuyền mui nan |
