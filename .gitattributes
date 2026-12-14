@@ -1,8 +1,10 @@
 .gitattributes text eol=lf
 *.md text eol=lf
 *.html text eol=lf
-*.csv -text
-*.txt -text
+*.csv -text whitespace=cr-at-eol
+*.txt -text whitespace=cr-at-eol
 *.png binary
 *.jpg binary
 *.webp binary
+*.gif binary
+/Khung-hinh.js text eol=lf -diff linguist-generated=true

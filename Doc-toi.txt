@@ -1,7 +1,31 @@
-﻿HỌA PHỔ TU TIÊN
-Phục trang, mặt nạ và linh thú
+HỌA PHỔ TU TIÊN
+651 mẫu • 813 ảnh tham khảo • 2 hình đối chiếu
 
-Mở index.html bằng Chrome hoặc Edge. Thư viện chạy ngoại tuyến. Chỉ các nút đến trang nguồn và các liên kết tìm thêm mới cần mạng.
+Mở index.html bằng Chrome hoặc Edge. Giữ tệp Khung-hinh.js và các thư mục 00 đến 08 ở vị trí ban đầu. Thư viện dùng được khi không có mạng. Chỉ cần mạng khi chuyển đến các trang nguồn.
+
+ĐỌC NHANH
+• Theo cảnh có 24 gợi ý. Bấm từng hình để xem ghi chú và các góc khác. Ô tìm kiếm ở đây tra cả thư viện theo mã, tên tiếng Việt có dấu hoặc không dấu, tên gốc tiếng Trung và chi tiết tạo hình.
+• Trong một kho, bấm Tìm cả kho để mở rộng kết quả. Các nút hàng trên lọc theo nhóm. Trong thẻ ảnh có đường dẫn đến trang gốc.
+• Dùng ← và → để đổi mẫu, Esc để đóng, phím / để tìm. Bấm ảnh để phóng to, dùng 1× để thu về. Một số hiệu ứng có ánh sáng nhấp nháy khi phát.
+• Với các mẫu H, bấm Phát rồi chọn 1×, ½× hoặc ¼×. Kéo thanh trượt hoặc giữ Shift và bấm ←, → để xem từng khung. Ba vật phẩm V003, V022 và V031 cũng có bộ điều khiển này.
+• Chọn So sánh trên hai thẻ, kể cả ở hai kho khác nhau. Chọn Đặt cạnh nhau. Nếu chọn một thẻ, có thể so với ảnh gốc.
+• Mục Gợi ý phối ghép tám bộ trang phục với linh thú. So theo loài cho thấy mười nhóm biến đổi từ thú thường đến đầu đàn hoặc trùm.
+• Bấm trái tim hoặc ghi chú cho truyện. Những gì bạn nhập được giữ trong trình duyệt tại nơi mở tệp. Trước khi đổi máy hoặc chuyển thư mục, vào Đã lưu rồi bấm Xuất danh sách và ghi chú. Tệp xuất là văn bản để đọc riêng.
+
+GỢI Ý TRA CỨU
+D001  Thợ rèn       D007  Thợ mộc       D008  Thợ thêu      D009  Thợ đá
+D003  Lang trung    D006  Tiểu nhị      D015  Bà đỡ         D019  Tiều phu
+C001  Bến đò        C002  Lò rèn        C003  Tủ thuốc      C004  Từ đường
+C005  Nhà nghèo     C006  Lều đất       C022  Chợ rau       C023  Tiệm vải
+C028  Quán trà      C031  Tửu lâu       C051  Phòng đan     C052  Dược viên
+H001  Pháp thân     H002  Thiên thủ     H013  Chu Tước      H017  Song long
+H031  Chưởng ấn     H041  Bát quái      H054  Phù chú       H086  Lôi kiếp
+V001  Ngọc giản     V002  Đan lô        V004  Túi trữ vật   V005  Phi chu
+V009  Linh thảo     V025  La bàn        V047  Dược liệu     V051  Gói thuốc
+K001  Trâm ngọc     K003  Búi đôi       K004  Phát quan     K005  Dải tóc
+Đối chiếu thêm P019, P041, P055, P059, P065, P066, P073 và P088 để xem kiểu trâm và miện trên trang phục tu sĩ.
+
+Mẫu C003 có kệ trữ và cân dược liệu trong hiệu thuốc. Nguồn mô tả nơi này là dược phô. Nếu cần bố cục kho dược, mở góc Sau quầy rồi xem cùng V047 và V051.
 
 Bắt đầu từ hai nhân vật mẫu
 • Bên trái    P001 (giáp vai), P003 (ám vệ), P005 (đai chéo), P007 (mặt nạ đồng) và M001 (mặt nạ vàng trên nền đen).
@@ -9,24 +33,32 @@ Bắt đầu từ hai nhân vật mẫu
 • Bốn mẫu đã nhắc ở lần tìm đầu có mã P002, P010, P012 và P015. Bấm “Bảng 2” nếu có để xem thêm tư thế.
 • Hai ảnh ban đầu được giữ nguyên trong 00-Anh-doi-chieu.
 
-Cách dùng
-• Chọn một bộ sưu tập rồi tìm theo mã, tên tiếng Việt, tên tiếng Trung hoặc chi tiết. Có thể gõ không dấu.
-• Bấm ảnh để xem lớn. Dùng phím trái và phải để đổi mẫu, Esc để đóng. Khi phóng to, cuộn dọc và ngang để xem phần ngoài khung.
-• Chọn “So sánh” trên hai mẫu rồi bấm “Đặt cạnh nhau”. Có thể so giữa hai mục khác nhau, chẳng hạn bộ áo và linh thú đi cùng.
-• Mục “Gợi ý phối” đặt tám bộ trang phục cạnh linh thú để tham khảo màu sắc và họa tiết.
-• Mục “So theo loài” nhóm các mẫu để quan sát những đặc điểm thay đổi từ thú thường đến đầu đàn và trùm. Đây là các cách phối hợp tham khảo cho truyện.
-• Chọn trái tim hoặc ghi chú trong phần xem lớn. Dữ liệu này lưu trong trình duyệt trên máy, gắn với nơi mở tệp. Trong “Đã lưu”, bấm xuất để cất danh sách riêng trước khi đổi trình duyệt, đổi thư mục hoặc xóa dữ liệu duyệt web.
+TỪ KHÓA TIẾNG TRUNG
+沙雕动画 古代平民 人物素材 多视角    Trang phục người phàm ở nhiều góc
+古代市井村民 农家女 店小二 沙雕动画    Người trong trấn, thôn nữ và tiểu nhị
+AN古代人物 铁匠 木匠 石匠 绣娘    Thợ rèn, thợ mộc, thợ đá và thợ thêu
+郎中 产婆 猎户 打更人 古代人物素材    Lang trung, bà đỡ, thợ săn và phu canh
+沙雕动画 古代场景 江边渡口 码头    Bến qua sông và bến tàu
+古代铁匠铺 店铺内 店铺外 正面 背面    Trong và ngoài lò rèn, hướng nhìn ngược
+古代药铺 药柜 药材库 炼丹房 场景    Hiệu thuốc, tủ dược, kho dược và đan phòng
+古代祠堂 正面 侧面 背面 沙雕动画背景    Ba góc từ đường
+古代贫穷室内 茅草屋 农家小院    Nhà nghèo, nhà tranh và sân nông hộ
+AN修仙场景 宗门广场 洞府 秘境 三视角    Tiên môn, động phủ và bí cảnh
+修仙特效 虚影法身 法相天地 金身    Hư ảnh pháp thân, pháp tướng, kim thân
+千手佛 魔佛显化 金龙金佛 沙雕动画特效    Thiên thủ Phật, Ma Phật và kim long
+神兽虚影 雷白虎 冰龙环绕 朱雀火鸟    Linh ảnh hổ, rồng và Chu Tước
+修仙技能特效 阵法 符咒 封印 结界    Trận pháp, phù chú và phong ấn
+AN修仙特效 真气环绕 突破光柱 渡劫    Vận khí, phá cảnh và độ kiếp
+沙雕动画 修仙道具 法器 法宝 飞舟    Pháp khí, pháp bảo và phi chu
+玉简 储物袋 灵石 令牌 修仙道具素材    Ngọc giản, túi trữ vật, linh thạch, lệnh bài
+炼丹炉 丹药瓶 仙草 灵植 法宝素材    Lò đan, bình thuốc, tiên thảo và linh thực vật
+古风Q版 发髻 发冠 发簪 发带 三视图    Búi tóc, phát quan, trâm và dây buộc
+古代发型 双髻 束发 头饰 素材    Búi đôi, buộc tóc và đồ đội đầu
+Trong Từ khóa & nguồn có thể bấm để sao chép.
 
-Nội dung
-01-Trang-phuc                    137 thiết kế, chia thành 8 nhóm màu, tổng cộng 159 bảng hình
-02-Mat-na                         6 bảng, trong đó M002 là bộ 10 mặt nạ
-03-Linh-thu-va-yeu-quai           139 mẫu hoặc bảng hình, trong đó có 26 ảnh động WebP
-Nguon-anh.csv                     304 dòng gồm tên gốc, tên gợi nhớ, đường dẫn và trang nguồn
-
-Để di chuyển thư viện, giữ cả thư mục cùng cấu trúc tệp. Các ảnh được giữ ở định dạng nguồn. Một tệp có thể chứa nhiều tư thế hoặc nhiều sinh vật.
-
-Nguồn hình
+NGUỒN
 99素材网    https://www.99scw.cn/xiuxian/
 QuDonghua   https://www.qudonghua.com/all
+Nguon-anh.csv liệt kê từng hình, giữ tên nguyên bản và địa chỉ trang nguồn. Có 129 ảnh động trong 813 ảnh tham khảo. Một bảng có thể chứa nhiều mẫu hoặc góc nhìn.
 
-Đây là các ảnh xem trước công khai để tham khảo tạo hình. Tên tiếng Việt, vai trò và các nhóm đối chiếu là gợi ý biên soạn cho truyện, không xác nhận cùng xuất hiện trong một phim cụ thể. Bấm “Nguồn” để xem tên và thông tin của từng mẫu. Thư viện không kèm tệp dựng hoạt hình trả phí hoặc giấy phép xuất bản lại hình.
+Hình được tuyển từ hai kho tư liệu hoạt hình theo phong cách chung. Tên gọi, vai trò và cách phối cảnh là gợi ý cho truyện. Chưa có xác nhận tất cả thuộc cùng một phim. Một số ảnh xem trước có kích thước nhỏ. Nếu muốn dùng nguyên hình trong tác phẩm, kiểm tra điều kiện tại trang nguồn. Thư viện không kèm tệp dựng hoạt hình trả phí hoặc giấy phép xuất bản lại hình.
