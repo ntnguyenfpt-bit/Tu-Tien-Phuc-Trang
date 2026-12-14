@@ -1,0 +1,5594 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';img-src 'self' data: file: blob:;connect-src 'none';base-uri 'none';form-action 'none'">
+<title>Họa phổ tu tiên · Phục trang và linh thú</title>
+<style>
+:root{--paper:#f6f4ed;--white:#fffefa;--ink:#162f31;--soft:#5e6d69;--line:#dadbd0;--jade:#19584e;--moss:#e2ebe2;--seal:#a2412e;--gold:#ad8855;--serif:'Times New Roman',serif}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 'Segoe UI',Arial,sans-serif}a{color:var(--jade);text-underline-offset:3px}button,input,select,textarea{color:inherit;font:inherit}button,select,a{cursor:pointer}button{display:inline-flex;align-items:center;justify-content:center;gap:7px;background:none;border:0;border-radius:7px;padding:8px 12px;font-weight:600;font-size:14px;line-height:1.35}button:hover,select:hover{background:#e9e8df}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #a5631d;outline-offset:2px}button[disabled]{opacity:.45;cursor:default}svg{vertical-align:middle;width:19px;height:19px;flex-shrink:0}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.17}h1{font-size:clamp(26px,2.3vw,36px);letter-spacing:-1px}h2{font-size:clamp(25px,2.4vw,35px);letter-spacing:-.6px}h3{font-size:21px}small,.small{font-size:13px;color:var(--soft)}[hidden]{display:none!important}.wrap{width:min(1500px,93.5%);margin:auto}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.muted{color:var(--soft)}.solid{background:var(--jade);color:white}.solid:hover{background:#0f433c}.line{border:1px solid var(--line);background:var(--white)}.has{color:var(--seal)!important}.has svg{fill:currentColor}.mark{display:inline-flex;background:var(--seal);height:47px;width:44px;align-items:center;justify-content:center;border-radius:5px;box-shadow:inset 0 0 0 3px var(--seal),inset 0 0 0 4px #fff8df;color:#fff8df;font:26px var(--serif)}.top{padding:22px 0 19px}.top .row{gap:14px}.brand small{letter-spacing:1.7px;font-weight:600;font-size:11px}.brand h1{margin-bottom:2px}.toptools{gap:6px!important}.strip{position:sticky;top:0;background:#f6f4edf7;z-index:4;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}nav{display:flex;align-items:stretch;gap:clamp(6px,2vw,34px);overflow-x:auto;scrollbar-width:thin}nav button{padding:11px 3px 14px;border-radius:0;font-size:15px;color:var(--soft);white-space:nowrap;line-height:1.3;border-bottom:3px solid transparent}nav button.active{color:var(--jade);border-color:var(--jade)}nav button:hover{background:transparent;color:var(--ink)}nav span{font:12px 'Segoe UI',sans-serif;padding:2px 6px;border-radius:5px;color:#52615a;background:#e8e8de}nav .active span{color:var(--jade);background:#d5e6dc}
+.search{display:flex;gap:8px;align-items:center;flex:1 1 230px;max-width:540px;border:1px solid #cccfc4;background:var(--white);border-radius:8px;padding:0 12px;color:var(--soft)}.search input{background:none;width:100%;border:0;outline:0;color:var(--ink);padding:10px 0;font-size:15px}.search:focus-within{outline:2px solid var(--jade)}.search input:focus-visible{outline:0}.tools{padding:20px 0 10px;display:flex;flex-wrap:wrap;gap:10px}.tools select{max-width:100%;background:var(--white);border:1px solid #cccfc4;padding:7px 27px 7px 12px;border-radius:8px;height:43px}.tools button{font-weight:500}.tools .count{margin-left:auto;align-self:center}.filters{gap:6px;padding:0 0 15px}.chip{border:1px solid var(--line);border-radius:30px;background:var(--white);font-size:13px;font-weight:500;padding:7px 12px}.chip.active,.chip[aria-pressed=true]{background:var(--jade);color:white;border-color:var(--jade)}.dot{width:12px;height:12px;flex-shrink:0;border-radius:100%;border:1px solid #0002;box-shadow:0 0 0 1px #ffffff70}.subhead{margin:2px 0 16px;color:#54635d;font-size:14px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px;align-items:stretch;padding-bottom:30px}.beasts{grid-template-columns:repeat(4,minmax(0,1fr))}.card{display:flex;flex-direction:column;min-width:0;border-radius:11px;overflow:hidden;background:var(--white);border:1px solid var(--line);box-shadow:0 2px 7px #20342d05}.card:hover{border-color:#8eaa9c;box-shadow:0 5px 16px #20342d10}.art{width:100%;background:#efeee7;display:flex;padding:8px 9px;aspect-ratio:1.78;user-select:none;border-radius:0;overflow:hidden;position:relative}.art:hover{background:#e8e8df}.card.T .art,.card.M .art{aspect-ratio:1.41;background:#ebece5;padding:13px}.card.T .art:hover,.card.M .art:hover{background:#e2e6e0}.card.dong .art{background:#101616;padding:0}.art img{width:100%;height:100%;object-fit:contain;display:block;min-height:0;min-width:0;position:absolute;inset:0;padding:inherit}.tag{font:600 11px 'Segoe UI',sans-serif;position:absolute;left:9px;top:8px;color:#f5f5ed;background:#183631d9;padding:4px 7px;border-radius:4px;letter-spacing:.4px}.info{padding:14px 16px;display:flex;flex-direction:column;flex:1}.meta{display:flex;gap:7px;align-items:center;color:#596961;font-size:12px;line-height:1.3}.code{font:600 12px/1.5 Consolas,monospace;letter-spacing:.6px;color:var(--seal)}.title{font:600 20px/1.26 var(--serif);text-align:left;justify-content:flex-start;letter-spacing:-.2px;padding:0;margin:5px 0 8px;width:100%;border-radius:1px}.title:hover{color:var(--jade);text-decoration:underline;text-underline-offset:4px;background:transparent}.info p{font-size:14px;line-height:1.55;color:#455750;margin-bottom:13px}.tail{border-top:1px solid #ebeae3;padding-top:9px;margin-top:auto;display:flex;gap:5px;align-items:center;justify-content:space-between}.tail button{padding:6px 8px;font-size:13px;flex-shrink:0}.tail button.selected{background:var(--moss);color:var(--jade)}.tail .fav{margin-left:auto}.tail a{font-size:13px;color:#4c635a;font-weight:500;text-decoration:none}.tail a:hover{text-decoration:underline}.tail svg{width:17px;height:17px}.tail a svg{width:14px;height:14px}.notehint{color:var(--seal);font-size:12px;margin-left:auto}
+.empty{padding:55px 20px 75px;text-align:center}.empty p{margin:12px auto}.finish{margin-top:15px;padding:24px 0 65px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}.finish button{padding:4px 8px}.dock{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#163b36;color:white;border-radius:12px;box-shadow:0 5px 25px #0a251e3b;display:flex;align-items:center;gap:10px;padding:10px 13px;z-index:6;max-width:96%;width:max-content;font-size:14px}.dock button:hover{background:#31534e}.dock .go{background:#fff8e9;color:var(--jade)}.dock .go:hover{background:#f9ead0}.pinned{display:flex;align-items:center;gap:6px}.pinned button{border:1px solid #829894;padding:4px 7px;font-size:13px}.pinned svg{width:14px;height:14px}.toast{position:fixed;z-index:8;bottom:93px;left:50%;transform:translateX(-50%);background:#18362f;color:#fff;padding:11px 15px;border-radius:7px;box-shadow:0 3px 12px #0002;max-width:94vw;width:max-content}
+dialog{padding:0;background:#fcfbf6;color:var(--ink);border:none;border-radius:14px;box-shadow:0 20px 100px #0004;width:min(1440px,95vw);max-width:96vw;max-height:94dvh;overscroll-behavior:contain}dialog::backdrop{background:#0c1b1cba;backdrop-filter:blur(5px)}body:has(dialog[open]){overflow:hidden}.dt{position:sticky;top:0;z-index:2;border-bottom:1px solid var(--line);background:#fcfbf6;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;gap:8px}.dt button{padding:8px}.dt .row{flex-wrap:nowrap;gap:3px}.dt .caption{font-size:14px}.dt .spacer{background:var(--line);width:1px;height:23px;margin:0 6px}.view{display:grid;grid-template-columns:minmax(0,1fr) clamp(310px,28vw,410px)}.view aside{padding:24px}.view h2{margin:8px 0 15px}.explain{font-size:16px;line-height:1.65}.viewlinks{margin:17px 0}.viewlinks a{display:inline-block;font-size:14px;overflow-wrap:anywhere}.viewlinks a svg{width:14px;height:14px}.viewlinks small{display:block;margin-top:3px}.memo{display:block;margin-top:18px;border-top:1px solid var(--line);padding-top:13px;font-weight:600;font-size:14px}.memo textarea{display:block;width:100%;margin:8px 0 3px;border:1px solid #c6ccc3;border-radius:6px;background:white;min-height:70px;resize:vertical;padding:10px;font-weight:400}.memo small{font-weight:400}.stage{background:#eaeae3;min-width:0;display:flex;flex-direction:column;align-items:stretch;justify-content:center}.canvas{display:grid;align-items:center;position:relative;overflow:auto;height:clamp(360px,65dvh,820px);scrollbar-width:thin;overscroll-behavior:contain;min-width:0;background:inherit}.canvas img{display:block;width:100%;height:100%;min-width:0;min-height:0;position:absolute;inset:0;object-fit:contain;cursor:zoom-in}.canvas.zoom img{width:var(--zoom,200%);height:var(--zoom,200%);cursor:zoom-out}.canvas.shade{background:#223033}.controls{display:flex;gap:6px;align-items:center;justify-content:center;min-height:46px;padding:6px 12px;flex-wrap:wrap;background:#eaeae3}.controls button,.controls a{font-size:13px;padding:6px 10px;border-radius:6px}.controls button.active{color:white;background:var(--jade)}.controls a{font-weight:600;text-decoration:none}.controls a svg{width:15px}.related{padding:13px 18px;border-top:1px solid var(--line);gap:5px;font-size:13px;color:var(--soft)}.related button{font-size:13px;padding:7px 10px}.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line)}.panel{min-width:0;background:var(--white)}.panel .canvas{height:56dvh;min-height:250px}.pcap{padding:16px 20px}.pcap h3{font-size:23px;margin-bottom:7px}.pcap p{font-size:14px;color:var(--soft)}.pcap .row{margin-bottom:7px}.guide{padding:22px 26px 35px}.guide h2{font-size:28px;margin-bottom:12px}.guide h3{margin:24px 0 12px;font-weight:600}.guide p,.guide li{color:#465a54;max-width:950px}.guide ul{margin:8px 0;padding-left:21px}.guide li{margin-bottom:8px}.guide .line{font-size:15px}.guide .key{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-bottom:9px}.guide .key button{max-width:100%;text-align:left;color:var(--jade);border:1px solid #d6dcd2;background:#eef3ed;font-weight:500}.guide .key button:hover{border-color:var(--jade)}.guide .key button svg{width:15px}.guide .key span{font-size:13px}.guidecols{display:grid;grid-template-columns:1fr 1fr;gap:32px}.guidebox{width:min(980px,94vw)}.docase{overflow:hidden;width:100%;border:1px solid var(--line);box-shadow:none;color:var(--ink);background:var(--white);padding:16px;justify-content:flex-start;text-align:left;gap:20px;margin-top:10px}.docase img{width:118px;height:82px;object-fit:contain}.docase span{font-weight:400}.docase strong{display:block;font:600 19px/1.3 var(--serif);margin-bottom:6px}.docase .arrow{margin-left:auto}.tip{border-left:3px solid var(--gold);padding:7px 14px;margin-top:24px;background:#f4f1e8;font-size:14px}
+@media(min-width:1600px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}.beasts{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:1130px){.beasts{grid-template-columns:repeat(3,minmax(0,1fr))}.cards{gap:12px}.info{padding:12px}.title{font-size:18px}.subhead{font-size:13px}.toptools button{font-size:13px}.tail button{padding:6px}.tools .count{font-size:12px}.tools select{padding-right:7px}}
+@media(max-width:940px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.guidecols{grid-template-columns:1fr;gap:0}.top{padding:14px 0}.top .toptools{gap:4px!important}.toptools button{padding:8px}.toptools button svg{width:16px}.view{grid-template-columns:1fr}.view .canvas{height:47dvh;min-height:250px}.panel .canvas{height:40dvh}.view aside{padding:16px}.view h2{margin:5px 0 8px}.memo{margin-top:12px}.tools{gap:6px}.tools .count{margin-left:0}.tools .search{max-width:none}.info p{margin-bottom:10px}.top .brand{width:auto}.top{gap:8px}}
+@media(max-width:680px){.wrap{width:92%}.top{gap:12px}.toptools{width:100%;justify-content:space-between}.toptools button{font-size:12px;gap:5px;padding:7px}.brand small{letter-spacing:1px;font-size:10px}.mark{width:36px;height:40px}.top .brand{gap:10px}.top .toptools{justify-content:flex-start!important}.strip{position:static}nav{gap:15px;flex-wrap:wrap;row-gap:1px}nav button{font-size:14px;padding:8px 1px;gap:4px}nav span{font-size:11px;padding:1px 4px}.tools{padding-top:14px}.tools .search{flex:1 0 100%}.tools select{font-size:14px;flex:1 1 auto;min-width:0;padding:5px;height:38px}.tools .count{margin-left:auto}.chip{font-size:12px;padding:6px 10px}.subhead{margin-bottom:10px}.filters{column-gap:4px;row-gap:6px;padding-bottom:11px}.cards{grid-template-columns:1fr}.beasts{grid-template-columns:repeat(2,minmax(0,1fr))}.beasts .card.T .art{aspect-ratio:1.05;padding:6px}.beasts .card .title{font-size:16px}.beasts .meta{font-size:11px;gap:4px;flex-wrap:wrap}.beasts .card .info p,.beasts .tail .source{display:none}.beasts .card .info{padding:10px}.beasts .tail{gap:0;justify-content:space-around}.beasts .tail .fav{margin-left:0}.beasts .tail button{font-size:12px;padding:6px 4px}.beasts .tail .fav span{display:none}.compare{grid-template-columns:1fr}.compare .canvas{min-height:135px;height:30dvh}.pcap{padding:9px 14px}.pcap .row{margin:0}.pcap h3{font-size:19px;margin:2px 0}.pcap p{display:none}.dt{padding:9px}.dt .caption{font-size:12px}.dt button{padding:7px}.guide{padding:16px}.guide .key{flex-wrap:wrap;gap:3px}.guide .key span{width:100%}.docase{padding:10px;gap:9px}.docase img{width:72px;height:65px}.docase strong{font-size:16px}.docase span{font-size:13px}.dock{gap:6px;padding:8px}.dock .docktext{display:none}.dock button{font-size:12px;padding:8px}.pinned button{font-size:12px;gap:4px}.view .canvas{height:35dvh;min-height:180px}.dt .spacer{margin:0 2px}.controls{padding:6px;gap:3px}.controls button,.controls a{padding:6px}.finish{font-size:12px}.explain{font-size:15px}}
+.sequence{margin:18px 0 26px;border:1px solid var(--line);border-radius:10px;padding:17px 19px 13px;background:#fffefa}.guide .sequence h3{margin:0}.sequence .row{gap:7px}.sequence p{font-size:14px;margin:5px 0 10px}.stagegrid{display:flex;gap:3px;align-items:center;justify-content:center}.stagegrid .phase{min-width:0;width:24%;flex:1 1 auto;display:flex;flex-direction:column;gap:3px;padding:6px 4px}.stagegrid img{object-fit:contain;height:114px;width:100%;max-width:190px}.stagegrid .phase b{font-size:13px;font-weight:600}.stagegrid .phase small{font-size:11px;letter-spacing:.4px}.stagegrid .step{font-size:18px;color:#907745}.stagegrid .phase:hover{background:#eff0e7}.sequence .line{border:0;background:#e5ede5;padding:6px 10px;font-size:13px}.sequence .line:hover{background:#ccdfd3}.sequence .line svg{width:14px;height:14px}.shade .full{color:white}
+@media(max-width:680px){.sequence{padding:10px 9px}.stagegrid{overflow-x:auto;justify-content:start;align-items:start;padding-bottom:6px}.stagegrid .step{align-self:center}.stagegrid .phase{min-width:100px}.stagegrid img{height:84px}.sequence p{font-size:13px}.guide .sequence h3{font-size:20px}.sequence .row{align-items:start}.sequence .line{font-size:12px}.toptools button{text-wrap:nowrap}nav{column-gap:12px}}
+@media(max-width:375px){.toptools button{font-size:11px;padding:8px 6px}.toptools button svg{display:none}nav{column-gap:10px}nav button{font-size:12px}.beasts .meta{font-size:11px}.beasts .tail button{font-size:12px;padding-inline:2px}.beasts .tail svg{width:15px}}
+.ideasbox{width:min(1240px,95vw)}.pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}.pair{display:block;width:100%;background:var(--white);border:1px solid var(--line);overflow:hidden;padding:0;min-width:0;text-align:left}.pair:hover{background:var(--white);border-color:#689386}.pairimgs{display:grid;grid-template-columns:2.1fr 1fr;align-items:center;background:#efeee7;padding:10px;gap:12px}.pairimgs img{width:100%;height:100%;max-height:202px;object-fit:contain;aspect-ratio:1.82;display:block}.pairbody{display:block;padding:13px 16px}.pairbody strong{font:600 21px/1.2 var(--serif)}.pairtext{display:block;font-size:14px;font-weight:400;line-height:1.55;margin-top:6px;color:#41524e}.pairs .code{font-size:12px;font-weight:500}.pairbody .row{gap:5px}.ideasbox .guide{padding-bottom:20px}
+@media(max-width:1040px){.toptools button{padding:8px 10px;font-size:13px}.toptools button svg{width:15px}.toptools button{gap:5px}.top .toptools{gap:4px!important}.pairbody strong{font-size:19px}}
+@media(max-width:810px){.pairs{grid-template-columns:1fr}.pairimgs{gap:7px}}
+@media(max-width:680px){.top .toptools{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:6px!important}.toptools button{padding:7px 6px;font-size:13px}.toptools button svg{display:block}.pairbody{padding:10px 12px}.pairimgs{padding:7px}.pairtext{font-size:13px}.pairs .code{font-size:11px}.dt .caption{font-size:12px}.dt button{font-size:12px}.dt{padding:7px}.dt button svg{width:16px}}
+</style></head>
+<body>
+<header class="wrap row between top"><div class="row brand"><span class="mark" lang="zh" aria-hidden="true">仙</span><div><h1>Họa phổ tu tiên</h1><small>THƯ VIỆN HÌNH THAM KHẢO</small></div></div><div class="row toptools"><button data-do="refs" class="line">Ảnh đối chiếu</button><button data-do="sets" class="line">So theo loài</button><button data-do="ideas" class="line">Gợi ý phối</button><button data-do="guide" class="solid">Từ khóa &amp; nguồn</button></div></header>
+<div class="strip"><nav id="tabs" class="wrap" aria-label="Kho ảnh"></nav></div>
+<main class="wrap">
+<div class="tools"><label class="search" id="searchbox"><input id="search" type="search" aria-label="Tìm trong mục đang mở" placeholder="Tìm theo tên, mã, chi tiết hoặc chữ Trung…"></label><select aria-label="Lọc nhóm" id="select1"></select><select aria-label="Lọc kiểu" id="select2"></select><button id="reset" data-do="reset">Bỏ lọc</button><span class="count small" id="count" aria-live="polite"></span></div>
+<div class="row filters" id="pills"></div><p class="subhead" id="subhead"></p>
+<section class="cards" id="grid" aria-label="Các mẫu"></section>
+<section class="empty" id="empty" hidden><h2 id="emptyTitle">Chưa có mẫu phù hợp</h2><p id="emptyText">Thử tìm ít từ hơn hoặc bỏ một bộ lọc.</p><button class="solid" data-do="reset">Xem tất cả</button></section>
+<footer class="row between finish"><span>Ảnh xem trước từ 99素材网 và QuDonghua. Mỗi ảnh có liên kết đến trang gốc.</span><button data-do="top">Lên đầu trang ↑</button></footer>
+</main>
+<div id="dock" class="dock" hidden></div><div id="toast" class="toast" role="status" hidden></div>
+<dialog id="pop" aria-label="Xem chi tiết"></dialog>
+<script type="application/json" id="library">{
+ "refs": [
+  "00-Anh-doi-chieu/01-Hai-tu-si.png",
+  "00-Anh-doi-chieu/02-Phong-cach-hoat-hinh.png"
+ ],
+ "items": [
+  {
+   "id": "P001",
+   "kind": "P",
+   "name": "Áo đen vai dát vàng",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "L",
+   "desc": "Hai lá vai vểnh lên, viền vàng lặp lại ở cổ tay. Áo trong trắng và tua ngọc tách hai tà đen.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P001-ao-den-vai-dat-vang.webp",
+     "src": "https://www.99scw.cn/renwu/1132.html",
+     "title": "AN修仙人物 修仙13",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P002",
+   "kind": "P",
+   "name": "Đạo bào cổ dựng",
+   "family": "Lam",
+   "role": "Nam",
+   "side": "R",
+   "desc": "Cổ đứng cài ngang, viền tay lượn sóng. Dây son chạy vòng xuống dưới đai, cạnh hai miếng ngọc tròn.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P002-dao-bao-co-dung-01.png",
+     "src": "https://www.99scw.cn/renwu/197714.html",
+     "title": "蓝白道士男（四视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P002-dao-bao-co-dung-02.png",
+     "src": "https://www.99scw.cn/renwu/197538.html",
+     "title": "蓝白道士男",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P003",
+   "kind": "P",
+   "name": "Ám vệ che mặt",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "L",
+   "desc": "Mặt nạ nửa dưới viền vàng. Vảy đen dưới vai, dải đai nhỏ và tà xẻ hợp với dáng di chuyển nhanh.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P003-am-ve-che-mat.png",
+     "src": "https://www.99scw.cn/renwu/197122.html",
+     "title": "蒙面暗卫",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P004",
+   "kind": "P",
+   "name": "Trường bào vân lam",
+   "family": "Lam",
+   "role": "Nam",
+   "side": "R",
+   "desc": "Vai cứng phủ lên tay áo rộng. Màu lam đậm ở thân nhạt dần đến gấu, nơi mây trắng kéo sang lưng.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P004-truong-bao-van-lam-01.png",
+     "src": "https://www.99scw.cn/renwu/198092.html",
+     "title": "蓝衣修仙男（四视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P004-truong-bao-van-lam-02.png",
+     "src": "https://www.99scw.cn/renwu/197593.html",
+     "title": "蓝衣修仙男",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P005",
+   "kind": "P",
+   "name": "Hắc bào đai chéo",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "L",
+   "desc": "Dải trắng vắt lệch qua một vai, cổ áo đen thêu vàng và nhiều tà sáng tối đan xen dưới đai.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P005-hac-bao-dai-cheo.png",
+     "src": "https://www.99scw.cn/renwu/197700.html",
+     "title": "帅气修仙男1（四视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P006",
+   "kind": "P",
+   "name": "Kiếm thánh áo lam",
+   "family": "Lam",
+   "role": "Nam",
+   "side": "R",
+   "desc": "Một tay áo trắng bó gọn, tay kia xòe rộng cùng màu với thân áo. Đường viền vàng mảnh chạy dọc thân áo xanh đậm đến sát ủng.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P006-kiem-thanh-ao-lam.png",
+     "src": "https://www.99scw.cn/renwu/4137.html",
+     "title": "AN人物带万能动作，剑圣",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P007",
+   "kind": "P",
+   "name": "Mặt nạ đồng và vai nhọn",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "L",
+   "desc": "Vệt nhọn ở trán mặt nạ lặp lại trên cả hai vai. Tay áo đen rất rộng, lộ một nét đỏ khi xoay người.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P007-mat-na-dong-va-vai-nhon.png",
+     "src": "https://www.99scw.cn/renwu/8543.html",
+     "title": "面具人",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P008",
+   "kind": "P",
+   "name": "Áo trắng thắt đai đen",
+   "family": "Trắng",
+   "role": "Nam",
+   "side": "R",
+   "desc": "Hai miếng vai vuông có huy hiệu vàng. Nút thắt bản to kéo áo trắng về một bên hông, tà đen rủ xiên.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P008-ao-trang-that-dai-den.png",
+     "src": "https://www.99scw.cn/renwu/100276.html",
+     "title": "白发男",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P009",
+   "kind": "P",
+   "name": "Áo choàng mây trắng",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "L",
+   "desc": "Khóa cài nhỏ giữ hai vạt choàng đen viền vàng. Nhìn từ trước thấy mây trắng, nhìn từ sau chỉ hở một dải gấu.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P009-ao-choang-may-trang.png",
+     "src": "https://www.99scw.cn/renwu/198101.html",
+     "title": "黑袍白发男",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P010",
+   "kind": "P",
+   "name": "Công tử đội ngân quan",
+   "family": "Lam",
+   "role": "Nam",
+   "side": "R",
+   "desc": "Ngân quan cao, hai mảnh vai trắng gấp nếp và nẹp cổ hồi văn bên lớp áo tím lam. Đai đen chia rõ các lớp vạt.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P010-cong-tu-doi-ngan-quan.png",
+     "src": "https://www.99scw.cn/renwu/100274.html",
+     "title": "银冠小生",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P011",
+   "kind": "P",
+   "name": "Áo choàng vai lông đen",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "L",
+   "desc": "Vai lông đen xòe ngang trên áo choàng xanh đen. Khóa đai ánh đồng nổi lên giữa những đường gấp tối.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P011-ao-choang-vai-long-den.png",
+     "src": "https://www.99scw.cn/renwu/198104.html",
+     "title": "帅气黑衣男主",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P012",
+   "kind": "P",
+   "name": "Bạch bào cổ lông",
+   "family": "Trắng",
+   "role": "Nam",
+   "side": "R",
+   "desc": "Cổ lông trắng kéo xuống ngực. Đôi quả bông nằm sát đai, ba tua vàng rủ trên nền áo trắng thêu vân nhạt.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P012-bach-bao-co-long-01.png",
+     "src": "https://www.99scw.cn/renwu/198099.html",
+     "title": "毛领修仙男（四视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P012-bach-bao-co-long-02.png",
+     "src": "https://www.99scw.cn/renwu/197117.html",
+     "title": "毛领修仙男（三视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P013",
+   "kind": "P",
+   "name": "Quỷ diện đỏ son",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "L",
+   "desc": "Mặt nạ đỏ vẽ nét trắng gần kín mặt. Vai đen ghép lớp và đai vàng tách khỏi áo xanh tím.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P013-quy-dien-do-son.webp",
+     "src": "https://www.99scw.cn/renwu/1205.html",
+     "title": "AN格式人物 古修10",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P014",
+   "kind": "P",
+   "name": "Mặc bào thêu rồng",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "L",
+   "desc": "Mảng thêu rồng màu bạc chiếm trọn thân trước, vòng ra lưng và chìm dần trên nền vải đen.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P014-mac-bao-theu-rong.png",
+     "src": "https://www.99scw.cn/renwu/197709.html",
+     "title": "龙纹墨袍男（四视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P015",
+   "kind": "P",
+   "name": "Đan Nhụy áo trắng",
+   "family": "Đỏ",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Tay áo rời có viền đỏ, vạt ngắn và dây quấn lệch hai chân. Hai cụm hoa cài đối xứng cùng màu với dải buộc trước ngực.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P015-dan-nhuy-ao-trang-01.png",
+     "src": "https://www.99scw.cn/renwu/197541.html",
+     "title": "丹蕊修仙女（四视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P015-dan-nhuy-ao-trang-02.png",
+     "src": "https://www.99scw.cn/renwu/100265.html",
+     "title": "修仙女（三视角）1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P016",
+   "kind": "P",
+   "name": "Khăn trùm tuyết trắng",
+   "family": "Trắng",
+   "role": "Nữ",
+   "side": "R",
+   "desc": "Mũ trùm và tà trắng rủ thành một đường dài. Đai đen bản lớn lặp lại ở găng tay.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P016-khan-trum-tuyet-trang.png",
+     "src": "https://www.99scw.cn/renwu/198103.html",
+     "title": "白袍修仙女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P017",
+   "kind": "P",
+   "name": "Hắc bào cổ lông xám",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "L",
+   "desc": "Cổ lông xám xòe thành chữ V. Dây đai mảnh thả hai đầu vàng song song trên vạt trong.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P017-hac-bao-co-long-xam.png",
+     "src": "https://www.99scw.cn/renwu/198109.html",
+     "title": "白发毛领男",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P018",
+   "kind": "P",
+   "name": "Thánh nữ khoác lụa",
+   "family": "Trắng",
+   "role": "Nữ",
+   "side": "R",
+   "desc": "Vòng trang sức mảnh ôm mái tóc. Lụa xanh nhạt từ hai tay rủ xuống gần đất, tách khỏi lớp váy trắng.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P018-thanh-nu-khoac-lua-01.png",
+     "src": "https://www.99scw.cn/renwu/197692.html",
+     "title": "修仙宗门圣女",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P018-thanh-nu-khoac-lua-02.png",
+     "src": "https://www.99scw.cn/renwu/198098.html",
+     "title": "修仙宗门圣女（四视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P019",
+   "kind": "P",
+   "name": "Đại sư huynh áo đen",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "L",
+   "desc": "Vạt chéo đỏ sẫm lộ ở cổ. Thắt lưng màu đồng khóa ngoài lớp áo đen, dây tóc đỏ rủ dọc lưng.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P019-dai-su-huynh-ao-den.png",
+     "src": "https://www.99scw.cn/renwu/197706.html",
+     "title": "黑袍大师兄（四视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P020",
+   "kind": "P",
+   "name": "Nữ tu áo lam xếp lớp",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "R",
+   "desc": "Lớp áo ngoài xanh sẫm ôm vai, dải lụa nhạt vòng quanh khuỷu. Mũ cao có hai dải dài phía sau.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P020-nu-tu-ao-lam-xep-lop.png",
+     "src": "https://www.99scw.cn/renwu/100267.html",
+     "title": "修仙女（三视角）3",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P021",
+   "kind": "P",
+   "name": "Dải lụa che mắt",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "L",
+   "desc": "Dải đỏ che mắt là điểm sáng duy nhất trên áo xám rách gấu và lớp khăn vai đen.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P021-dai-lua-che-mat.png",
+     "src": "https://www.99scw.cn/renwu/100263.html",
+     "title": "修仙蒙眼男主",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P022",
+   "kind": "P",
+   "name": "Trưởng lão vân đài",
+   "family": "Lam",
+   "role": "Nam",
+   "side": "R",
+   "desc": "Áo khoác trắng xám trùm qua vai, có viền vàng nhỏ chạy dọc vạt xanh. Lưng áo rộng và gần như liền mảng.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P022-truong-lao-van-dai-01.png",
+     "src": "https://www.99scw.cn/renwu/197099.html",
+     "title": "修仙长老",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P022-truong-lao-van-dai-02.png",
+     "src": "https://www.99scw.cn/renwu/198102.html",
+     "title": "修仙大长老（三视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P023",
+   "kind": "P",
+   "name": "Khăn choàng trắng trên áo đen",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "L",
+   "desc": "Khăn quấn kín cổ lật ra sau vai. Hoa văn vàng tập trung ở tay và một góc gấu áo.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P023-khan-choang-trang-tren-ao-den.png",
+     "src": "https://www.99scw.cn/renwu/9845.html",
+     "title": "修仙男",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P024",
+   "kind": "P",
+   "name": "Tiên tử ngân nguyệt",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "R",
+   "desc": "Dải đai sẫm giữ vạt áo trắng bó gọn. Cổ tay áo kéo dài thành hai vệt lụa, một mặt trắng, một mặt lam.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P024-tien-tu-ngan-nguyet.png",
+     "src": "https://www.99scw.cn/renwu/4136.html",
+     "title": "AN人物带万能动作，银月仙子",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P025",
+   "kind": "P",
+   "name": "Võ phục đỏ vắt vai",
+   "family": "Đỏ",
+   "role": "Nam",
+   "side": "",
+   "desc": "Áo trắng bắt chéo trước ngực và phất thành vạt đỏ phía sau. Một vai để trơn, vai kia có miếng giáp tròn.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P025-vo-phuc-do-vat-vai.png",
+     "src": "https://www.99scw.cn/renwu/197695.html",
+     "title": "帅气修仙男（四视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P026",
+   "kind": "P",
+   "name": "Đạo sĩ hắc bạch",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Vòng âm dương trên tay áo nối với họa tiết mây. Lớp lót xanh dịu lộ ra ở miệng tay.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P026-dao-si-hac-bach.png",
+     "src": "https://www.99scw.cn/renwu/100264.html",
+     "title": "道士1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P027",
+   "kind": "P",
+   "name": "Hiệp khách áo xanh",
+   "family": "Lam",
+   "role": "Nam",
+   "side": "",
+   "desc": "Khăn trắng vòng quanh cổ, dây đeo chạy chéo ngực. Vạt xanh ngắn ở trước, dài phía sau, để lộ ủng cao.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P027-hiep-khach-ao-xanh-01.png",
+     "src": "https://www.99scw.cn/renwu/197691.html",
+     "title": "蓝衣侠客（四视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P027-hiep-khach-ao-xanh-02.png",
+     "src": "https://www.99scw.cn/renwu/197597.html",
+     "title": "蓝衣侠客（三视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P027-hiep-khach-ao-xanh-03.png",
+     "src": "https://www.99scw.cn/renwu/100273.html",
+     "title": "侠客1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P028",
+   "kind": "P",
+   "name": "Bạch y đai bạc",
+   "family": "Trắng",
+   "role": "Nam",
+   "side": "",
+   "desc": "Các đường viền xám chia áo trắng thành nhiều mảng nhỏ, dồn về khóa tròn ở eo.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P028-bach-y-dai-bac.png",
+     "src": "https://www.99scw.cn/renwu/100278.html",
+     "title": "修仙男",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P029",
+   "kind": "P",
+   "name": "Công tử cầm quạt",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Áo ngoài trắng phủ lên tay đen dài. Dây tóc và nét trên quạt dùng chung một màu đỏ nhạt.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P029-cong-tu-cam-quat.png",
+     "src": "https://www.99scw.cn/renwu/197704.html",
+     "title": "古风扇子男（四视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P030",
+   "kind": "P",
+   "name": "Trường sam cổ đen",
+   "family": "Trắng",
+   "role": "Nam",
+   "side": "",
+   "desc": "Nẹp đen viền lớp áo trong trắng, đai ngang đơn sắc. Tay rộng và tóc dài tạo hai đường rủ song song.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P030-truong-sam-co-den.png",
+     "src": "https://www.99scw.cn/renwu/100281.html",
+     "title": "白发男2",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P031",
+   "kind": "P",
+   "name": "Thanh lăng buộc nơ",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Tay áo lửng xòe như cánh, dải lụa dài buộc sau đầu. Màu xanh biển tập trung ở mép tay.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P031-thanh-lang-buoc-no-01.png",
+     "src": "https://www.99scw.cn/renwu/197110.html",
+     "title": "青绫修仙女（三视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P031-thanh-lang-buoc-no-02.png",
+     "src": "https://www.99scw.cn/renwu/197716.html",
+     "title": "青绫修仙女（四视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P032",
+   "kind": "P",
+   "name": "Nón phủ sa đen",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Vành nón rộng che kín mặt bằng màn sa. Đường tà xanh xám xé gấu cho cảm giác vừa qua mưa gió.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P032-non-phu-sa-den-01.png",
+     "src": "https://www.99scw.cn/renwu/197107.html",
+     "title": "女侠1",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P032-non-phu-sa-den-02.png",
+     "src": "https://www.99scw.cn/renwu/100341.html",
+     "title": "女侠",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P033",
+   "kind": "P",
+   "name": "Nón trúc và tay áo mây",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Vành nón gần bằng bề rộng hai tay áo. Vạt xanh trắng kéo dài ra sau như một đôi cánh khép.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P033-non-truc-va-tay-ao-may-01.png",
+     "src": "https://www.99scw.cn/renwu/197111.html",
+     "title": "斗笠修仙女（三视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P033-non-truc-va-tay-ao-may-02.png",
+     "src": "https://www.99scw.cn/renwu/198096.html",
+     "title": "斗笠修仙女（四视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P034",
+   "kind": "P",
+   "name": "Dải lam qua khuỷu tay",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Nhiều dải lụa uốn quanh tay. Nẹp đỏ hẹp kéo ánh nhìn từ cổ áo xuống hai đầu đai.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P034-dai-lam-qua-khuyu-tay.png",
+     "src": "https://www.99scw.cn/renwu/197112.html",
+     "title": "蓝带修仙女（三视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P035",
+   "kind": "P",
+   "name": "Váy băng lam",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Hai dải lụa màu băng quấn quanh vai và lưng. Tà váy tách để lộ lớp trong ngắn hơn.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P035-vay-bang-lam.png",
+     "src": "https://www.99scw.cn/renwu/197125.html",
+     "title": "蓝飘带女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P036",
+   "kind": "P",
+   "name": "Lụa ngũ sắc",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Nơ lớn thắt giữa eo. Dải lụa xanh, tím và vàng nhạt buông thành nhiều tầng quanh váy.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P036-lua-ngu-sac.png",
+     "src": "https://www.99scw.cn/renwu/197535.html",
+     "title": "彩带修仙女（三视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P037",
+   "kind": "P",
+   "name": "Áo kiếm tu xanh khói",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Tay áo bo gọn ở cổ tay. Lớp chân váy ngoài ngắn hơn váy trong, viền trắng chạy liền quanh gấu.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P037-ao-kiem-tu-xanh-khoi-01.png",
+     "src": "https://www.99scw.cn/renwu/197536.html",
+     "title": "蓝衣女侠（四视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P037-ao-kiem-tu-xanh-khoi-02.png",
+     "src": "https://www.99scw.cn/renwu/101041.html",
+     "title": "女侠（三视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P038",
+   "kind": "P",
+   "name": "Váy trắng lam xẻ bên",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Dải đai xanh đậm ôm sát eo. Hai tà dài chạm đất ở sau lưng, để trống khoảng bên hông.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P038-vay-trang-lam-xe-ben.png",
+     "src": "https://www.99scw.cn/renwu/197705.html",
+     "title": "长腿修仙女（三视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P039",
+   "kind": "P",
+   "name": "Vạt lụa xếp cánh",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Vải gần như trắng chuyển dần sang xanh nhạt ở gấu. Lớp ngoài chia thành những cánh nhỏ.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P039-vat-lua-xep-canh.png",
+     "src": "https://www.99scw.cn/renwu/197707.html",
+     "title": "浅蓝修仙女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P040",
+   "kind": "P",
+   "name": "Thắt lưng bạc trên váy lam",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Lớp váy bên trong xanh đậm hơn vạt ngoài. Tay áo tách khỏi phần vai để lộ đường cổ ngang.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P040-that-lung-bac-tren-vay-lam.png",
+     "src": "https://www.99scw.cn/renwu/197715.html",
+     "title": "蓝衣修仙女1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P041",
+   "kind": "P",
+   "name": "Trâm nguyệt và đai son",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Trâm cong sau búi tóc, dây đỏ dài buông giữa thân áo. Chân váy chuyển từ trắng sang lam.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P041-tram-nguyet-va-dai-son-01.png",
+     "src": "https://www.99scw.cn/renwu/197711.html",
+     "title": "蓝衣修仙女（三视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P041-tram-nguyet-va-dai-son-02.png",
+     "src": "https://www.99scw.cn/renwu/197116.html",
+     "title": "蓝衣修仙女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P042",
+   "kind": "P",
+   "name": "Áo tay rộng thêu hoa băng",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Tay áo xanh nhạt phủ gần chạm gấu, hoa trắng thưa dần khi lên đến vai.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P042-ao-tay-rong-theu-hoa-bang.png",
+     "src": "https://www.99scw.cn/renwu/100255.html",
+     "title": "女修士",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P043",
+   "kind": "P",
+   "name": "Nữ vương băng tuyết",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Vành miện nhọn tỏa nhiều nhánh. Vai lông trắng nối với áo choàng xanh trong, gấu phủ hoa băng.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P043-nu-vuong-bang-tuyet.png",
+     "src": "https://www.99scw.cn/renwu/100290.html",
+     "title": "冰霜女王",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P044",
+   "kind": "P",
+   "name": "Tiểu sư muội tay áo cánh",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Cổ tay mở như cánh mỏng, đường nẹp nhỏ in đậm trên nền váy xanh nhạt.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P044-tieu-su-muoi-tay-ao-canh.png",
+     "src": "https://www.99scw.cn/renwu/101042.html",
+     "title": "小师妹1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P045",
+   "kind": "P",
+   "name": "Đệ tử áo chuyển sắc",
+   "family": "Lam",
+   "role": "Nam",
+   "side": "",
+   "desc": "Đai trắng và khăn buộc tóc sáng màu. Xanh chàm từ ngực chuyển sang xanh ngọc nhạt ở chân áo.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P045-de-tu-ao-chuyen-sac.png",
+     "src": "https://www.99scw.cn/renwu/11439.html",
+     "title": "修仙男1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P046",
+   "kind": "P",
+   "name": "Thiếu hiệp bó tay",
+   "family": "Lam",
+   "role": "Nam",
+   "side": "",
+   "desc": "Áo trong trắng, lớp ngoài ngắn màu chàm. Nẹp và đai đều là đường xanh sẫm gọn.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P046-thieu-hiep-bo-tay.webp",
+     "src": "https://www.99scw.cn/renwu/1133.html",
+     "title": "AN修仙人物 修仙14",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P047",
+   "kind": "P",
+   "name": "Khăn che mặt và dải lụa",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Khăn trắng buộc dưới mắt. Dải vải xanh lượn quanh hông, khóa vàng và trang sức tóc cùng tông.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P047-khan-che-mat-va-dai-lua.webp",
+     "src": "https://www.99scw.cn/renwu/1140.html",
+     "title": "AN修仙人物 面纱女子",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P048",
+   "kind": "P",
+   "name": "Bạch y gấu lam",
+   "family": "Lam",
+   "role": "Nam",
+   "side": "",
+   "desc": "Nẹp xanh đen cắt qua ngực. Màu lam dồn ở tay áo và chân tà trắng, tựa mực ngấm qua mép vải.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P048-bach-y-gau-lam.png",
+     "src": "https://www.99scw.cn/renwu/4139.html",
+     "title": "AN人物带万能动作，白衣男",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P049",
+   "kind": "P",
+   "name": "Lộc linh khoác áo chàm",
+   "family": "Lam",
+   "role": "Nam",
+   "side": "",
+   "desc": "Sừng nhỏ nhô qua tóc trắng. Một bên vai có vạt áo màu nhạt, bên kia là ống tay xanh đậm.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P049-loc-linh-khoac-ao-cham.png",
+     "src": "https://www.99scw.cn/renwu/4140.html",
+     "title": "AN人物带万能动作，鹿精",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P050",
+   "kind": "P",
+   "name": "Trưởng lão áo chàm",
+   "family": "Lam",
+   "role": "Nam",
+   "side": "",
+   "desc": "Quan cao cài ngang, hai vạt tay xòe rộng, sợi vàng mảnh chia tách các lớp xanh chàm.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P050-truong-lao-ao-cham.png",
+     "src": "https://www.99scw.cn/renwu/8197.html",
+     "title": "宗门长老",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P051",
+   "kind": "P",
+   "name": "Đồng phục nhập môn",
+   "family": "Lam",
+   "role": "Nam",
+   "side": "",
+   "desc": "Viền xanh chạy sát đường vắt chéo trên áo trắng. Ống tay rộng, quần túm và ủng sẫm màu.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P051-dong-phuc-nhap-mon.png",
+     "src": "https://www.99scw.cn/renwu/8198.html",
+     "title": "普通修士",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P052",
+   "kind": "P",
+   "name": "Tiên sư áo trắng viền lam",
+   "family": "Lam",
+   "role": "Nam",
+   "side": "",
+   "desc": "Một dải áo trắng phủ qua vai. Lớp áo trong xanh sẫm xếp ly dưới đai, tương phản với mái tóc lam.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P052-tien-su-ao-trang-vien-lam.png",
+     "src": "https://www.99scw.cn/renwu/8546.html",
+     "title": "正道仙师",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P053",
+   "kind": "P",
+   "name": "Áo xanh thêu lá vàng",
+   "family": "Lam",
+   "role": "Nam",
+   "side": "",
+   "desc": "Tay áo trắng phủ lệch một bên. Vạt xanh thêu cụm lá ánh vàng ở gấu và cổ tay.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P053-ao-xanh-theu-la-vang.png",
+     "src": "https://www.99scw.cn/renwu/9846.html",
+     "title": "修仙男1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P054",
+   "kind": "P",
+   "name": "Áo trắng xanh đai đỏ",
+   "family": "Lam",
+   "role": "Nam",
+   "side": "",
+   "desc": "Tay áo lót sáng xòe sau lưng. Đai son có nút thắt lệch và hai dây rủ, vạt trước ngắn.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P054-ao-trang-xanh-dai-do.webp",
+     "src": "https://www.99scw.cn/renwu/1215.html",
+     "title": "AN格式人物 古修20",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P055",
+   "kind": "P",
+   "name": "Lễ phục xanh đính vàng",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Trâm vàng cong thành hai cánh, vai và đai gắn hoa kim loại. Tua rủ dài chạm gối.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P055-le-phuc-xanh-dinh-vang.webp",
+     "src": "https://www.99scw.cn/renwu/1198.html",
+     "title": "AN格式人物 古修03",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P056",
+   "kind": "P",
+   "name": "Lam sam hoa văn dọc",
+   "family": "Lam",
+   "role": "Nam",
+   "side": "",
+   "desc": "Áo xanh khoác ngoài tay trắng. Thân áo sáng hơn ở giữa, hai đường nẹp sẫm kéo thẳng xuống.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P056-lam-sam-hoa-van-doc.png",
+     "src": "https://www.99scw.cn/renwu/100340.html",
+     "title": "蓝衣公子",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P057",
+   "kind": "P",
+   "name": "Lão giả áo trắng thêu mây",
+   "family": "Trắng",
+   "role": "Nam",
+   "side": "",
+   "desc": "Tay áo trắng rộng, nẹp tím nhạt và hoa văn mây cuộn ở sau lưng, hợp cho một bậc ẩn tu.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P057-lao-gia-ao-trang-theu-may.png",
+     "src": "https://www.99scw.cn/renwu/100275.html",
+     "title": "白发智者",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P058",
+   "kind": "P",
+   "name": "Áo trắng đai đen",
+   "family": "Trắng",
+   "role": "Nam",
+   "side": "",
+   "desc": "Thân áo ít hoa văn, hai dải đen nằm bên trong phần tay trắng, lộ ra khi cử động.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P058-ao-trang-dai-den.png",
+     "src": "https://www.99scw.cn/renwu/11385.html",
+     "title": "白衣男主",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P059",
+   "kind": "P",
+   "name": "Miện vàng trâm xanh",
+   "family": "Trắng",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Cụm trâm xanh tỏa cao hơn đỉnh đầu. Nẹp vàng ở cổ và đai làm khung cho lớp váy trắng.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P059-mien-vang-tram-xanh.png",
+     "src": "https://www.99scw.cn/renwu/198093.html",
+     "title": "性感修仙女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P060",
+   "kind": "P",
+   "name": "Váy trắng nẹp mực",
+   "family": "Trắng",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Lớp áo vai ngắn màu đen, đai đen mảnh và chân váy trắng mở thành vài vạt nhọn.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P060-vay-trang-nep-muc.png",
+     "src": "https://www.99scw.cn/renwu/197685.html",
+     "title": "长发修仙女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P061",
+   "kind": "P",
+   "name": "Đạo cô khăn trắng",
+   "family": "Trắng",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Khăn từ đỉnh đầu phủ xuống lưng. Cổ áo và đai vàng bao lấy hai đường xanh nhỏ.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P061-dao-co-khan-trang.png",
+     "src": "https://www.99scw.cn/renwu/100256.html",
+     "title": "道姑",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P062",
+   "kind": "P",
+   "name": "Đạo phục hai màu",
+   "family": "Trắng",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Áo trắng đắp chéo ngoài thân đen. Hai dải vải tương phản vẫn thấy rõ khi nhìn từ sau.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P062-dao-phuc-hai-mau.png",
+     "src": "https://www.99scw.cn/renwu/100262.html",
+     "title": "道姑1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P063",
+   "kind": "P",
+   "name": "Váy nâu và khăn trắng",
+   "family": "Trắng",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Tóc và voan sáng nổi trên tay áo nâu dài. Miện kim loại có mấu đỏ giữa trán.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P063-vay-nau-va-khan-trang.png",
+     "src": "https://www.99scw.cn/renwu/100499.html",
+     "title": "修仙女4",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P064",
+   "kind": "P",
+   "name": "Nho sinh áo trúc",
+   "family": "Trắng",
+   "role": "Nam",
+   "side": "",
+   "desc": "Nhánh trúc tím nằm sát đường viền tay áo. Đai lưng mảnh có điểm xanh lục giữa nền trắng ngà.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P064-nho-sinh-ao-truc.png",
+     "src": "https://www.99scw.cn/renwu/4138.html",
+     "title": "AN人物带万能动作，儒圣",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P065",
+   "kind": "P",
+   "name": "Áo ngà đai ngọc",
+   "family": "Trắng",
+   "role": "Nam",
+   "side": "",
+   "desc": "Quan vàng nhỏ đặt cao trên búi tóc. Viền áo đen rất mảnh, bên hông có dây ngọc xanh.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P065-ao-nga-dai-ngoc.jpg",
+     "src": "https://www.99scw.cn/renwu/8194.html",
+     "title": "高阶修士",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P066",
+   "kind": "P",
+   "name": "Tiểu đạo sĩ áo xám",
+   "family": "Trắng",
+   "role": "Nam",
+   "side": "",
+   "desc": "Áo xám mở suốt vạt ngoài, để lộ lớp trong trắng và xà cạp cùng màu. Búi tóc cài trâm đơn.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P066-tieu-dao-si-ao-xam-01.png",
+     "src": "https://www.99scw.cn/renwu/197636.html",
+     "title": "灰袍小道士（四视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P066-tieu-dao-si-ao-xam-02.png",
+     "src": "https://www.99scw.cn/renwu/8550.html",
+     "title": "小道士",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P067",
+   "kind": "P",
+   "name": "Áo trắng nẹp xanh ngọc",
+   "family": "Trắng",
+   "role": "Nam",
+   "side": "",
+   "desc": "Nẹp xanh và khuy vàng chạy sát cổ áo. Tay rộng xếp nếp, gấu có những dải vải ngắn hất lên.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/03-Trang-va-bac/P067-ao-trang-nep-xanh-ngoc.webp",
+     "src": "https://www.99scw.cn/renwu/1214.html",
+     "title": "AN格式人物 古修19",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P068",
+   "kind": "P",
+   "name": "Hắc y ngọc lục",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Cả áo lẫn tay đều đen, chỉ chiếc ngọc bội xanh kết dây đỏ làm dấu ở hông.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P068-hac-y-ngoc-luc.png",
+     "src": "https://www.99scw.cn/renwu/198107.html",
+     "title": "白发修仙男",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P069",
+   "kind": "P",
+   "name": "Ma tu tay áo tím",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Vạt áo tím than nẹp sợi vàng mảnh. Lớp trong trắng chỉ lộ ra ở cổ và đầu tay.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P069-ma-tu-tay-ao-tim.png",
+     "src": "https://www.99scw.cn/renwu/100268.html",
+     "title": "魔修",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P070",
+   "kind": "P",
+   "name": "Nón tối và áo choàng ngắn",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Vành nón rộng kéo ngang vai. Áo choàng nâu tím khoác lệch qua ngực, bao lấy phần đai.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P070-non-toi-va-ao-choang-ngan.png",
+     "src": "https://www.99scw.cn/renwu/197621.html",
+     "title": "侠客捕快男",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P071",
+   "kind": "P",
+   "name": "Áo trùm tím sẫm",
+   "family": "Tím",
+   "role": "Nam",
+   "side": "",
+   "desc": "Mũ liền cổ kéo thấp xuống mắt. Dây đen xiết trên áo tím, hai dải hẹp phất ra sau.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/05-Tim-va-hong/P071-ao-trum-tim-sam.png",
+     "src": "https://www.99scw.cn/renwu/100252.html",
+     "title": "刺客1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P072",
+   "kind": "P",
+   "name": "Áo chàm tay quấn vải",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Tay trong quấn trắng đến khuỷu, viền cam cũ nổi trên tà đen sờn gấu.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P072-ao-cham-tay-quan-vai.png",
+     "src": "https://www.99scw.cn/renwu/100253.html",
+     "title": "邪修",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P073",
+   "kind": "P",
+   "name": "Nữ đế áo lông đen",
+   "family": "Mực",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Miện đen chia nhánh cao. Vai dát vàng và áo lông rủ dài tạo một khối đậm sau lưng.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P073-nu-de-ao-long-den.png",
+     "src": "https://www.99scw.cn/renwu/100249.html",
+     "title": "魔道女皇",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P074",
+   "kind": "P",
+   "name": "Khôi giáp xanh đồng",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Mặt nạ phủ kín, bờm trắng cuộn cao. Vai, tay và giáp váy đều lặp lại nét vuông màu đồng.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P074-khoi-giap-xanh-dong.png",
+     "src": "https://www.99scw.cn/renwu/100269.html",
+     "title": "重装甲胄",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P075",
+   "kind": "P",
+   "name": "Váy mực in hoa",
+   "family": "Mực",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Một dải tối chạy chéo qua bụng. Cánh tay áo in hoa trắng loang sang xám ở mặt sau.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P075-vay-muc-in-hoa.png",
+     "src": "https://www.99scw.cn/renwu/197124.html",
+     "title": "修仙旗袍",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P076",
+   "kind": "P",
+   "name": "Võ phục chít cổ tay",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Lớp vải xám xanh buộc chéo ngang sườn, ống tay vén gọn trên phần quấn tay đen.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P076-vo-phuc-chit-co-tay.png",
+     "src": "https://www.99scw.cn/renwu/100398.html",
+     "title": "武侠男",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P077",
+   "kind": "P",
+   "name": "Nón đan tua trắng",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Tua trắng ngắn chạy quanh vành nón tối, lớp áo ngoài đen thắt bằng đai xám bạc.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P077-non-dan-tua-trang.png",
+     "src": "https://www.99scw.cn/renwu/100416.html",
+     "title": "侠客（五视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P078",
+   "kind": "P",
+   "name": "Áo tế lễ thêu bạc",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Vành mũ đen rộng hơn vai, gấu và tay cùng một dải thêu bạc. Hợp với nhân vật coi giữ cấm địa.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P078-ao-te-le-theu-bac.png",
+     "src": "https://www.99scw.cn/renwu/197696.html",
+     "title": "黑袍法师",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P079",
+   "kind": "P",
+   "name": "Nho sinh mặc áo đen",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Bên trong áo đen tay thụng là một lớp xanh đêm. Chỉ lớp trong lộ ra khi nhân vật ngồi.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P079-nho-sinh-mac-ao-den.png",
+     "src": "https://www.99scw.cn/renwu/197710.html",
+     "title": "儒雅古代男（三视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P080",
+   "kind": "P",
+   "name": "Lão đạo tóc bạc",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Áo khoác đen mở trước để lộ áo xám. Râu trắng buông dài trên những mảng vải đơn sắc.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P080-lao-dao-toc-bac-01.png",
+     "src": "https://www.99scw.cn/renwu/198100.html",
+     "title": "白胡子老道士（四视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P080-lao-dao-toc-bac-02.png",
+     "src": "https://www.99scw.cn/renwu/197534.html",
+     "title": "老道士（三视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P081",
+   "kind": "P",
+   "name": "Choàng tím vai thú",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Một bên vai nổi phù điêu màu vàng, bên kia chỉ có nếp áo tím sẫm phủ ra sau.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P081-choang-tim-vai-thu.png",
+     "src": "https://www.99scw.cn/renwu/197103.html",
+     "title": "高武男1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P082",
+   "kind": "P",
+   "name": "Trường y khói tím",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Hai dải khăn tím mảnh mềm hơn hẳn lớp trường bào đen. Tóc và vạt cùng thả không buộc.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P082-truong-y-khoi-tim.png",
+     "src": "https://www.99scw.cn/renwu/8191.html",
+     "title": "紫衣修士",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P083",
+   "kind": "P",
+   "name": "Ma tu áo lót đỏ",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Cổ lông cao gần cằm, áo choàng xanh đen ở ngoài và đỏ rượu bên trong. Tóc bạc chia đôi mảng tối sau lưng.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P083-ma-tu-ao-lot-do.png",
+     "src": "https://www.99scw.cn/renwu/8199.html",
+     "title": "男魔修",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P084",
+   "kind": "P",
+   "name": "Miện lửa và dải đỏ",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Sau đầu là vòng cung màu đồng, hai dải đỏ kéo qua vai xuống tận vạt áo xám đen.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P084-mien-lua-va-dai-do.png",
+     "src": "https://www.99scw.cn/renwu/8382.html",
+     "title": "男帝",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P085",
+   "kind": "P",
+   "name": "Giáp đen đai tím",
+   "family": "Tím",
+   "role": "Nam",
+   "side": "",
+   "desc": "Đai tím quấn nhiều vòng, vạt vải rủ qua lớp giáp ngắn để lại khoảng trống ở gối.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/05-Tim-va-hong/P085-giap-den-dai-tim.png",
+     "src": "https://www.99scw.cn/renwu/8549.html",
+     "title": "魔化修士",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P086",
+   "kind": "P",
+   "name": "Áo tím than thêu bạc",
+   "family": "Tím",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Vai áo nhỏ và cổ cao. Họa tiết bạc uốn dọc nẹp tím sẫm, bên dưới là tà lệch phủ ủng.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/05-Tim-va-hong/P086-ao-tim-than-theu-bac.webp",
+     "src": "https://www.99scw.cn/renwu/1136.html",
+     "title": "AN修仙人物 修仙17",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P087",
+   "kind": "P",
+   "name": "Áo choàng cổ lông bạc",
+   "family": "Mực",
+   "role": "Nam",
+   "side": "",
+   "desc": "Khoác đen viền lông xám cả cổ lẫn gấu. Bên trong là lễ bào xám tím xếp nhiều lớp.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/01-Den-va-muc/P087-ao-choang-co-long-bac.png",
+     "src": "https://www.99scw.cn/renwu/11100.html",
+     "title": "豪门公子",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P088",
+   "kind": "P",
+   "name": "Phượng quan hoa đỏ",
+   "family": "Đỏ",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Miện vàng cao có hoa hai bên. Phần vai nhỏ màu hồng xòe ngang, gấu trắng chuyển sang đỏ ở bốn góc.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P088-phuong-quan-hoa-do.png",
+     "src": "https://www.99scw.cn/renwu/197098.html",
+     "title": "修仙女5",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P089",
+   "kind": "P",
+   "name": "Lễ phục đỏ lót xanh",
+   "family": "Đỏ",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Hai búi tóc cong đối xứng, tay áo đỏ thêu hoa và gấu trong xanh ngọc làm nổi động tác xoay.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P089-le-phuc-do-lot-xanh.png",
+     "src": "https://www.99scw.cn/renwu/197108.html",
+     "title": "修仙女6",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P090",
+   "kind": "P",
+   "name": "Ô son áo tuyết",
+   "family": "Đỏ",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Tán ô đỏ che gần hết vai. Áo trắng có dây buộc hẹp cùng màu với nan ô, chân váy rất ít họa tiết.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P090-o-son-ao-tuyet-01.png",
+     "src": "https://www.99scw.cn/renwu/197699.html",
+     "title": "红伞蝶衣（四视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P090-o-son-ao-tuyet-02.png",
+     "src": "https://www.99scw.cn/renwu/197120.html",
+     "title": "红伞蝶衣",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P091",
+   "kind": "P",
+   "name": "Ô đỏ váy sương",
+   "family": "Lam",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Cụm hoa xanh bên tóc lặp lại ở chân váy. Đai đỏ mảnh và tán ô lớn nổi lên trên nền xanh nhạt.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/02-Xanh-lam/P091-o-do-vay-suong.png",
+     "src": "https://www.99scw.cn/renwu/198106.html",
+     "title": "红伞古代女（三视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P092",
+   "kind": "P",
+   "name": "Váy đỏ nhạt dần ở gấu",
+   "family": "Đỏ",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Họa tiết sẫm tụ quanh ngực và eo. Phần tay áo dài, chuyển từ đỏ thẫm sang trắng hồng ở cổ tay.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P092-vay-do-nhat-dan-o-gau.png",
+     "src": "https://www.99scw.cn/renwu/197693.html",
+     "title": "红衣修仙女（三视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P093",
+   "kind": "P",
+   "name": "Áo choàng đỏ trễ vai",
+   "family": "Đỏ",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Chân váy ngắn nằm giữa hai vạt áo đỏ kéo dài. Trâm nhỏ cùng màu với viền và khóa thắt lưng.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P093-ao-choang-do-tre-vai.png",
+     "src": "https://www.99scw.cn/renwu/197697.html",
+     "title": "紫发红衣女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P094",
+   "kind": "P",
+   "name": "Lụa bay đỏ trắng",
+   "family": "Đỏ",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Đai vàng khóa cao, dải lụa đỏ tách khỏi hai cánh tay rồi vòng qua sau vai.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P094-lua-bay-do-trang.png",
+     "src": "https://www.99scw.cn/renwu/197702.html",
+     "title": "敦煌飞天女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P095",
+   "kind": "P",
+   "name": "Áo trắng thắt dây điều",
+   "family": "Đỏ",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Dây đỏ vòng qua thắt lưng, thả thành tua hai bên hông. Gấu trắng xòe rộng khi nhân vật ngồi.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P095-ao-trang-that-day-dieu.png",
+     "src": "https://www.99scw.cn/renwu/100280.html",
+     "title": "修仙女（三视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P096",
+   "kind": "P",
+   "name": "Long nữ áo san hô",
+   "family": "Đỏ",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Cụm trang sức xanh đặt gần trán, vạt đỏ ôm ngoài váy trắng. Dải lụa xanh nhạt buông từ trước ngực.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P096-long-nu-ao-san-ho.png",
+     "src": "https://www.99scw.cn/renwu/101030.html",
+     "title": "龙女1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P097",
+   "kind": "P",
+   "name": "Lễ bào đỏ nẹp vàng",
+   "family": "Đỏ",
+   "role": "Nam",
+   "side": "",
+   "desc": "Vạt ngoài đỏ có miếng lụa mỏng màu hổ phách từ khuỷu tay, khóa vàng nằm ngay cổ.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P097-le-bao-do-nep-vang.png",
+     "src": "https://www.99scw.cn/renwu/101046.html",
+     "title": "公子哥（三视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P098",
+   "kind": "P",
+   "name": "Phượng y lông đuôi",
+   "family": "Đỏ",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Gấu váy đỏ nhiều nhánh xòe sau lưng, từng đầu có vân mắt chim. Phía trước gọn và cao hơn phía sau.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P098-phuong-y-long-duoi.png",
+     "src": "https://www.99scw.cn/renwu/10603.html",
+     "title": "天凤族-焰璃",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P099",
+   "kind": "P",
+   "name": "Hồng y gấu lửa",
+   "family": "Đỏ",
+   "role": "Nam",
+   "side": "",
+   "desc": "Mảng vai đỏ nối đến lưng. Nửa dưới áo gần như đen, mép gấu lại đỏ lên như ngọn lửa.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P099-hong-y-gau-lua.png",
+     "src": "https://www.99scw.cn/renwu/10608.html",
+     "title": "修仙男2",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P100",
+   "kind": "P",
+   "name": "Lễ giáp tua đỏ",
+   "family": "Đỏ",
+   "role": "Nam",
+   "side": "",
+   "desc": "Hai lá vai vàng nổi trên áo cổ đỏ, đai xanh nhạt nằm ngang mảng trắng đen ở thân dưới.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P100-le-giap-tua-do.webp",
+     "src": "https://www.99scw.cn/renwu/1131.html",
+     "title": "AN修仙人物 修仙12",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P101",
+   "kind": "P",
+   "name": "Võ phục đỏ đen",
+   "family": "Đỏ",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Thân áo đỏ được giữ bằng đai đen bản rộng, phía dưới chia thành hai vạt hẹp lộ ủng.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P101-vo-phuc-do-den.webp",
+     "src": "https://www.99scw.cn/renwu/1135.html",
+     "title": "AN修仙人物 修仙16",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P102",
+   "kind": "P",
+   "name": "Áo vắt chéo đỏ trắng",
+   "family": "Đỏ",
+   "role": "Nam",
+   "side": "",
+   "desc": "Mấu vàng ở vai giữ dải lụa trắng vắt chéo trên áo đen. Phía sau là vạt đỏ dài gần chạm đất.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P102-ao-vat-cheo-do-trang.webp",
+     "src": "https://www.99scw.cn/renwu/1207.html",
+     "title": "AN格式人物 古修12",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P103",
+   "kind": "P",
+   "name": "Áo rượu vang",
+   "family": "Đỏ",
+   "role": "Nam",
+   "side": "",
+   "desc": "Tay rộng trơn màu đỏ nâu ôm lấy lớp áo cổ chéo màu đất, dải tóc đồng màu với nẹp ngoài.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P103-ao-ruou-vang.png",
+     "src": "https://www.99scw.cn/renwu/100384.html",
+     "title": "翩翩公子",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P104",
+   "kind": "P",
+   "name": "Giáp đỏ tóc lửa",
+   "family": "Đỏ",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Cụm vai ôm sát, đai vàng to bản và các dải váy đỏ từ hông phất ngược ra sau.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/04-Do-va-son/P104-giap-do-toc-lua.png",
+     "src": "https://www.99scw.cn/renwu/197114.html",
+     "title": "红发将军",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P105",
+   "kind": "P",
+   "name": "Váy tím hoa bướm",
+   "family": "Tím",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Bản nơ ở thắt lưng cho hai dải ruy băng xanh tím, vắt qua tay và hạ dần về phía lưng.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/05-Tim-va-hong/P105-vay-tim-hoa-buom.png",
+     "src": "https://www.99scw.cn/renwu/197102.html",
+     "title": "修仙女4",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P106",
+   "kind": "P",
+   "name": "Tóc bạc và lụa tử đinh hương",
+   "family": "Tím",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Hoa hai bên tóc được lặp ở thắt lưng. Vạt tím xám chuyển thành hồng nhạt ở gấu.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/05-Tim-va-hong/P106-toc-bac-va-lua-tu-dinh-huong-01.png",
+     "src": "https://www.99scw.cn/renwu/197686.html",
+     "title": "银发修仙女（四视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/05-Tim-va-hong/P106-toc-bac-va-lua-tu-dinh-huong-02.png",
+     "src": "https://www.99scw.cn/renwu/100284.html",
+     "title": "修仙女（三视角）2",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P107",
+   "kind": "P",
+   "name": "Hồng y tay thụng",
+   "family": "Tím",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Tay áo hồng đào rủ xuống dưới đầu gối. Đai và viền cổ dùng sắc xanh ngọc đối nhau.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/05-Tim-va-hong/P107-hong-y-tay-thung.png",
+     "src": "https://www.99scw.cn/renwu/197687.html",
+     "title": "汉服修仙女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P108",
+   "kind": "P",
+   "name": "Váy cánh đào",
+   "family": "Tím",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Hai lớp cánh trắng mở dọc thân váy hồng. Dải đai nhỏ buộc cao, viền tóc điểm vài đóa hoa.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/05-Tim-va-hong/P108-vay-canh-dao-01.png",
+     "src": "https://www.99scw.cn/renwu/197708.html",
+     "title": "粉衣修仙女（三视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/05-Tim-va-hong/P108-vay-canh-dao-02.png",
+     "src": "https://www.99scw.cn/renwu/100270.html",
+     "title": "修仙女3",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P109",
+   "kind": "P",
+   "name": "Thị nữ cầm quạt tròn",
+   "family": "Tím",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Lụa hồng quấn quanh khuỷu, dây xanh thả dọc giữa thân. Quạt tròn nhỏ nằm sát một bên vai.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/05-Tim-va-hong/P109-thi-nu-cam-quat-tron.png",
+     "src": "https://www.99scw.cn/renwu/197113.html",
+     "title": "团扇侍女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P110",
+   "kind": "P",
+   "name": "Vai lông đen trên váy hồng",
+   "family": "Tím",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Vai xòe hình lông vũ đậm, viền áo hồng phai dần về cuối tà. Sau lưng có vòng sáng màu tím.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/05-Tim-va-hong/P110-vai-long-den-tren-vay-hong.png",
+     "src": "https://www.99scw.cn/renwu/100250.html",
+     "title": "长腿仙子",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P111",
+   "kind": "P",
+   "name": "Vai bạc và vạt tím",
+   "family": "Tím",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Hai mảnh vai bạc vươn lên sát tóc đỏ. Vạt áo tím ôm dài xuống gấu, cổ trắng dựng cao.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/05-Tim-va-hong/P111-vai-bac-va-vat-tim.png",
+     "src": "https://www.99scw.cn/renwu/100260.html",
+     "title": "反派女皇",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P112",
+   "kind": "P",
+   "name": "Váy sen thắt đai đỏ",
+   "family": "Tím",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Hai dải đai đỏ thả dọc lớp áo xanh nhạt, tà ngoài trắng xếp thành cánh sen.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/05-Tim-va-hong/P112-vay-sen-that-dai-do.png",
+     "src": "https://www.99scw.cn/renwu/100498.html",
+     "title": "修仙女5",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P113",
+   "kind": "P",
+   "name": "Áo hồng buộc tay",
+   "family": "Tím",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Hoa nhỏ điểm hai bên búi tóc, ống tay hồng có nẹp sáng. Nếp váy dày dần gần mắt cá.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/05-Tim-va-hong/P113-ao-hong-buoc-tay.png",
+     "src": "https://www.99scw.cn/renwu/197635.html",
+     "title": "粉衣侠客女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P114",
+   "kind": "P",
+   "name": "Trâm bạc và đai tím",
+   "family": "Tím",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Tóc đen nhuộm tím ở đuôi, trâm rủ ngang thái dương. Khăn trắng mảnh vắt qua lớp thắt lưng tím.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/05-Tim-va-hong/P114-tram-bac-va-dai-tim.webp",
+     "src": "https://www.99scw.cn/renwu/1197.html",
+     "title": "AN格式人物 古修02",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P115",
+   "kind": "P",
+   "name": "Váy xanh ngọc hai lớp",
+   "family": "Ngọc",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Hai ống tay lụa xanh nhạt rất rộng. Mảng tối ở hông nối thành lớp váy dài phía sau.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/06-Xanh-ngoc/P115-vay-xanh-ngoc-hai-lop.png",
+     "src": "https://www.99scw.cn/renwu/198091.html",
+     "title": "绿衣修仙女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P116",
+   "kind": "P",
+   "name": "Trưởng lão áo lục",
+   "family": "Ngọc",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Tóc bạc búi cao, cổ áo thấp màu xanh lục, hai dải tay áo dài xoắn như thân dây leo.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/06-Xanh-ngoc/P116-truong-lao-ao-luc.png",
+     "src": "https://www.99scw.cn/renwu/100251.html",
+     "title": "绿衣女长老",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P117",
+   "kind": "P",
+   "name": "Ruy băng xanh lá",
+   "family": "Ngọc",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Lụa xanh quấn thành hai vòng lớn qua khuỷu trước khi buông xuống lớp váy trắng.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/06-Xanh-ngoc/P117-ruy-bang-xanh-la.png",
+     "src": "https://www.99scw.cn/renwu/100259.html",
+     "title": "修仙女1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P118",
+   "kind": "P",
+   "name": "Bích Tiêu áo thiên thanh",
+   "family": "Ngọc",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Đường eo mềm uốn qua thân trên, dải lụa xanh theo mái tóc rủ dọc chân váy nhạt.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/06-Xanh-ngoc/P118-bich-tieu-ao-thien-thanh.png",
+     "src": "https://www.99scw.cn/renwu/100285.html",
+     "title": "碧霄仙子",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P119",
+   "kind": "P",
+   "name": "Võ phục xanh rêu",
+   "family": "Ngọc",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Đai đen rộng, tay áo xắn gọn. Hai vạt áo xanh rêu cắt nhọn theo hướng ngược nhau.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/06-Xanh-ngoc/P119-vo-phuc-xanh-reu.png",
+     "src": "https://www.99scw.cn/renwu/10611.html",
+     "title": "修仙女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P120",
+   "kind": "P",
+   "name": "Bào xanh ngọc viền vàng",
+   "family": "Ngọc",
+   "role": "Nam",
+   "side": "",
+   "desc": "Ngọc vàng buộc trên mái tóc bạc, tay áo xanh lơ xếp sóng. Hai đầu đai ngắn tách khỏi vạt trước.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/06-Xanh-ngoc/P120-bao-xanh-ngoc-vien-vang.webp",
+     "src": "https://www.99scw.cn/renwu/1137.html",
+     "title": "AN修仙人物 修仙18",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P121",
+   "kind": "P",
+   "name": "Y phục xanh kết bạc",
+   "family": "Ngọc",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Vòng trán xanh, trâm bạc rủ hai bên, áo ngắn nhiều lớp xếp so le trên ủng xanh đậm.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/06-Xanh-ngoc/P121-y-phuc-xanh-ket-bac.webp",
+     "src": "https://www.99scw.cn/renwu/1204.html",
+     "title": "AN格式人物 古修09",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P122",
+   "kind": "P",
+   "name": "Nữ kiếm tu nón trúc",
+   "family": "Ngọc",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Nón trúc che nửa đầu, tóc trắng và dải đai sáng tách khỏi áo lục. Bảng có nhiều tư thế vận động.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/06-Xanh-ngoc/P122-nu-kiem-tu-non-truc.png",
+     "src": "https://www.99scw.cn/renwu/4131.html",
+     "title": "AN人物带万能动作，绿衣女剑客",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P123",
+   "kind": "P",
+   "name": "Hoàng tử tay áo xanh ngọc",
+   "family": "Ngọc",
+   "role": "Nam",
+   "side": "",
+   "desc": "Miện nhỏ, vai áo gọn, tay áo đen đổi sang xanh lục ở mép. Hoa văn vàng chỉ tập trung dọc tà trước.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/06-Xanh-ngoc/P123-hoang-tu-tay-ao-xanh-ngoc.png",
+     "src": "https://www.99scw.cn/renwu/4141.html",
+     "title": "AN人物带万能动作，二皇子",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P124",
+   "kind": "P",
+   "name": "Dải lụa màu hổ phách",
+   "family": "Vàng",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Dải khăn cam vắt qua hai khuỷu rồi cuộn lên sau lưng. Bên trong là váy nhạt ít hoa văn.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/07-Vang/P124-dai-lua-mau-ho-phach.png",
+     "src": "https://www.99scw.cn/renwu/197712.html",
+     "title": "橙色裙嫦娥",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P125",
+   "kind": "P",
+   "name": "Ô giấy và hoa vàng",
+   "family": "Vàng",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Vành ô vàng bao lấy trâm hoa hai bên tóc. Dải buộc xanh nhạt đặt giữa nhiều nếp áo màu mật.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/07-Vang/P125-o-giay-va-hoa-vang.png",
+     "src": "https://www.99scw.cn/renwu/197588.html",
+     "title": "黄衣纸伞女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P126",
+   "kind": "P",
+   "name": "Nhật miện kim bào",
+   "family": "Vàng",
+   "role": "Nam",
+   "side": "",
+   "desc": "Mũ vàng thẳng cao, tà vàng phủ lên đen. Vòng sáng sau lưng nhắc lại hình cánh cong trên vai.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/07-Vang/P126-nhat-mien-kim-bao.png",
+     "src": "https://www.99scw.cn/renwu/197688.html",
+     "title": "金色修仙男（三视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P127",
+   "kind": "P",
+   "name": "Miện lá và váy vàng",
+   "family": "Vàng",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Vành lá vàng ôm hai bên tóc xanh. Mép váy xếp thành nhiều cánh sáng tỏa từ hông.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/07-Vang/P127-mien-la-va-vay-vang.png",
+     "src": "https://www.99scw.cn/renwu/197590.html",
+     "title": "蓝发修仙女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P128",
+   "kind": "P",
+   "name": "Voan hoa và chuỗi bạc",
+   "family": "Vàng",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Hoa hồng lớn giữ khăn voan xanh nhạt. Chuỗi hạt rủ qua eo, gấu váy đan nhiều màu cát và hồng.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/07-Vang/P128-voan-hoa-va-chuoi-bac-01.png",
+     "src": "https://www.99scw.cn/renwu/198094.html",
+     "title": "西域修仙女（四视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/07-Vang/P128-voan-hoa-va-chuoi-bac-02.png",
+     "src": "https://www.99scw.cn/renwu/100277.html",
+     "title": "修仙女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P129",
+   "kind": "P",
+   "name": "Vàng nghệ đai đen",
+   "family": "Vàng",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Một lớp lụa trong kéo từ khuỷu ra sau. Vành trang sức tròn và tua vàng nổi trên tóc đen.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/07-Vang/P129-vang-nghe-dai-den.png",
+     "src": "https://www.99scw.cn/renwu/198105.html",
+     "title": "性感修仙女1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P130",
+   "kind": "P",
+   "name": "Đạo bào vạt vàng",
+   "family": "Vàng",
+   "role": "Nam",
+   "side": "",
+   "desc": "Nẹp vàng rộng vòng qua vai. Lớp áo trắng ở giữa kéo xuống thấp hơn đai đen, dây buộc tóc dài.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/07-Vang/P130-dao-bao-vat-vang.png",
+     "src": "https://www.99scw.cn/renwu/100401.html",
+     "title": "道士",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P131",
+   "kind": "P",
+   "name": "Nữ đạo sĩ kim quan",
+   "family": "Vàng",
+   "role": "Nữ",
+   "side": "",
+   "desc": "Quan vàng có hai cánh nhỏ, tay áo rộng gần bằng thân áo. Đai đen thắt gọn giữa lớp vàng trơn.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/07-Vang/P131-nu-dao-si-kim-quan-01.png",
+     "src": "https://www.99scw.cn/renwu/197631.html",
+     "title": "黄衣女道士（三视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/07-Vang/P131-nu-dao-si-kim-quan-02.png",
+     "src": "https://www.99scw.cn/renwu/100408.html",
+     "title": "女道士",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P132",
+   "kind": "P",
+   "name": "Áo vải thắt dây thừng",
+   "family": "Đất",
+   "role": "Nam",
+   "side": "",
+   "desc": "Tay áo vén trên đoạn quấn tay đen. Túi nâu lệch hông và mảnh áo khoác ngắn hợp với đệ tử đi đường.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/08-Mau-dat/P132-ao-vai-that-day-thung-01.png",
+     "src": "https://www.99scw.cn/renwu/197533.html",
+     "title": "布衣男（三视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/08-Mau-dat/P132-ao-vai-that-day-thung-02.png",
+     "src": "https://www.99scw.cn/renwu/100295.html",
+     "title": "布衣男",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P133",
+   "kind": "P",
+   "name": "Nón tre và áo tơi",
+   "family": "Đất",
+   "role": "Nam",
+   "side": "",
+   "desc": "Nón và áo tơi đều màu rơm. Gấu xơ rủ phía sau làm trang phục khác hẳn áo vải phẳng của đệ tử.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/08-Mau-dat/P133-non-tre-va-ao-toi-01.png",
+     "src": "https://www.99scw.cn/renwu/198060.html",
+     "title": "斗笠蓑衣男（三视角）",
+     "host": "99素材网",
+     "anim": false
+    },
+    {
+     "path": "01-Trang-phuc/08-Mau-dat/P133-non-tre-va-ao-toi-02.png",
+     "src": "https://www.99scw.cn/renwu/197627.html",
+     "title": "斗笠蓑衣男",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P134",
+   "kind": "P",
+   "name": "Lữ khách quàng khăn",
+   "family": "Đất",
+   "role": "Nam",
+   "side": "",
+   "desc": "Khăn xanh xám quấn cổ, túi đeo sát thắt lưng. Nhiều mảnh vải nâu khác sắc xếp chồng ở hông.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/08-Mau-dat/P134-lu-khach-quang-khan.png",
+     "src": "https://www.99scw.cn/renwu/198067.html",
+     "title": "流浪帅气侠客",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P135",
+   "kind": "P",
+   "name": "Nón lá trên áo vải ngà",
+   "family": "Đất",
+   "role": "Nam",
+   "side": "",
+   "desc": "Dây đỏ mảnh buộc quanh nón. Đai xanh đậm ép gọn hai lớp áo màu vải thô.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/08-Mau-dat/P135-non-la-tren-ao-vai-nga.png",
+     "src": "https://www.99scw.cn/renwu/4164.html",
+     "title": "AN人物带万能动作，侠客",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P136",
+   "kind": "P",
+   "name": "Áo xám mở cổ",
+   "family": "Đất",
+   "role": "Nam",
+   "side": "",
+   "desc": "Vạt trong sáng nhô ra dưới áo khoác chàm xám, ống tay ngắn trên băng quấn cổ tay.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/08-Mau-dat/P136-ao-xam-mo-co.webp",
+     "src": "https://www.99scw.cn/renwu/1120.html",
+     "title": "AN修仙人物 修仙01",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "P137",
+   "kind": "P",
+   "name": "Áo cổ cao xanh tro",
+   "family": "Đất",
+   "role": "Nam",
+   "side": "",
+   "desc": "Cổ bẻ cao gần cằm, đường nẹp đỏ uốn dọc vạt xanh xám. Phần sau ngắn hơn phía trước.",
+   "views": [
+    {
+     "path": "01-Trang-phuc/08-Mau-dat/P137-ao-co-cao-xanh-tro.webp",
+     "src": "https://www.99scw.cn/renwu/1124.html",
+     "title": "AN修仙人物 修仙05",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "M001",
+   "kind": "M",
+   "name": "Mặt nạ đen vẽ vàng",
+   "family": "Mặt nạ",
+   "role": "Mặt nạ",
+   "side": "L",
+   "desc": "Vệt mắt xanh sáng nằm dưới đường lá vàng. Cằm nhọn và hai tai vểnh nối tiếp đường vai của ám vệ.",
+   "views": [
+    {
+     "path": "02-Mat-na/M001-mat-na-den-ve-vang.png",
+     "src": "https://www.99scw.cn/daoju/102127.html",
+     "title": "面具",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "M002",
+   "kind": "M",
+   "name": "Mười mặt nạ yêu thú",
+   "family": "Mặt nạ",
+   "role": "Mặt nạ",
+   "side": "L",
+   "desc": "So các kiểu xoắn của sừng và bờ má. Có thể cho cả tông dùng một kiểu mắt, thay màu và sừng theo thứ bậc.",
+   "views": [
+    {
+     "path": "02-Mat-na/M002-muoi-mat-na-yeu-thu.png",
+     "src": "https://www.99scw.cn/daoju/102137.html",
+     "title": "面具",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "M003",
+   "kind": "M",
+   "name": "Mặt nạ quỷ sừng đỏ",
+   "family": "Mặt nạ",
+   "role": "Mặt nạ",
+   "side": "L",
+   "desc": "Nửa trán đen chuyển sang đỏ ở gò má. Gờ sừng dài vượt khỏi đường tóc.",
+   "views": [
+    {
+     "path": "02-Mat-na/M003-mat-na-quy-sung-do.png",
+     "src": "https://www.99scw.cn/daoju/9965.html",
+     "title": "面具",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "M004",
+   "kind": "M",
+   "name": "Bán diện xanh lam",
+   "family": "Mặt nạ",
+   "role": "Mặt nạ",
+   "side": "R",
+   "desc": "Mặt nạ nửa trên có sao ở trán và họa tiết giọt nước. Hợp với vai áo lam trắng và trang sức bạc.",
+   "views": [
+    {
+     "path": "02-Mat-na/M004-ban-dien-xanh-lam.png",
+     "src": "https://www.99scw.cn/daoju/9966.html",
+     "title": "面具1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "M005",
+   "kind": "M",
+   "name": "Mặt nạ đỏ vân trắng",
+   "family": "Mặt nạ",
+   "role": "Mặt nạ",
+   "side": "L",
+   "desc": "Nét trắng phân vùng trán và má, phần mắt đen kéo xéo lên thái dương.",
+   "views": [
+    {
+     "path": "02-Mat-na/M005-mat-na-do-van-trang.png",
+     "src": "https://www.99scw.cn/renwu/10031.html",
+     "title": "面具2",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "M006",
+   "kind": "M",
+   "name": "Mặt nạ tròn vân đối xứng",
+   "family": "Mặt nạ",
+   "role": "Mặt nạ",
+   "side": "L",
+   "desc": "Hai nửa mặt nâu đỏ đối xứng qua đường trắng. Các xoáy cuộn ở chân mày làm rõ dáng mắt.",
+   "views": [
+    {
+     "path": "02-Mat-na/M006-mat-na-tron-van-doi-xung.png",
+     "src": "https://www.99scw.cn/daoju/3415.html",
+     "title": "AN格式道具，面具",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T001",
+   "kind": "T",
+   "name": "Bạch hổ cánh bạc",
+   "family": "Hổ",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Hai cánh lông xám dựng cao sau vai. Vằn ở đuôi vẫn nhìn rõ khi thân hổ khuất sau cánh.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T001-bach-ho-canh-bac.png",
+     "src": "https://www.99scw.cn/daoju/9914.html",
+     "title": "白虎",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T002",
+   "kind": "T",
+   "name": "Cửu vĩ hồ",
+   "family": "Hồ ly",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Đuôi trắng xòe quạt, chóp đỏ rực cùng màu với vệt giữa trán. Thân nhỏ lọt giữa các đường cong lớn.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T002-cuu-vi-ho.png",
+     "src": "https://www.qudonghua.com/show/12_6608/",
+     "title": "九尾狐",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T003",
+   "kind": "T",
+   "name": "Minh hổ cánh tím",
+   "family": "Hổ",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Cánh màng thay cho cánh lông. Sọc lam sáng dưới bụng và hai sừng cong làm thay đổi cả dáng hổ khi nhìn ngang.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T003-minh-ho-canh-tim.png",
+     "src": "https://www.99scw.cn/daoju/9949.html",
+     "title": "冥虎",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T004",
+   "kind": "T",
+   "name": "Tiên lộc sừng lam",
+   "family": "Lộc và dê",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Lộc nhỏ lông trắng, sừng xanh chẻ nhánh, giữa trán có viên ngọc lớn. Chỏm lông ở đuôi lặp lại ngọn lửa lam.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T004-tien-loc-sung-lam.png",
+     "src": "https://www.99scw.cn/daoju/11451.html",
+     "title": "蓝仙鹿1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T005",
+   "kind": "T",
+   "name": "Thanh long bốn chân",
+   "family": "Rồng",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Thân rồng dài nhưng bám đất bằng bốn chân. Bờm trắng và đường lửa xanh chạy dọc sống lưng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T005-thanh-long-bon-chan.png",
+     "src": "https://www.99scw.cn/daoju/4314.html",
+     "title": "AN格式道具，青龙",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T006",
+   "kind": "T",
+   "name": "Vua dị thú",
+   "family": "Hổ",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Mặt hổ trắng còn giữ vằn. Cánh xanh đen chạm gần đất, hai mảng vàng lớn đánh dấu đầu vai.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T006-vua-di-thu.png",
+     "src": "https://www.99scw.cn/daoju/9920.html",
+     "title": "异兽之王",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T007",
+   "kind": "T",
+   "name": "Bạch lang",
+   "family": "Sói",
+   "role": "Thú thường",
+   "side": "",
+   "desc": "Lông trắng viền xám. Bảng có các dáng bước, ngồi, nằm và ngửa cổ tru để tham khảo cả bầy.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/01-Thu-thuong/T007-bach-lang.png",
+     "src": "https://www.99scw.cn/daoju/102149.html",
+     "title": "白狼",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T008",
+   "kind": "T",
+   "name": "Lang vương hỏa giác",
+   "family": "Sói",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Bờm đỏ nhô dựng như lửa, một sừng phát sáng giữa trán. Vai bè, tay dài và lưng thấp.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T008-lang-vuong-hoa-giac.png",
+     "src": "https://www.qudonghua.com/show/12_6535/",
+     "title": "狂暴狼人BOSS",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T009",
+   "kind": "T",
+   "name": "Cổ thụ thành tinh",
+   "family": "Mộc",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Mắt vàng nằm trong hốc vỏ cây. Cành khô mọc cong khỏi hai vai, dây leo ôm cổ tay. Có cả hình phía sau.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T009-co-thu-thanh-tinh.png",
+     "src": "https://www.99scw.cn/daoju/100078.html",
+     "title": "树妖",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T010",
+   "kind": "T",
+   "name": "Ứng long cánh ngọc",
+   "family": "Rồng",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Đầu và cổ rồng trên thân bốn chân, cánh chuyển màu vàng sang xanh ngọc. Lông đuôi cong thành một nét móc.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T010-ung-long-canh-ngoc.png",
+     "src": "https://www.99scw.cn/daoju/9939.html",
+     "title": "应龙",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T011",
+   "kind": "T",
+   "name": "Huyền Vũ kim giáp",
+   "family": "Rùa",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Rắn bạc quấn qua vai rùa đầu rồng. Vảy nhỏ của rắn tương phản với từng mảng mai vàng lớn.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T011-huyen-vu-kim-giap.png",
+     "src": "https://www.99scw.cn/daoju/9948.html",
+     "title": "玄武",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T012",
+   "kind": "T",
+   "name": "Chu Tước ba dáng",
+   "family": "Chim",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Bộ lông đỏ có viền vàng lượn theo cánh. Ba dáng cho thấy đuôi xếp lại và bung ra khi bay.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T012-chu-tuoc-ba-dang.png",
+     "src": "https://www.99scw.cn/daoju/102156.html",
+     "title": "神兽朱雀",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T013",
+   "kind": "T",
+   "name": "Hổ rừng",
+   "family": "Hổ",
+   "role": "Thú thường",
+   "side": "",
+   "desc": "Thân cam vằn đen với cả dáng đi, nằm và xoay lưng. Dùng để giữ cấu trúc chân và vị trí vằn khi biến hóa.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/01-Thu-thuong/T013-ho-rung.png",
+     "src": "https://www.99scw.cn/daoju/102193.html",
+     "title": "老虎东北虎",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T014",
+   "kind": "T",
+   "name": "Hổ trắng non",
+   "family": "Hổ",
+   "role": "Thú thường",
+   "side": "",
+   "desc": "Bàn chân lớn so với đầu, vằn ngắn, mõm tròn. Có cả dáng nằm nghiêng và ngồi.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/01-Thu-thuong/T014-ho-trang-non.png",
+     "src": "https://www.99scw.cn/daoju/102158.html",
+     "title": "白虎老虎",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T015",
+   "kind": "T",
+   "name": "Bạch hổ hai sừng",
+   "family": "Hổ",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Hai sừng nhỏ thò qua lớp lông trán. Bờm dưới hàm dài hẳn khi nhìn chính diện.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T015-bach-ho-hai-sung.png",
+     "src": "https://www.99scw.cn/daoju/102157.html",
+     "title": "兽白虎",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T016",
+   "kind": "T",
+   "name": "Hổ trắng cánh lông",
+   "family": "Hổ",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Lông cánh trắng gần như hòa với thân. Chiếc đuôi vằn đen cong lên giúp đọc được dáng từ xa.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T016-ho-trang-canh-long.png",
+     "src": "https://www.99scw.cn/daoju/4320.html",
+     "title": "AN格式道具，白虎",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T017",
+   "kind": "T",
+   "name": "Thú băng đốm lam",
+   "family": "Hổ",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Chỏm bờm xanh lơ dựng ngược, chân đốm và đuôi cong. Mõm rộng vẫn giữ vẻ non.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T017-thu-bang-dom-lam.png",
+     "src": "https://www.99scw.cn/daoju/11454.html",
+     "title": "碎冰兽",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T018",
+   "kind": "T",
+   "name": "Sói xám theo đàn",
+   "family": "Sói",
+   "role": "Thú thường",
+   "side": "",
+   "desc": "Lông đậm trên lưng, ngực nhạt. Nhiều tư thế rình, chạy và cúi đầu trong cùng một bảng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/01-Thu-thuong/T018-soi-xam-theo-dan.png",
+     "src": "https://www.99scw.cn/daoju/102189.html",
+     "title": "野狼多视角",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T019",
+   "kind": "T",
+   "name": "Lang yêu lưng gù",
+   "family": "Sói",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Bờm bạc dốc về sau, vai và tay trước rất dài. Dáng đứng hai chân vẫn giữ chiếc mõm sói.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T019-lang-yeu-lung-gu.png",
+     "src": "https://www.qudonghua.com/show/12_6540/",
+     "title": "狼人",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T020",
+   "kind": "T",
+   "name": "U linh lang",
+   "family": "Sói",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Dáng sói đứng gần như trong suốt, chỉ còn các mảng lam nhạt ở vai và bờm.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T020-u-linh-lang.png",
+     "src": "https://www.qudonghua.com/show/12_6560/",
+     "title": "幽灵狼",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T021",
+   "kind": "T",
+   "name": "Lang nhân vai da",
+   "family": "Sói",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Bờm trắng nhô khỏi tấm da nâu. Hai cẳng tay quấn vải và phần lưng phủ lông được vẽ rõ ở mặt sau.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T021-lang-nhan-vai-da.png",
+     "src": "https://www.99scw.cn/renwu/10673.html",
+     "title": "狼人",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T022",
+   "kind": "T",
+   "name": "Lang yêu lông nâu",
+   "family": "Sói",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Cổ to, lông gáy dựng thành dải, hai cổ tay quấn xanh. Dây đai vắt ngang lưng, đuôi lộ ở dưới.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T022-lang-yeu-long-nau.png",
+     "src": "https://www.99scw.cn/renwu/198052.html",
+     "title": "狼人-传奇",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T023",
+   "kind": "T",
+   "name": "Địa ngục khuyển",
+   "family": "Sói",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Cổ, chân và đuôi chia thành từng khoang giáp đen có khe đỏ. Phần đuôi cong như đuôi bọ cạp.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T023-dia-nguc-khuyen.png",
+     "src": "https://www.qudonghua.com/show/12_6619/",
+     "title": "地狱犬",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T024",
+   "kind": "T",
+   "name": "Cáo lông đỏ",
+   "family": "Hồ ly",
+   "role": "Thú thường",
+   "side": "",
+   "desc": "Chân đen, ngực trắng và đuôi chấm trắng. Nhiều dáng chạy nhảy và cúi rạp sát đất.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/01-Thu-thuong/T024-cao-long-do.png",
+     "src": "https://www.99scw.cn/daoju/102160.html",
+     "title": "狐狸",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T025",
+   "kind": "T",
+   "name": "Tiểu hồ vân hồng",
+   "family": "Hồ ly",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Đuôi lớn gần bằng cả thân. Vệt xoắn hồng ở vai và đùi lặp lại dấu giữa trán.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T025-tieu-ho-van-hong.png",
+     "src": "https://www.99scw.cn/daoju/11459.html",
+     "title": "狐狸",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T026",
+   "kind": "T",
+   "name": "Hồ tiên chín đuôi",
+   "family": "Hồ ly",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Tai trắng dựng trên tóc bạc, chín đuôi hồng bung mạnh về phía sau. Hợp để nối hình thú với dáng người.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T026-ho-tien-chin-duoi.png",
+     "src": "https://www.99scw.cn/renwu/4132.html",
+     "title": "AN人物带万能动作，狐仙",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T027",
+   "kind": "T",
+   "name": "Hồ yêu choàng lông đỏ",
+   "family": "Hồ ly",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Tai cáo đen và tóc đỏ. Khi quay lưng, khăn trùm trắng phủ xuống giữa hai chùm lông đuôi lớn.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T027-ho-yeu-choang-long-do.png",
+     "src": "https://www.99scw.cn/renwu/100286.html",
+     "title": "狐妖",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T028",
+   "kind": "T",
+   "name": "Ấu thú tai kép",
+   "family": "Lộc và dê",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Tai dài rủ dưới một cặp tai ngắn, chân có móng đen. Đốm vàng trên đuôi khớp với nét vẽ trán.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T028-au-thu-tai-kep.png",
+     "src": "https://www.99scw.cn/daoju/11461.html",
+     "title": "可爱异兽",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T029",
+   "kind": "T",
+   "name": "Linh dương sừng xoắn",
+   "family": "Lộc và dê",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Hai sừng đỏ cuộn gần kín đầu. Phần đuôi mảnh vươn dài như cành cây trụi lá.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T029-linh-duong-sung-xoan.png",
+     "src": "https://www.qudonghua.com/show/12_6584/",
+     "title": "灵羊",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T030",
+   "kind": "T",
+   "name": "Bạch mã yên ngà",
+   "family": "Thú cưỡi",
+   "role": "Thú thường",
+   "side": "",
+   "desc": "Yên và dây cương ánh vàng, tua đỏ nhỏ buông xuống ngực. Có đủ mặt trước, bên và sau.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/01-Thu-thuong/T030-bach-ma-yen-nga.webp",
+     "src": "https://www.99scw.cn/daoju/102267.html",
+     "title": "白马",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T031",
+   "kind": "T",
+   "name": "Hắc mã một sừng",
+   "family": "Thú cưỡi",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Một sừng mảnh giữa trán, bờm đỏ và yên xanh đậm viền vàng. Giữ dáng ngựa rõ khi nhìn ngang.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T031-hac-ma-mot-sung.png",
+     "src": "https://www.qudonghua.com/show/12_6630/",
+     "title": "独角兽战马",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T032",
+   "kind": "T",
+   "name": "Hạc đỉnh son",
+   "family": "Chim",
+   "role": "Thú thường",
+   "side": "",
+   "desc": "Đỉnh đầu đỏ, cổ và đuôi đen. Dáng đứng gập cổ và dáng bay thẳng cổ nằm cạnh nhau.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/01-Thu-thuong/T032-hac-dinh-son.png",
+     "src": "https://www.99scw.cn/daoju/102148.html",
+     "title": "仙鹤1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T033",
+   "kind": "T",
+   "name": "Ưng cánh đen",
+   "family": "Chim",
+   "role": "Thú thường",
+   "side": "",
+   "desc": "Đầu và đuôi trắng nổi bật giữa cánh đen, có cả dáng xòe cánh và chúc đầu.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/01-Thu-thuong/T033-ung-canh-den.jpg",
+     "src": "https://www.99scw.cn/daoju/3476.html",
+     "title": "AN格式动物异兽，雕",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T034",
+   "kind": "T",
+   "name": "Quạ bóng đêm",
+   "family": "Chim",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Một màu gần đen phủ toàn thân. Mép cánh xẻ sâu và chân co lên làm dáng bay sắc hơn.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T034-qua-bong-dem.png",
+     "src": "https://www.qudonghua.com/show/12_6590/",
+     "title": "乌鸦怪",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T035",
+   "kind": "T",
+   "name": "Phượng lửa xòe cánh",
+   "family": "Chim",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Hai cánh mở thành chữ V, lông đuôi vàng cam uốn thành nhiều dải có mắt ở đầu.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T035-phuong-lua-xoe-canh.png",
+     "src": "https://www.99scw.cn/daoju/11214.html",
+     "title": "朱雀",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T036",
+   "kind": "T",
+   "name": "Chu Tước bốn chân",
+   "family": "Chim",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Đầu chim lửa ghép với thân bốn chân, đuôi cong lửa ở cuối. Mẫu lai giữa chim và thú trên cạn.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T036-chu-tuoc-bon-chan.png",
+     "src": "https://www.99scw.cn/daoju/4317.html",
+     "title": "AN格式道具，朱雀",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T037",
+   "kind": "T",
+   "name": "Hỏa điểu",
+   "family": "Chim",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Lông đuôi tản thành vệt lửa. Hợp làm bóng chim hiện ra trước khi chủ nhân đáp xuống.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T037-hoa-dieu.png",
+     "src": "https://www.qudonghua.com/show/10_1862/",
+     "title": "朱雀 火鸟",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T038",
+   "kind": "T",
+   "name": "Kỳ lân hoàng kim",
+   "family": "Rồng",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Bờm dài vàng ruộm, hai chân trước chống thấp, khăn đỏ buộc quanh cổ có một hạt ngọc lục.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T038-ky-lan-hoang-kim.png",
+     "src": "https://www.99scw.cn/daoju/4319.html",
+     "title": "AN格式道具，麒麟",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T039",
+   "kind": "T",
+   "name": "Thanh long thân dài",
+   "family": "Rồng",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Dáng lượn dọc như chữ S, bờm xanh rêu tỏa quanh đầu. Bốn chân ngắn cách xa nhau trên thân.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T039-thanh-long-than-dai.png",
+     "src": "https://www.99scw.cn/daoju/3461.html",
+     "title": "AN格式动物异兽，龙",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T040",
+   "kind": "T",
+   "name": "Hoàng long non",
+   "family": "Rồng",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Bụng vàng nhạt chia đốt, cặp sừng ngắn và móng sẫm. Có mặt trước, bên và dáng lao thấp.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T040-hoang-long-non.png",
+     "src": "https://www.99scw.cn/daoju/102154.html",
+     "title": "神兽黄龙",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T041",
+   "kind": "T",
+   "name": "Kim long cuộn mình",
+   "family": "Rồng",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Các khoanh thân vàng ép vào nhau thành một khối tròn. Đầu và hai vuốt hướng về phía trước.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T041-kim-long-cuon-minh.png",
+     "src": "https://www.qudonghua.com/show/12_6604/",
+     "title": "黄龙",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T042",
+   "kind": "T",
+   "name": "Cốt long tí hon",
+   "family": "Rồng",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Đầu to, cánh xương nhỏ, đuôi dài kết lại bằng mấy gai hình thoi. Thân đen chỉ điểm đỏ và tím.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T042-cot-long-ti-hon.png",
+     "src": "https://www.qudonghua.com/show/12_6317/",
+     "title": "骨龙宠物",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T043",
+   "kind": "T",
+   "name": "Hỏa long cánh rực",
+   "family": "Rồng",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Cánh màng và sống đuôi cùng có viền lửa vàng. Mảng vảy đỏ giữ rõ đường thân ở giữa quầng sáng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T043-hoa-long-canh-ruc.png",
+     "src": "https://www.99scw.cn/daoju/100057.html",
+     "title": "火龙",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T044",
+   "kind": "T",
+   "name": "Cự long nhiều đầu",
+   "family": "Rồng",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Cụm đầu tối xếp sát nhau, phía sau là cánh bạc có gân đen dài. Dễ nhận ra khi vẽ thành bóng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T044-cu-long-nhieu-dau.jpg",
+     "src": "https://www.99scw.cn/daoju/4296.html",
+     "title": "AN格式道具，泰坦巨龙",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T045",
+   "kind": "T",
+   "name": "Long vương vảy băng",
+   "family": "Rồng",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Sừng lam, bờm bạc, chân rồng và đuôi dài. Giữ dáng người ở phần ngực để chuyển từ hình thú.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T045-long-vuong-vay-bang.png",
+     "src": "https://www.99scw.cn/renwu/10604.html",
+     "title": "龙族-龙王",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T046",
+   "kind": "T",
+   "name": "Rắn nâu cuộn mình",
+   "family": "Rắn",
+   "role": "Thú thường",
+   "side": "",
+   "desc": "Đốm sẫm nằm sát lưng. Hai kiểu cuộn cho thấy vị trí đầu, phần bụng lộ ra và chóp đuôi.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/01-Thu-thuong/T046-ran-nau-cuon-minh.webp",
+     "src": "https://www.99scw.cn/daoju/102257.html",
+     "title": "蛇1",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T047",
+   "kind": "T",
+   "name": "Mãng xà có sừng",
+   "family": "Rắn",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Mang xòe rộng như tán quạt, vảy sống lưng xanh đậm và bụng đồng. Cặp sừng ngược tạo dáng đầu rồng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T047-mang-xa-co-sung.png",
+     "src": "https://www.99scw.cn/daoju/100079.html",
+     "title": "蛇",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T048",
+   "kind": "T",
+   "name": "Ma xà giáp đen",
+   "family": "Rắn",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Vảy chia đốt như giáp, mắt đỏ và phần chót đuôi màu bạc. Thân rắn cuộn thành hai tầng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T048-ma-xa-giap-den.png",
+     "src": "https://www.qudonghua.com/show/12_6617/",
+     "title": "魔蛇",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T049",
+   "kind": "T",
+   "name": "Giao xà hai sừng",
+   "family": "Rắn",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Hai sừng thẳng rất dài, thân lam đậm và bụng xanh lơ. Vòng cuộn cao hơn đỉnh đầu.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T049-giao-xa-hai-sung.png",
+     "src": "https://www.qudonghua.com/show/12_6596/",
+     "title": "蛟蛇",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T050",
+   "kind": "T",
+   "name": "Bát Kỳ đại xà",
+   "family": "Rắn",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Nhiều cổ đen vươn lệch độ cao từ một cụm vòng thân. Mỗi miệng đỏ nằm ở một hướng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T050-bat-ky-dai-xa.png",
+     "src": "https://www.99scw.cn/daoju/4330.html",
+     "title": "AN格式道具，八岐大蛇",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T051",
+   "kind": "T",
+   "name": "Xà nữ kim quan",
+   "family": "Rắn",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Miện vàng rộng, áo đỏ ngắn và thân rắn đỏ nhạt dần về bụng. Hợp để chuyển sang dạng bán nhân.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T051-xa-nu-kim-quan.png",
+     "src": "https://www.99scw.cn/daoju/4334.html",
+     "title": "AN格式道具，蛇人",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T052",
+   "kind": "T",
+   "name": "Xà nữ vảy lam",
+   "family": "Rắn",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Tóc xanh hòa vào màu đuôi dài. Ở mặt sau có thể thấy thân rắn uốn thành vòng đỡ lưng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T052-xa-nu-vay-lam.png",
+     "src": "https://www.99scw.cn/renwu/198095.html",
+     "title": "海蛇精蛇人女",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T053",
+   "kind": "T",
+   "name": "Rùa xanh",
+   "family": "Rùa",
+   "role": "Thú thường",
+   "side": "",
+   "desc": "Mai chia ô, bụng vàng nhạt. Dáng rùa đi bốn chân và dựng người có trong cùng hình.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/01-Thu-thuong/T053-rua-xanh.png",
+     "src": "https://www.99scw.cn/daoju/197171.html",
+     "title": "乌龟",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T054",
+   "kind": "T",
+   "name": "Hỏa quy",
+   "family": "Rùa",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Mai đỏ có các vạch vàng và nút hình thoi. Ngọn lửa nhỏ thay cho chót đuôi.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T054-hoa-quy.png",
+     "src": "https://www.qudonghua.com/show/12_6525/",
+     "title": "火焰龟",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T055",
+   "kind": "T",
+   "name": "Sơn quy cổ thụ",
+   "family": "Rùa",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Mai đen rộng như một hòn đảo, trên lưng mọc trọn một cây tán xanh. Mảng đầu thấp sát đất.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T055-son-quy-co-thu.png",
+     "src": "https://www.qudonghua.com/show/12_6591/",
+     "title": "龟怪",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T056",
+   "kind": "T",
+   "name": "Long quy lưng ngọc",
+   "family": "Rùa",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Đầu rồng có râu vàng trên thân rùa, mai xanh nổi gờ đỏ. Có hình chính diện, phía sau và mặt bụng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T056-long-quy-lung-ngoc.png",
+     "src": "https://www.99scw.cn/daoju/102155.html",
+     "title": "神兽玄武",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T057",
+   "kind": "T",
+   "name": "Huyền Vũ đuôi rắn",
+   "family": "Rùa",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Đầu rồng cổ dài ở trước, đuôi vươn lên thành một đầu rắn ở sau. Mai bạc lượn như sóng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T057-huyen-vu-duoi-ran.png",
+     "src": "https://www.99scw.cn/daoju/4322.html",
+     "title": "AN格式道具，玄武",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T058",
+   "kind": "T",
+   "name": "Hắc hùng",
+   "family": "Gấu và vượn",
+   "role": "Thú thường",
+   "side": "",
+   "desc": "Hình đứng hai chân, đi bốn chân và nằm cuộn. Mõm nâu sáng giúp nhận ra hướng mặt trên nền lông tối.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/01-Thu-thuong/T058-hac-hung.png",
+     "src": "https://www.99scw.cn/daoju/102194.html",
+     "title": "黑熊狗熊熊瞎子",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T059",
+   "kind": "T",
+   "name": "Hùng yêu đai đỏ",
+   "family": "Gấu và vượn",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Thân gấu chuyển sang dáng người, vai lớn và bàn tay dài. Đai đỏ nhỏ ôm phần bụng tròn.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T059-hung-yeu-dai-do.png",
+     "src": "https://www.99scw.cn/daoju/100073.html",
+     "title": "熊妖",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T060",
+   "kind": "T",
+   "name": "Cự viên lông đen",
+   "family": "Gấu và vượn",
+   "role": "Thú thường",
+   "side": "",
+   "desc": "Hai tay chống đất tạo thành một vòm rộng. Lông xám ở lưng và cánh tay tách khỏi ngực đen.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/01-Thu-thuong/T060-cu-vien-long-den.png",
+     "src": "https://www.99scw.cn/daoju/9881.html",
+     "title": "猩猩",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T061",
+   "kind": "T",
+   "name": "Xích viên",
+   "family": "Gấu và vượn",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Lông đỏ dày trên vai và cẳng tay. Mảng da ở giữa thân sáng, khố nâu giúp gợi dáng đã hóa hình.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T061-xich-vien.png",
+     "src": "https://www.99scw.cn/daoju/100063.html",
+     "title": "红毛猩猩",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T062",
+   "kind": "T",
+   "name": "Lợn rừng bờm xám",
+   "family": "Trâu và lợn",
+   "role": "Thú thường",
+   "side": "",
+   "desc": "Lưng vồng, chân ngắn, mõm dài và hai nanh cong thấp. Chùm lông gáy phủ tới gần tai.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/01-Thu-thuong/T062-lon-rung-bom-xam.png",
+     "src": "https://www.99scw.cn/daoju/3455.html",
+     "title": "AN格式动物异兽，野猪",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T063",
+   "kind": "T",
+   "name": "Trư yêu nanh cong",
+   "family": "Trâu và lợn",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Giữ mõm, tai và bờm lợn rừng trên dáng người có vai lớn. Bảng cho thấy đường bờm chạy dọc lưng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T063-tru-yeu-nanh-cong.png",
+     "src": "https://www.99scw.cn/renwu/197599.html",
+     "title": "猪妖野猪怪",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T064",
+   "kind": "T",
+   "name": "Ngưu yêu sừng ngang",
+   "family": "Trâu và lợn",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Sừng nở ngang qua hai bên thái dương, móng chẻ và chùm lông thô quanh hông. Có hình trước và sau.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T064-nguu-yeu-sung-ngang.png",
+     "src": "https://www.99scw.cn/renwu/198053.html",
+     "title": "牛人-传奇",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T065",
+   "kind": "T",
+   "name": "Ngưu vương choàng đỏ",
+   "family": "Trâu và lợn",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Lớp lông nâu xòe kín vai, cặp sừng lớn ôm hai bên đầu. Áo choàng đỏ gần chạm gót.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T065-nguu-vuong-choang-do.png",
+     "src": "https://www.99scw.cn/renwu/10601.html",
+     "title": "牛魔",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T066",
+   "kind": "T",
+   "name": "Tượng yêu giáp gai",
+   "family": "Trâu và lợn",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Vòi dài giữa hai ngà trắng, giáp xám phủ từ vai đến cổ tay. Một khóa tròn vàng đặt giữa bụng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T066-tuong-yeu-giap-gai.png",
+     "src": "https://www.99scw.cn/daoju/100068.html",
+     "title": "象妖",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T067",
+   "kind": "T",
+   "name": "Tiểu yêu đeo chuông",
+   "family": "Trâu và lợn",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Hai sừng ngắn nổi khỏi lông trắng, vòng chuông vàng quanh cổ và chiếc đuôi cong. Có dáng quay lưng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T067-tieu-yeu-deo-chuong.png",
+     "src": "https://www.99scw.cn/daoju/102270.html",
+     "title": "小妖怪",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T068",
+   "kind": "T",
+   "name": "Chồn vàng",
+   "family": "Chồn",
+   "role": "Thú thường",
+   "side": "",
+   "desc": "Cổ dài, lưng thon, đuôi nằm ngang. Nhiều tư thế ngửi, đứng dậy và chạy sát mặt đất.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/01-Thu-thuong/T068-chon-vang.png",
+     "src": "https://www.99scw.cn/daoju/102186.html",
+     "title": "大仙黄鼠狼",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T069",
+   "kind": "T",
+   "name": "Chồn đeo túi",
+   "family": "Chồn",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Thân chồn dựng thẳng, có khăn choàng và túi nhỏ sau lưng. Dùng cho vai dẫn đường.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T069-chon-deo-tui.png",
+     "src": "https://www.99scw.cn/daoju/100055.html",
+     "title": "黄鼠狼",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T070",
+   "kind": "T",
+   "name": "Ong kim",
+   "family": "Ong và kiến",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Mắt lớn trên đầu đỏ, một mũi ngòi cong ở bụng. Dáng nhỏ gọn hợp với đám ong bay dày.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T070-ong-kim.png",
+     "src": "https://www.qudonghua.com/show/12_6520/",
+     "title": "大针蜂",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T071",
+   "kind": "T",
+   "name": "Ong giáp đen",
+   "family": "Ong và kiến",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Mắt vàng chiếm gần hết đầu, lớp giáp đen bao bụng, hai mấu vàng trên lưng giữ gốc cánh.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T071-ong-giap-den.png",
+     "src": "https://www.qudonghua.com/show/12_6516/",
+     "title": "超大针蜂",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T072",
+   "kind": "T",
+   "name": "Ong chúa cánh đỏ",
+   "family": "Ong và kiến",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Cánh đỏ tím hạ dài như vạt áo, giáp ngực vàng và hai râu mảnh nhô cao. Giữ lại bảng màu của đàn ong.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T072-ong-chua-canh-do.png",
+     "src": "https://www.qudonghua.com/show/12_6582/",
+     "title": "蜂王",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T073",
+   "kind": "T",
+   "name": "Kiến vương",
+   "family": "Ong và kiến",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Các đốt thân thắt lại rõ ở eo. Phần bụng nở như váy giáp, cặp râu và hai sừng nhỏ chĩa ra sau.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T073-kien-vuong.png",
+     "src": "https://www.qudonghua.com/show/12_6586/",
+     "title": "蚁王",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T074",
+   "kind": "T",
+   "name": "Rùa đeo cánh ong",
+   "family": "Ong và kiến",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Mai rùa đổi thành sọc nâu vàng của ong, trên lưng có hai cánh mỏng. Ba góc cho thấy cách nối cánh và mai.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T074-rua-deo-canh-ong.png",
+     "src": "https://www.99scw.cn/renwu/197601.html",
+     "title": "龟蜜（三视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T075",
+   "kind": "T",
+   "name": "Nhện giăng tơ",
+   "family": "Nhện và bọ cạp",
+   "role": "Thú thường",
+   "side": "",
+   "desc": "Các dáng nhện nhỏ xòe chân, rơi theo sợi tơ và đậu trên lưới.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/01-Thu-thuong/T075-nhen-giang-to.png",
+     "src": "https://www.qudonghua.com/show/12_7835/",
+     "title": "蜘蛛2",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T076",
+   "kind": "T",
+   "name": "Nhện xương",
+   "family": "Nhện và bọ cạp",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Các chân đốt xương vươn quanh mũ trùm xám. Phần thân rất nhỏ so với khung chân.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T076-nhen-xuong.png",
+     "src": "https://www.qudonghua.com/show/12_6561/",
+     "title": "蜘蛛怪",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T077",
+   "kind": "T",
+   "name": "Nhện khổng lồ giáp tím",
+   "family": "Nhện và bọ cạp",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Mai tím mọc gai trắng, hai chân trước dựng cao. Hai cặp chân sau cong qua lưng như chiếc lồng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T077-nhen-khong-lo-giap-tim.png",
+     "src": "https://www.qudonghua.com/show/12_6568/",
+     "title": "紫色巨大蜘蛛怪",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T078",
+   "kind": "T",
+   "name": "Nhện cánh bướm",
+   "family": "Nhện và bọ cạp",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Cánh bướm xanh tím mở trên lưng nhện đen. Các đốm sáng trên cánh nối tiếp sọc tím ở chân.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T078-nhen-canh-buom.png",
+     "src": "https://www.qudonghua.com/show/12_6624/",
+     "title": "蜘蛛精",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T079",
+   "kind": "T",
+   "name": "Nhện chúa tóc bạc",
+   "family": "Nhện và bọ cạp",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Thân trên hóa thành thiếu nữ tóc bạc. Phần bụng xanh đêm có vệt sáng như sao và chân nhọn vân tím.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T079-nhen-chua-toc-bac.png",
+     "src": "https://www.99scw.cn/renwu/197041.html",
+     "title": "蜘蛛精",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T080",
+   "kind": "T",
+   "name": "Nhện tinh khoác lụa lam",
+   "family": "Nhện và bọ cạp",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Dáng người với cụm gai bạc xòe sau đầu. Váy xanh đậm kéo ra sau thành dải dài như tơ.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T080-nhen-tinh-khoac-lua-lam.png",
+     "src": "https://www.99scw.cn/renwu/10602.html",
+     "title": "蜘蛛精",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T081",
+   "kind": "T",
+   "name": "Bọ cạp đỏ",
+   "family": "Nhện và bọ cạp",
+   "role": "Thú thường",
+   "side": "",
+   "desc": "Hai càng đỏ gần đối xứng, đốt đuôi cong thành móc cao trên lưng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/01-Thu-thuong/T081-bo-cap-do.png",
+     "src": "https://www.qudonghua.com/show/12_7837/",
+     "title": "蝎子",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T082",
+   "kind": "T",
+   "name": "Bọ cạp giáp đá",
+   "family": "Nhện và bọ cạp",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Đuôi cuộn kín phía sau lớp mai than chì. Một mắt đỏ nằm ở giữa các mảng giáp.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T082-bo-cap-giap-da.png",
+     "src": "https://www.qudonghua.com/show/12_6615/",
+     "title": "蝎子精",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T083",
+   "kind": "T",
+   "name": "Gốc cây lên mầm",
+   "family": "Mộc",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Mắt vàng tròn dưới vân gỗ, một mầm hai lá mọc ngay trên mặt cắt. Bóng dáng gọn như khúc củi.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T083-goc-cay-len-mam.png",
+     "src": "https://www.qudonghua.com/show/12_6555/",
+     "title": "树根",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T084",
+   "kind": "T",
+   "name": "Hoa yêu",
+   "family": "Mộc",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Một bóng người bé xíu ngồi trong lòng hoa. Rễ lá bên dưới uốn thành vòng gai quanh thân.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T084-hoa-yeu.png",
+     "src": "https://www.qudonghua.com/show/12_6605/",
+     "title": "花精",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T085",
+   "kind": "T",
+   "name": "Mộc linh lá giáp",
+   "family": "Mộc",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Từng lớp lá xếp thành hình người. Đôi nhánh non mọc lên khỏi đầu, tay áo dài như lá liễu.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T085-moc-linh-la-giap.png",
+     "src": "https://www.qudonghua.com/show/12_6606/",
+     "title": "草精战士",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T086",
+   "kind": "T",
+   "name": "Gốc quỷ",
+   "family": "Mộc",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Mắt và miệng phát sáng từ các hốc đen trên thân gỗ cháy, nhánh khô hóa thành tay.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T086-goc-quy.png",
+     "src": "https://www.qudonghua.com/show/12_6518/",
+     "title": "大树根",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T087",
+   "kind": "T",
+   "name": "Thụ vệ",
+   "family": "Mộc",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Khớp tay và thân ghép từ các thân cây riêng. Tán xanh nhỏ mọc trên vai, bàn tay to như gốc cổ thụ.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T087-thu-ve.png",
+     "src": "https://www.qudonghua.com/show/12_6589/",
+     "title": "树怪",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T088",
+   "kind": "T",
+   "name": "Liễu thần",
+   "family": "Mộc",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Hai nhánh lá hình cánh cung từ phía lưng vươn qua vai. Thân áo trắng pha xanh non, gấu như phiến lá.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T088-lieu-than.png",
+     "src": "https://www.99scw.cn/renwu/197698.html",
+     "title": "修仙女柳神",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T089",
+   "kind": "T",
+   "name": "Sò ngậm châu",
+   "family": "Thủy tộc",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Nắp vỏ hai màu hé mở để lộ chấm sáng trong miệng. Viên tròn trên đỉnh nhắc lại hình viên ngọc.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T089-so-ngam-chau.png",
+     "src": "https://www.qudonghua.com/show/12_6554/",
+     "title": "扇贝精",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T090",
+   "kind": "T",
+   "name": "Cua ẩn vỏ ốc",
+   "family": "Thủy tộc",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Vỏ xám có gai và các mẩu vỏ sò bám trên thành. Hai càng xanh băng nổi hẳn khỏi hốc tối.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T090-cua-an-vo-oc.png",
+     "src": "https://www.qudonghua.com/show/12_6539/",
+     "title": "蓝色子巨蟹",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T091",
+   "kind": "T",
+   "name": "Cua yêu càng thép",
+   "family": "Thủy tộc",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Cặp càng rộng che nửa thân, trên lưng có nhiều gai ngắn. Mảng bụng trắng tách hai cụm chân.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T091-cua-yeu-cang-thep.png",
+     "src": "https://www.qudonghua.com/show/12_6592/",
+     "title": "蟹怪 3",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T092",
+   "kind": "T",
+   "name": "Bạch tuộc đốm lục",
+   "family": "Thủy tộc",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Các tua tím xòe ra quanh một khối tròn có mắt, điểm những chấm xanh lục nổi rõ.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T092-bach-tuoc-dom-luc.png",
+     "src": "https://www.qudonghua.com/show/12_6607/",
+     "title": "章鱼怪",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T093",
+   "kind": "T",
+   "name": "Yêu vương vực sâu",
+   "family": "Thủy tộc",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Tua dài che khuôn mặt, hàng giác hút nhỏ lặp lại trên vai. Bản trước và sau đều thấy rõ lớp da xanh sẫm.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T093-yeu-vuong-vuc-sau.png",
+     "src": "https://www.99scw.cn/renwu/197042.html",
+     "title": "章鱼怪",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T094",
+   "kind": "T",
+   "name": "Giao nhân vảy biếc",
+   "family": "Thủy tộc",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Đuôi cá xanh, tóc đen, vây trong suốt ở hai bên tai. Vương miện có hai cánh nhỏ cùng màu với vây.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T094-giao-nhan-vay-biec.png",
+     "src": "https://www.99scw.cn/renwu/10110.html",
+     "title": "鱼人族-汐月",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T095",
+   "kind": "T",
+   "name": "Thạch nhân lục hỏa",
+   "family": "Nham và băng",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Khớp và khe đá lộ lửa lục. Mảnh vai và nắm tay như đang lơ lửng quanh lõi.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T095-thach-nhan-luc-hoa.png",
+     "src": "https://www.qudonghua.com/show/12_6521/",
+     "title": "地狱火",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T096",
+   "kind": "T",
+   "name": "Băng ma",
+   "family": "Nham và băng",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Thân đá xám xen khối băng phát sáng. Hai tay lớn gần bằng thân nhưng phần dưới rất nhẹ.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T096-bang-ma.png",
+     "src": "https://www.qudonghua.com/show/12_6579/",
+     "title": "冰魔",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T097",
+   "kind": "T",
+   "name": "Băng phách",
+   "family": "Nham và băng",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Khoang tối dưới mũ chỉ có đôi mắt xanh, lửa lạnh bám trên mép áo rách.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T097-bang-phach.png",
+     "src": "https://www.qudonghua.com/show/12_6514/",
+     "title": "冰魄",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T098",
+   "kind": "T",
+   "name": "Tiểu khô lâu",
+   "family": "U minh",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Mũ tròn sẫm có chóp đơn, lộ hốc mắt đen. Dáng thấp và tròn để đứng thành hàng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T098-tieu-kho-lau.png",
+     "src": "https://www.qudonghua.com/show/12_6534/",
+     "title": "骷髅小兵",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T099",
+   "kind": "T",
+   "name": "Khô lâu vương",
+   "family": "U minh",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Miện vàng thay mũ sắt thường, vai nở và áo choàng đỏ vượt khỏi đường lưng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T099-kho-lau-vuong.png",
+     "src": "https://www.qudonghua.com/show/12_6533/",
+     "title": "骷髅王",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T100",
+   "kind": "T",
+   "name": "Cốt thú sừng lục",
+   "family": "U minh",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Đầu lâu có sừng xanh, hai cẳng trước chống sát đất. Vòng xương sườn tạo vệt sáng ngang thân.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T100-cot-thu-sung-luc.png",
+     "src": "https://www.99scw.cn/daoju/100061.html",
+     "title": "骷髅怪",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T101",
+   "kind": "T",
+   "name": "Cốt ma gai trắng",
+   "family": "U minh",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Cột gai trắng chạy từ đầu tới vai và hai cánh tay. Dáng khom kéo dài phần chân tối phía sau.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T101-cot-ma-gai-trang.png",
+     "src": "https://www.99scw.cn/daoju/11216.html",
+     "title": "怪物",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T102",
+   "kind": "T",
+   "name": "Xà ảnh nhiều đầu",
+   "family": "U minh",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Khối đỏ ở giữa tỏa ra nhiều cổ đen mảnh, mỗi đầu vươn một hướng. Hợp làm bóng quái hiện trên vách.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T102-xa-anh-nhieu-dau.png",
+     "src": "https://www.99scw.cn/daoju/1516.html",
+     "title": "AN格式究极异兽2",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T103",
+   "kind": "T",
+   "name": "Tướng Liễu",
+   "family": "U minh",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Bóng rắn tím trong suốt lượn quanh nhân vật đeo mặt nạ, áo đỏ sẫm và vai lông đen.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T103-tuong-lieu.png",
+     "src": "https://www.99scw.cn/renwu/197101.html",
+     "title": "相柳",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T104",
+   "kind": "T",
+   "name": "Quỷ đạo chí tôn",
+   "family": "U minh",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Màn đỏ phủ kín khuôn mặt, nhiều bóng đen lơ lửng quanh áo. Góc sau chìm dần trong làn khí tím.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T104-quy-dao-chi-ton.png",
+     "src": "https://www.99scw.cn/renwu/197539.html",
+     "title": "鬼道至尊",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T105",
+   "kind": "T",
+   "name": "Thi vương",
+   "family": "U minh",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Sau lưng là các mảng phù và khí tím, hai vai không cân nhau. Tóc đen rất dài phủ lên cả áo sau.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T105-thi-vuong.png",
+     "src": "https://www.99scw.cn/renwu/198108.html",
+     "title": "尸王魔修鬼修（四视角）",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T106",
+   "kind": "T",
+   "name": "Ma tướng luân cốt",
+   "family": "U minh",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Vòng xương chia nhánh trên vai tạo một đường tròn quanh sọ. Vạt áo đen và giáp tím hạ dài bên dưới.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T106-ma-tuong-luan-cot.png",
+     "src": "https://www.99scw.cn/renwu/10108.html",
+     "title": "恶魔",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T107",
+   "kind": "T",
+   "name": "Minh Uyên",
+   "family": "U minh",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Lưng và vai xanh thẫm như ngọc tối, hai vành răng cưa xòe quanh đầu có sừng. Tóc bạc rủ che sống lưng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T107-minh-uyen.png",
+     "src": "https://www.99scw.cn/renwu/10119.html",
+     "title": "溟渊",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T108",
+   "kind": "T",
+   "name": "Viêm ma cánh lửa",
+   "family": "Hỏa",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Cánh đen dạng màng có lòng đỏ cam, ngọn lửa mọc ngay giữa trán. Cánh và vai gần như liền khối.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T108-viem-ma-canh-lua.png",
+     "src": "https://www.qudonghua.com/show/12_6593/",
+     "title": "炎魔",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T109",
+   "kind": "T",
+   "name": "Viêm ma kim giáp",
+   "family": "Hỏa",
+   "role": "Trùm",
+   "side": "",
+   "desc": "Hai mảng trang sức lửa khổng lồ ở vai, tóc bạc và giáp vàng trên nền da đỏ. Hình sau cho thấy đường áo choàng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/05-Trum/T109-viem-ma-kim-giap.png",
+     "src": "https://www.99scw.cn/renwu/10111.html",
+     "title": "魔族-炎魔",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T110",
+   "kind": "T",
+   "name": "Ma nhân sừng đỏ",
+   "family": "U minh",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Sừng đỏ thẫm vươn qua tóc bạc. Một tay bị làn tím che phủ, đai đỏ xé thành dải phía sau.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T110-ma-nhan-sung-do.png",
+     "src": "https://www.99scw.cn/renwu/100266.html",
+     "title": "魔",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T111",
+   "kind": "T",
+   "name": "Bảng mười bốn dị thú hóa hình",
+   "family": "Hóa hình",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Đặt cùng hàng để so cách giữ đầu thú, tai, sừng, đuôi và móng khi thân đã chuyển thành người.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T111-bang-muoi-bon-di-thu-hoa-hinh.jpg",
+     "src": "https://www.99scw.cn/renwu/2080.html",
+     "title": "AN格式 14只仙侠异兽怪兽妖怪，带动作，可拆分",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T112",
+   "kind": "T",
+   "name": "Hồ sơ xà yêu và thủy quái",
+   "family": "Hóa hình",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Nửa phải của bảng đối chiếu thân rắn, dạng nửa người và cụm cổ nhiều đầu.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T112-ho-so-xa-yeu-va-thuy-quai.webp",
+     "src": "https://www.99scw.cn/renwu/1194.html",
+     "title": "AN格式 怪06",
+     "host": "99素材网",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T113",
+   "kind": "T",
+   "name": "Yêu nhân và thú tùy tùng",
+   "family": "Hóa hình",
+   "role": "Yêu quái",
+   "side": "",
+   "desc": "Hai dáng đen đứng cạnh nhau, cùng dùng nét cong ở phần đầu và những mảnh vải vuốt nhọn.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/03-Yeu-quai/T113-yeu-nhan-va-thu-tuy-tung.png",
+     "src": "https://www.qudonghua.com/show/12_6603/",
+     "title": "妖怪带宠物",
+     "host": "QuDonghua",
+     "anim": false
+    }
+   ]
+  },
+  {
+   "id": "T114",
+   "kind": "T",
+   "name": "Cửu thiên phượng hoàng",
+   "family": "Chim",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Lông cam đỏ, chóp đuôi đính vàng. Mỗi dải đuôi cách nhau một khoảng rộng khi chim bay ngang.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T114-cuu-thien-phuong-hoang.webp",
+     "src": "https://www.99scw.cn/daoju/1315.html",
+     "title": "AN格式神兽 九天凤凰",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T115",
+   "kind": "T",
+   "name": "Kỳ lân tía",
+   "family": "Rồng",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Dáng nhỏ, bờm vàng nhạt xù cao, sừng ngắn. Những tấm giáp ánh kim che bắp chân.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T115-ky-lan-tia.webp",
+     "src": "https://www.99scw.cn/daoju/1316.html",
+     "title": "AN格式神兽 麒麟",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T116",
+   "kind": "T",
+   "name": "Thần quy ngọc bích",
+   "family": "Rùa",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Đầu rồng xanh ngọc và mai nạm kim loại, một đốm lửa xanh nằm ở cuối đuôi.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T116-than-quy-ngoc-bich.webp",
+     "src": "https://www.99scw.cn/daoju/1317.html",
+     "title": "AN格式神兽 神龟",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T117",
+   "kind": "T",
+   "name": "Thần miêu lông trắng",
+   "family": "Linh miêu",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Mắt khép, dấu hồng trên trán, vòng vàng nhỏ quanh cổ. Hợp với một linh thú giấu tu vi.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T117-than-mieu-long-trang.webp",
+     "src": "https://www.99scw.cn/daoju/1318.html",
+     "title": "AN格式神兽 神猫",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T118",
+   "kind": "T",
+   "name": "Lân thú lam hỏa",
+   "family": "Rồng",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Bờm xanh như băng, đường lửa ôm cả bốn chân. Viền giáp vàng phân mảng ngực và vai.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T118-lan-thu-lam-hoa.webp",
+     "src": "https://www.99scw.cn/daoju/1319.html",
+     "title": "AN格式神兽 神兽2",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T119",
+   "kind": "T",
+   "name": "Long thú tử diễm",
+   "family": "Rồng",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Lửa tím tụ ở đuôi và trên trán. Mảng giáp ngực lớn có viên đá tím hình thoi.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T119-long-thu-tu-diem.webp",
+     "src": "https://www.99scw.cn/daoju/1320.html",
+     "title": "AN格式神兽 神兽3",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T120",
+   "kind": "T",
+   "name": "Sơn linh rêu phủ",
+   "family": "Nham và băng",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Vai là hai mảng vách núi nhỏ mọc rêu. Khối đầu và bàn tay tách rời thân.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T120-son-linh-reu-phu.webp",
+     "src": "https://www.99scw.cn/daoju/1321.html",
+     "title": "AN格式神兽 神兽4",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T121",
+   "kind": "T",
+   "name": "Linh điểu đuôi đào",
+   "family": "Chim",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Các lông dài xếp thành đuôi quạt màu hồng, mỗi lông một mắt xanh hoặc vàng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T121-linh-dieu-duoi-dao.webp",
+     "src": "https://www.99scw.cn/daoju/1322.html",
+     "title": "AN格式神兽 神兽5",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T122",
+   "kind": "T",
+   "name": "Sư tử vàng non",
+   "family": "Linh miêu",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Bờm tròn, tai ngắn, ánh vàng chạy dọc cả viền thân như một quầng nắng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T122-su-tu-vang-non.webp",
+     "src": "https://www.99scw.cn/daoju/1323.html",
+     "title": "AN格式神兽 神兽6",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T123",
+   "kind": "T",
+   "name": "Lân thú bờm lửa",
+   "family": "Rồng",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Bờm và bốn chân cùng phát sáng đỏ cam, ở ngực là một viên ngọc đỏ hình thoi.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T123-lan-thu-bom-lua.webp",
+     "src": "https://www.99scw.cn/daoju/1324.html",
+     "title": "AN格式神兽 神兽7",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T124",
+   "kind": "T",
+   "name": "Tiểu quy đầu rồng",
+   "family": "Rùa",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Đầu hồng có vảy nhọn, mai tím sẫm bọc viền vàng. Dùng để so với thần quy xanh.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T124-tieu-quy-dau-rong.webp",
+     "src": "https://www.99scw.cn/daoju/1325.html",
+     "title": "AN格式神兽 神兽8",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T125",
+   "kind": "T",
+   "name": "Lân thú sừng ngọc",
+   "family": "Rồng",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Mắt đỏ, sừng ngắn và ngọn lửa xanh dọc lưng. So với lân thú bờm lửa để đổi thuộc tính.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T125-lan-thu-sung-ngoc.webp",
+     "src": "https://www.99scw.cn/daoju/1326.html",
+     "title": "AN格式神兽 神兽9",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T126",
+   "kind": "T",
+   "name": "Tiểu bạch hổ",
+   "family": "Hổ",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Mắt xanh, bờm trắng và vằn mảnh ở trán. Đôi chân ngắn tạo dáng hổ con đang ngồi.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T126-tieu-bach-ho.webp",
+     "src": "https://www.99scw.cn/daoju/1328.html",
+     "title": "AN格式神兽 神兽11",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T127",
+   "kind": "T",
+   "name": "Sư thú lưng yên",
+   "family": "Thú cưỡi",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Bờm vàng phủ rộng trước ngực. Yên sẫm lọt giữa bờm và phần đuôi lớn màu cam.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T127-su-thu-lung-yen.webp",
+     "src": "https://www.99scw.cn/daoju/1329.html",
+     "title": "AN格式神兽 神兽12",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T128",
+   "kind": "T",
+   "name": "Bạch thú tóc mây",
+   "family": "Thú cưỡi",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Bờm trắng bốc lên thành từng vạt như mây. Bộ giáp trang trí đỏ vàng uốn theo lưng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T128-bach-thu-toc-may.webp",
+     "src": "https://www.99scw.cn/daoju/1330.html",
+     "title": "AN格式神兽 神兽13",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T129",
+   "kind": "T",
+   "name": "Long thú cánh băng",
+   "family": "Thú cưỡi",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Cánh lớn màu trắng xanh, dải lông dài hất ngược theo chiều bay.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T129-long-thu-canh-bang.webp",
+     "src": "https://www.99scw.cn/daoju/1331.html",
+     "title": "AN格式坐骑 坐骑1",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T130",
+   "kind": "T",
+   "name": "Cổ kình râu dài",
+   "family": "Thú cưỡi",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Vây rách và những sợi râu rủ dưới mõm. Trên lưng có bệ ngồi phủ vải đỏ.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T130-co-kinh-rau-dai.webp",
+     "src": "https://www.99scw.cn/daoju/1332.html",
+     "title": "AN格式坐骑 坐骑2",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T131",
+   "kind": "T",
+   "name": "Kình ngư giáp ngọc",
+   "family": "Thú cưỡi",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Sống lưng phẳng màu lam, dây kim loại ánh vàng vòng từ đuôi qua bụng đến đầu.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T131-kinh-ngu-giap-ngoc.webp",
+     "src": "https://www.99scw.cn/daoju/1333.html",
+     "title": "AN格式坐骑 坐骑3",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T132",
+   "kind": "T",
+   "name": "Cá đuối tinh vân",
+   "family": "Thú cưỡi",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Hai vây lan ra như voan, ánh tím trong suốt, đuôi mảnh. Hợp với cảnh vượt biển mây.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T132-ca-duoi-tinh-van.webp",
+     "src": "https://www.99scw.cn/daoju/1334.html",
+     "title": "AN格式坐骑 坐骑4",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T133",
+   "kind": "T",
+   "name": "Thủy long vảy vàng",
+   "family": "Thú cưỡi",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Thân dài cuộn trên mặt nước. Vảy lam và gai vàng lặp lại màu các đợt sóng dưới chân.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T133-thuy-long-vay-vang.webp",
+     "src": "https://www.99scw.cn/daoju/1335.html",
+     "title": "AN格式坐骑 坐骑5",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T134",
+   "kind": "T",
+   "name": "Dực long đỏ lửa",
+   "family": "Thú cưỡi",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Cánh màng màu than rực sáng ở gân. Đầu chúc xuống dưới, đuôi dài cong theo độ mở cánh.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T134-duc-long-do-lua.webp",
+     "src": "https://www.99scw.cn/daoju/1336.html",
+     "title": "AN格式坐骑 坐骑6",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T135",
+   "kind": "T",
+   "name": "Hồ ly đuôi lửa",
+   "family": "Hồ ly",
+   "role": "Đầu đàn",
+   "side": "",
+   "desc": "Tai dài, ngực trắng và lông đuôi đỏ như dải lửa. Trang sức vàng tập trung ở cổ và chân.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/04-Dau-dan/T135-ho-ly-duoi-lua.webp",
+     "src": "https://www.99scw.cn/daoju/1337.html",
+     "title": "AN格式坐骑 坐骑9",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T136",
+   "kind": "T",
+   "name": "Kình ngư một sừng",
+   "family": "Thú cưỡi",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Thân xanh gần như trong suốt. Một sừng thẳng kéo dài từ trán, hai dải râu trắng dưới cằm.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T136-kinh-ngu-mot-sung.webp",
+     "src": "https://www.99scw.cn/daoju/1338.html",
+     "title": "AN格式坐骑 坐骑10",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T137",
+   "kind": "T",
+   "name": "Hươu ánh vàng",
+   "family": "Lộc và dê",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Gạc dài nhô khỏi đôi tai mảnh. Ánh vàng tỏa từ trán xuống bốn chân.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T137-huou-anh-vang.webp",
+     "src": "https://www.99scw.cn/daoju/1339.html",
+     "title": "AN格式萌宠 萌宠01",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T138",
+   "kind": "T",
+   "name": "Miêu thú chở kiếm",
+   "family": "Linh miêu",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Đuôi cong vút lên, tai vểnh và bộ lông xanh sọc. Kích thước món đồ trên lưng làm nổi thân nhỏ.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T138-mieu-thu-cho-kiem.webp",
+     "src": "https://www.99scw.cn/daoju/1344.html",
+     "title": "AN格式萌宠 萌宠06",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  },
+  {
+   "id": "T139",
+   "kind": "T",
+   "name": "Linh thú đuôi lam",
+   "family": "Hồ ly",
+   "role": "Linh thú",
+   "side": "",
+   "desc": "Nhiều đuôi lớn dựng sau đôi tai, giữa trán có món trang sức vàng. Mắt sáng nổi trên nền lông trắng.",
+   "views": [
+    {
+     "path": "03-Linh-thu-va-yeu-quai/02-Linh-thu/T139-linh-thu-duoi-lam.webp",
+     "src": "https://www.99scw.cn/daoju/1345.html",
+     "title": "AN格式萌宠 萌宠07",
+     "host": "99素材网",
+     "anim": true
+    }
+   ]
+  }
+ ]
+}</script>
+<script>'use strict';
+const $=id=>document.getElementById(id);
+const {items,refs}=JSON.parse($('library').textContent);
+const lookup=new Map(items.map(x=>[x.id,x]));
+const h=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const plain=s=>s.toLowerCase().replaceAll('đ','d').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
+const symbols={
+heart:'M12 21S2 15 2 8.2C2 2 9 1.4 12 6 15 1.4 22 2 22 8.2 22 15 12 21 12 21Z',
+close:'M5 5l14 14M19 5 5 19',left:'m15 5-7 7 7 7',right:'m9 5 7 7-7 7',
+external:'M14 4h6v6M20 4 10 14M10 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5',
+search:'M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0Zm-2.2 5.8L22 22',
+compare:'M3 5h7v14H3zM14 5h7v14h-7z',
+image:'M3 4h18v16H3ZM3 17l6-6 5 5 2-2 5 5M16 8a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z',
+copy:'M9 9h11v12H9zM6 15H3V3h11v3',
+note:'M6 3h13v18H6zM9 7h7m-7 4h7m-7 4h4',
+file:'M4 20h16M12 3v12m-5-5 5 5 5-5',
+view:'M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5',
+stack:'m3 8 9-5 9 5-9 5Zm0 5 9 5 9-5M3 17l9 5 9-5',
+bg:'M12 3a9 9 0 1 0 0 18 9 9 0 1 0 0-18ZM12 3v18M15 5v14m3-12v10'
+};
+const icon=name=>'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+symbols[name]+'"/></svg>';
+const btn=(action,label,cls='',v='',attr='')=>'<button data-do="'+action+'" data-v="'+h(v)+'" class="'+cls+'" '+attr+'>'+label+'</button>';
+const link=(s,url,cls='')=>'<a class="'+cls+'" href="'+h(url)+'" target="_blank" rel="noopener noreferrer">'+s+' '+icon('external')+'</a>';
+const pop=$('pop'),grid=$('grid'),f1=$('select1'),f2=$('select2'),query=$('search');
+const colors={'Mực':['Đen & mực','#303543'],'Lam':['Xanh lam','#577b9f'],'Trắng':['Trắng & bạc','#e8e8e6'],'Đỏ':['Đỏ son','#a83731'],'Tím':['Tím & hồng','#99688b'],'Ngọc':['Xanh ngọc','#4b9a8b'],'Vàng':['Vàng','#d49d41'],'Đất':['Nâu & xám','#8a7560']};
+const names={P:'Trang phục',M:'Mặt nạ',T:'Linh thú & yêu quái',F:'Đã lưu'};
+const roleNames=['Thú thường','Linh thú','Yêu quái','Đầu đàn','Trùm'];
+const sKey='hoa-pho-tu-tien.1';
+let state={},persistent=true;
+try{state=JSON.parse(localStorage.getItem(sKey))||{};if(!Array.isArray(state.favs))state.favs=[]}catch{persistent=false}
+const favs=new Set((state.favs||[]).filter(id=>lookup.has(id))),memos=state.memos||{};
+const saved=id=>favs.has(id)||!!(memos[id]||'').trim();
+let tab='P',chip='',list=[],pos=0,opened='',ix=0,pin=[],timer,modal='',modalReturn='',dimming=false;
+const rank=[
+['Hổ','T013 T015 T001 T003 T006','Từ hổ rừng đến vua dị thú','Giữ vằn trên thân, đổi sừng nhỏ thành cánh lông rồi cánh màng. Đến bậc vương mới chuyển hẳn sang dáng người.'],
+['Sói','T018 T019 T021 T008','Từ sói xám đến lang vương','Tăng độ xù ở bờm, sau đó đổi dáng chạy thành dáng đứng. Con mạnh nhất có một sừng đỏ rực trên trán.'],
+['Hồ ly','T024 T025 T002 T026','Từ cáo đỏ đến hồ tiên','Giữ chóp đuôi khác màu. Khi hóa người, dùng đuôi và tai để người đọc vẫn nhận ra huyết thống.'],
+['Rắn','T046 T048 T049 T050','Từ rắn núi đến đại xà','Vảy liền đổi thành giáp đốt, rồi mọc sừng. Dùng cụm đầu bất đối xứng cho cảnh trùm xuất hiện.'],
+['Rùa','T053 T056 T057 T011','Từ rùa xanh đến Huyền Vũ','Ban đầu nhấn các ô trên mai. Ở cấp sau, cho đuôi hóa rắn và nâng đầu lên khỏi đường mai.'],
+['Ong và kiến','T070 T071 T072','Từ ong kim đến ong chúa','Màu vàng và đen nối liền cả đàn. Riêng con chúa có cánh đỏ tím rủ dài như tấm áo choàng.'],
+['Nhện và bọ cạp','T075 T076 T077 T079','Từ nhện nhỏ đến nhện chúa','Giữ các đốt chân cong khi thay thân xương bằng giáp tím và cuối cùng là thân người tóc bạc.'],
+['Mộc','T083 T086 T087 T009','Từ mầm cây đến cổ thụ','Đôi mắt vàng nằm trong thớ gỗ ở mọi tuổi. Để cây càng già càng có nhiều sinh vật nhỏ sống trên tán.'],
+['Thủy tộc','T092 T093','Từ bạch tuộc đến yêu vương','Đổi vị trí các xúc tu từ quanh thân lên che kín mặt. Giữ hàng giác hút làm dấu hiệu chung.'],
+['Rồng','T040 T005 T010 T043','Bốn dáng rồng','So tỉ lệ chân, bờm và chiều dài thân, rồi chọn giữa cánh lông và cánh màng.']
+];
+const labels={P:'Mẫu gần ảnh',M:'Mặt nạ',T:'Sinh vật',F:'Đã lưu'};
+for(const x of items){
+ x.motion=x.views.some(v=>v.anim);
+ x.multiple=x.views.length>1;
+ let alt=x.kind==='P'?[colors[x.family][0],x.side==='L'?'áo đen bên trái':x.side==='R'?'áo trắng lam bên phải':'',x.id==='P003'?'khẩu trang che mặt':x.id==='P001'?'giáp vai đen viền vàng hộ vai thu tay':'' ].join(' '):x.kind==='T'?[x.role==='Trùm'?'boss yêu vương':x.role==='Đầu đàn'?'thủ lĩnh alpha':'',x.motion?'động webp':'tĩnh',x.family==='Sói'?'lang':x.family==='Rồng'?'long':''].join(' '):'mặt nạ';
+ x.key=plain([x.id,x.name,x.family,x.role,x.desc,x.views.map(v=>v.title).join(' '),alt].join(' '));
+}
+function storeState(){
+ try{localStorage.setItem(sKey,JSON.stringify({favs:Array.from(favs),memos}));persistent=true}
+ catch{persistent=false}
+}
+function tell(s){clearTimeout(timer);const t=$('toast');t.textContent=s;t.hidden=false;timer=setTimeout(()=>t.hidden=true,2800)}
+function topPage(){window.scrollTo(0,0)}
+function refreshTabs(){
+ $('tabs').innerHTML=Object.keys(names).map(k=>{
+  const n=items.filter(x=>k==='F'?saved(x.id):k===x.kind).length;
+  return btn('tab',(k==='F'?icon('heart'):'')+names[k]+' <span>'+n+'</span>',tab===k?'active':'',k,'aria-pressed="'+(tab===k)+'"')
+ }).join('');
+}
+function switchTab(k,up=true){
+ tab=k;chip='';query.value='';
+ const fams=[...new Set(items.filter(x=>x.kind==='T').map(x=>x.family))].sort((a,b)=>a.localeCompare(b,'vi'));
+ const opts=(s,a)=>'<option value="">'+s+'</option>'+a.map(s=>'<option>'+h(s)+'</option>').join('');
+ f1.hidden=k==='M';f2.hidden=k==='M';
+ if(k==='P'){f1.innerHTML=opts('Nam và nữ',['Nam','Nữ']);f2.innerHTML=opts('Mọi kiểu áo',['Gần ảnh trái','Gần ảnh phải','Nhiều bảng hình','Đã có ghi chú'])}
+ if(k==='T'){f1.innerHTML=opts('Tất cả nhóm loài',fams);f2.innerHTML=opts('Mọi định dạng',['Ảnh tĩnh','Ảnh động','Đã có ghi chú'])}
+ if(k==='F'){f1.innerHTML=opts('Tất cả bộ sưu tập',Object.values(names).slice(0,3));f2.innerHTML=opts('Đã thích hoặc ghi chú',['Yêu thích','Đã có ghi chú'])}
+ if(k==='M'){f1.innerHTML=f2.innerHTML=opts('Tất cả',[])}
+ query.placeholder={P:'Tìm giáp vai, cổ lông, đai chéo, P003…',T:'Tìm hổ, yêu vương, linh thú, 九尾狐…',M:'Tìm mặt nạ theo màu, tên hoặc mã…',F:'Tìm trong mẫu đã lưu và ghi chú…'}[k];
+ const hints={P:'Các mẫu đầu tiên bám theo hai bộ trong ảnh. Chọn một hình để phóng to, ghi chú hoặc so với ảnh gốc.',T:'Vai trò và cấp bậc là gợi ý cho truyện. Mở “So theo loài” để xem các mẫu từ thú thường đến đầu đàn và trùm.',M:'Sáu bảng mặt nạ. Chọn “So sánh” ở một mặt nạ rồi mở mục Trang phục để ghép cặp.',F:'Mẫu yêu thích và ghi chú lưu trong trình duyệt này. Xuất ghi chú để giữ một bản riêng.'};
+ $('subhead').textContent=hints[k];refreshTabs();render();if(up)topPage();
+}
+function pills(){
+ const all=tab==='P'?Object.keys(colors):tab==='T'?roleNames:[];
+ $('pills').hidden=tab==='M';
+ if(tab==='F'){$('pills').innerHTML=btn('export',icon('file')+'Xuất danh sách và ghi chú','line','',''+(items.some(x=>saved(x.id))?'':'disabled'));return}
+ $('pills').innerHTML=['',...all].map(t=>{
+  const count=items.filter(x=>x.kind===tab&&(!t||x.role===t||x.family===t)).length;
+  const txt=t&&tab==='P'?'<span class="dot" style="background:'+colors[t][1]+'"></span>'+colors[t][0]:t||'Tất cả';
+  return btn('chip',txt+(tab==='T'?' · '+count:''),'chip'+(t===chip?' active':''),t,'aria-pressed="'+(chip===t)+'"')
+ }).join('')
+}
+function matching(x){
+ if(tab==='F'){
+   if(!saved(x.id)||f1.value&&f1.value!==names[x.kind]||f2.value==='Yêu thích'&&!favs.has(x.id))return false
+ }else if(x.kind!==tab)return false;
+ if(f2.value==='Đã có ghi chú'&&!memos[x.id]?.trim())return false;
+ if(tab==='P'&&(chip&&x.family!==chip||f1.value&&x.role!==f1.value||f2.value==='Gần ảnh trái'&&x.side!=='L'||f2.value==='Gần ảnh phải'&&x.side!=='R'||f2.value==='Nhiều bảng hình'&&!x.multiple))return false;
+ if(tab==='T'&&(chip&&x.role!==chip||f1.value&&x.family!==f1.value||f2.value==='Ảnh tĩnh'&&x.motion||f2.value==='Ảnh động'&&!x.motion))return false;
+ const words=plain(query.value).split(/\s+/);const data=x.key+' '+plain(memos[x.id]||'');
+ return words.every(w=>data.includes(w));
+}
+function meta(x){
+ return '<div class="meta"><span class="code">'+x.id+'</span> · '+(x.kind==='M'?'Mặt nạ':x.kind==='T'?h(x.role)+' · '+h(x.family):x.role+' · '+colors[x.family][0])+(memos[x.id]?.trim()?'<span class="notehint" title="Có ghi chú">'+icon('note')+'</span>':'')+'</div>';
+}
+function heart(id){return btn('fav',icon('heart')+'<span>'+(favs.has(id)?'Đã thích':'Thích')+'</span>','fav'+(favs.has(id)?' has':''),id,'aria-label="Yêu thích '+id+'" aria-pressed="'+favs.has(id)+'"')}
+function pinBtn(id){return btn('pin',icon('compare')+(pin.includes(id)?'Đã chọn':'So sánh'),'pin'+(pin.includes(id)?' selected':''),id,'aria-label="Chọn so sánh '+id+'" aria-pressed="'+pin.includes(id)+'"')}
+function card(x,i){
+ const label=x.motion?'Ảnh động':x.multiple?x.views.length+' bảng':'';
+ return '<article id="c'+x.id+'" class="card '+x.kind+(x.motion?' dong':'')+'">'+btn('open','<img alt="'+h(x.name)+'" '+(i>8?'loading="lazy" ':'')+'decoding="async" src="'+h(x.views[0].path)+'">'+(label?'<span class="tag">'+label+'</span>':''),'art',x.id,'aria-label="Mở '+x.id+' '+h(x.name)+'"')+'<div class="info">'+meta(x)+btn('open',h(x.name),'title',x.id)+'<p>'+h(x.desc)+'</p><div class="tail">'+link('Nguồn',x.views[0].src,'source')+heart(x.id)+pinBtn(x.id)+'</div></div></article>';
+}
+function render(){
+ list=items.filter(matching);
+ if(tab==='T'&&f1.value){
+   const series=rank.find(z=>z[0]===f1.value);
+   if(series){
+    const order=series[1].split(' ');
+    const score=x=>order.includes(x.id)?order.indexOf(x.id):50+roleNames.indexOf(x.role);
+    list.sort((a,b)=>score(a)-score(b))
+   }else{list.sort((a,b)=>roleNames.indexOf(a.role)-roleNames.indexOf(b.role))}
+ }
+ pills();
+ $('count').textContent=list.length+' / '+items.filter(x=>tab==='F'?saved(x.id):x.kind===tab).length+' mẫu';
+ $('reset').hidden=!(query.value||f1.value||f2.value||chip);
+ grid.classList.toggle('beasts',tab==='T');
+ grid.innerHTML=list.map(card).join('');
+ $('empty').hidden=!!list.length;grid.hidden=!list.length;
+ const none=tab==='F'&&!items.some(x=>saved(x.id));
+ $('emptyTitle').textContent=none?'Chưa lưu mẫu nào':'Chưa có mẫu phù hợp';
+ $('emptyText').textContent=none?'Chọn trái tim hoặc ghi chú ở một mẫu để lưu vào đây.':'Thử bỏ một bộ lọc hoặc tìm ít từ hơn.';
+ $('empty').querySelector('button').dataset.do=none?'start':'reset';
+ $('empty').querySelector('button').textContent=none?'Duyệt trang phục':'Xem tất cả';
+}
+function refreshOne(id){
+ const el=$('c'+id);if(!el)return;
+ const a=lookup.get(id);el.querySelector('.meta').outerHTML=meta(a);
+ el.querySelector('.fav').outerHTML=heart(id);el.querySelector('.pin').outerHTML=pinBtn(id);
+}
+function toggleFavorite(id){
+ if(favs.has(id))favs.delete(id);else favs.add(id);storeState();
+ refreshTabs();refreshOne(id);
+ if(pop.open)pop.querySelectorAll('.fav[data-v="'+id+'"]').forEach(b=>b.outerHTML=heart(id));
+ else if(tab==='F')render();
+ if(!persistent)tell('Trình duyệt đang chặn lưu. Hãy xuất ghi chú trước khi đóng.');
+}
+function drawDock(){
+ const d=$('dock');d.hidden=!pin.length;
+ d.innerHTML='<span class="docktext">So sánh</span><div class="pinned">'+pin.map(id=>btn('pin',id+icon('close'),'',id,'aria-label="Bỏ chọn '+id+'"')).join('')+'</div>'+btn('compare',pin.length===2?'Đặt cạnh nhau':'So với ảnh gốc','go')+btn('clear',icon('close'),'','','aria-label="Bỏ chọn tất cả"');
+}
+function togglePin(id){
+ const prev=pin.slice();
+ if(pin.includes(id))pin=pin.filter(v=>v!==id);else{if(pin.length>=2)pin.shift();pin.push(id)}
+ drawDock();[...prev,id].forEach(refreshOne);
+ if(pop.open&&modal==='detail'){
+    if(pin.length===2)showCompare(pin[0],pin[1],opened);
+    else{closePop();if(pin.length)tell('Chọn thêm một mẫu hoặc so với ảnh gốc.')}
+ }
+}
+const srcName=i=>i===0?'Hai tu sĩ trong ảnh gốc':'Bảng phong cách hoạt hình';
+function header(title,extra=''){return '<div class="dt"><b class="caption">'+title+'</b><div class="row">'+extra+btn('close',icon('close'),'','','aria-label="Đóng" title="Đóng (Esc)"')+'</div></div>'}
+function display(mode,markup){
+ modal=mode;pop.className=mode==='ideas'?'ideasbox':['guide','sets'].includes(mode)?'guidebox':'';
+ pop.innerHTML=markup;if(!pop.open)pop.showModal();pop.scrollTop=0;
+ pop.querySelector('[data-do="close"]').focus({preventScroll:true});
+}
+function closePop(){pop.close()}
+pop.addEventListener('close',()=>{modal='';if(tab==='F'||f2.value==='Đã có ghi chú')render();refreshTabs()});
+function stage(src,alt,v=0,extra=''){
+ return '<div class="stage"><div class="canvas'+(dimming?' shade':'')+'"><img class="full" data-do="zoom" data-v="2" alt="'+h(alt)+'" src="'+h(src)+'" title="Bấm để phóng to hoặc thu về"></div><div class="controls">'+extra+btn('zoom','1×','active','1')+btn('zoom','2×','','2')+btn('zoom','3×','','3')+btn('shade',icon('bg'),'','','title="Đổi màu nền" aria-label="Đổi màu nền"')+link('Mở ảnh',src)+'</div></div>';
+}
+let fromSet=null;
+function showDetail(id,n=0){
+ if(modal!=='sets'&&modal!=='detail'&&modal!=='comp')fromSet=null;
+ const x=lookup.get(id);if(!x)return;
+ opened=id;ix=n;pos=list.findIndex(a=>a.id===id);const v=x.views[n];
+ const views=x.multiple?x.views.map((_,i)=>btn('version','Bảng '+(i+1),i===ix?'active':'',i)).join(''):'';
+ const related=items.filter(a=>x.kind===a.kind&&a.id!==x.id&&a.family===x.family).slice(0,4);
+ const prevNext=pos>=0&&list.length>1?btn('prev',icon('left'),'','','aria-label="Mẫu trước" title="Mũi tên trái"')+'<small>'+(pos+1)+' / '+list.length+'</small>'+btn('next',icon('right'),'','','aria-label="Mẫu sau" title="Mũi tên phải"')+'<span class="spacer"></span>':'';
+ const body=header(names[x.kind],(fromSet!==null?btn('toSets','← Theo loài'):'')+prevNext)+'<div class="view">'+stage(v.path,x.name,ix,views)+'<aside>'+meta(x)+'<h2>'+h(x.name)+'</h2><p class="explain">'+h(x.desc)+'</p><div class="viewlinks">'+link('<span lang="zh-Hans">'+h(v.title)+'</span>',v.src)+'<small>'+v.host+' · '+(v.anim?'WebP động':'Ảnh xem trước')+'</small></div><div class="row">'+heart(x.id)+pinBtn(x.id)+btn('original',icon('image')+'So với ảnh gốc','line',x.id)+'</div><label class="memo">Ghi chú cho truyện<textarea id="memo" placeholder="Tên nhân vật, tông môn, chi tiết muốn giữ…" maxlength="3000">'+h(memos[id]||'')+'</textarea><small id="status">'+(persistent?'Lưu tự động trong trình duyệt này.':'Chỉ lưu tạm trong phiên này.')+'</small></label></aside></div>'+
+ (related.length?'<div class="related row">Cùng nhóm '+h(x.family.toLowerCase())+related.map(a=>btn('open',h(a.name),'line',a.id)).join('')+'</div>':'');
+ display('detail',body);
+ $('memo').addEventListener('input',e=>{
+  const s=e.currentTarget.value;if(s.trim())memos[id]=s;else delete memos[id];storeState();
+  $('status').textContent=persistent?'Đã lưu trong trình duyệt này.':'Chỉ lưu tạm. Hãy xuất danh sách khi xem Đã lưu.';refreshOne(id);refreshTabs()
+ });
+}
+function step(inc){if(pos>=0&&list.length>1)showDetail(list[(pos+inc+list.length)%list.length].id)}
+function zoom(el,n,ev){
+ const canvas=el.closest('.stage').querySelector('.canvas');let scale=Number(n);
+ if(el.tagName==='IMG'&&canvas.classList.contains('zoom'))scale=1;
+ let x=.5,y=.5;
+ if(el.tagName==='IMG'&&ev){const box=el.getBoundingClientRect();x=(ev.clientX-box.left)/box.width;y=(ev.clientY-box.top)/box.height}
+ canvas.classList.toggle('zoom',scale!==1);canvas.style.setProperty('--zoom',scale*100+'%');
+ canvas.scrollLeft=canvas.scrollWidth*x-canvas.clientWidth*.5;canvas.scrollTop=canvas.scrollHeight*y-canvas.clientHeight*.5;
+ el.closest('.stage').querySelectorAll('button[data-do="zoom"]').forEach(b=>b.classList.toggle('active',Number(b.dataset.v)===scale));
+}
+let compared=[];
+function panel(id){
+ const x=lookup.get(id);
+ if(!x){const i=id==='ref0'?0:1;return '<section class="panel">'+stage(refs[i],srcName(i))+'<div class="pcap"><h3>'+srcName(i)+'</h3>'+btn('swapref',i===0?'Xem bảng phong cách':'Xem hai tu sĩ','line',id)+'</div></section>'}
+ const v=x.views[id===modalReturn?ix:0]||x.views[0];
+ return '<section class="panel">'+stage(v.path,x.name)+'<div class="pcap"><div class="row between">'+meta(x)+heart(id)+'</div><h3>'+btn('open',h(x.name),'title',id)+'</h3><p>'+h(x.desc)+'</p><small>'+link('Nguồn ảnh',v.src)+'</small></div></section>';
+}
+function showCompare(a,b,back=''){
+ compared=[a,b];modalReturn=back;
+ const controls=back?btn('back','← Quay lại','','',''):'';
+ display('comp',header('Đặt cạnh nhau',controls)+'<div class="compare">'+panel(a)+panel(b)+'</div>');
+}
+function showSets(){
+ const panels=rank.map(([family,ids,title,desc])=>{
+  const k=ids.split(' ');
+  const strip=k.map(id=>{const a=lookup.get(id);return btn('fromset','<img alt="'+h(a.name)+'" src="'+h(a.views[0].path)+'"><b>'+h(a.name)+'</b><small>'+id+' · '+a.role+'</small>','phase',id)}).join('<span class="step" aria-hidden="true">→</span>');
+  return '<section class="sequence"><div class="row between"><h3>'+title+'</h3>'+btn('series','Xem cả nhóm '+icon('right'),'line',family)+'</div><p>'+desc+'</p><div class="stagegrid">'+strip+'</div></section>';
+ }).join('');
+ display('sets',header('So theo loài')+'<article class="guide"><h2>Từ thú thường đến trùm</h2><p>Chọn một hình để xem chi tiết. Mười nhóm bên dưới gợi ý cách biến đổi tạo hình cho truyện, mỗi nhóm có thể kết hợp mẫu từ nhiều nguồn.</p>'+panels+'</article>');
+}
+
+const keywords=[
+['沙雕动画 修仙人物素材','Mẫu nhân vật hoạt hình tu tiên'],
+['AN修仙人物 四视角','Nhân vật có nhiều góc nhìn'],
+['黑金 立领 护肩 束腰 仙侠男','Áo đen viền vàng, cổ dựng, giáp vai, đai eo'],
+['白发 面具 黑袍 魔修 立绘','Ma tu tóc bạc, mặt nạ, áo đen'],
+['蓝白道袍 云纹 宽袖 发冠','Đạo bào trắng lam, vân mây, tay rộng, phát quan'],
+['古风Q版 仙侠服设 三视图','Thiết kế phục trang chibi từ ba hướng'],
+['沙雕修仙动画 妖兽素材','Yêu thú trong hoạt hình tu tiên'],
+['AN动画 神兽 坐骑 素材','Thần thú và thú cưỡi'],
+['仙侠异兽 角色设计 三视图','Thiết kế dị thú nhiều góc'],
+['妖兽首领 兽王 设定图','Bản thiết kế đầu đàn, thú vương'],
+['秘境BOSS 妖王 原画','Trùm bí cảnh và yêu vương'],
+['妖兽化形 半妖 人设','Yêu thú hóa hình, bán yêu']
+];
+function showGuide(){
+ const wordblock=keywords.map(([word,v])=>'<div class="key">'+btn('copy','<span lang="zh-Hans" style="font-size:15px">'+word+'</span>'+icon('copy'),'',word,'title="Sao chép"')+'<span>'+v+'</span></div>').join('');
+ const sources=[
+ ['99素材网 · Tu tiên','https://www.99scw.cn/xiuxian/','Trang phục, tư thế ngồi và các góc nhìn.'],
+ ['99素材网 · Cổ trang','https://www.99scw.cn/gudai/','Đạo sĩ, lữ khách, võ phục và mặt nạ.'],
+ ['99素材网 · Nhân vật khác','https://www.99scw.cn/qitarenwu/','Yêu quái và thú hóa hình.'],
+ ['99素材网 · Nhóm đạo cụ','https://www.99scw.cn/qita/','Thần thú, thú cưỡi và linh sủng.'],
+ ['QuDonghua · Mục lục','https://www.qudonghua.com/all','Dùng Ctrl + F để tìm tên tiếng Trung của quái.'],
+ ['Bilibili · Video giới thiệu mẫu','https://www.bilibili.com/video/BV1QtrrBzEZ3/','Nhân vật tu tiên cổ phong.'],
+ ['Bilibili · Thần thú và tọa kỵ','https://www.bilibili.com/video/BV1eCsdzZE3h/','Các nhóm tư liệu làm hoạt hình.']
+ ].map(([t,url,d])=>'<li>'+link(t,url)+'<br><small>'+d+'</small></li>').join('');
+ display('guide',header('Từ khóa &amp; nguồn')+'<article class="guide"><h2>Tìm thêm mẫu cùng phong cách</h2><div class="guidecols"><section><h3>Cụm từ tiếng Trung</h3><p style="margin-bottom:16px">Bấm một cụm để sao chép, sau đó tìm trên Baidu, Bilibili, Douyin hoặc Xiaohongshu.</p>'+wordblock+'<p class="small" id="copymsg" aria-live="polite"></p></section><section><h3>Kho tham khảo</h3><ul>'+sources+'</ul><h3>Ba bộ vẽ chi tiết hơn</h3><p class="small">Các mẫu dưới đây mở trên 万素材 khi có mạng.</p><ul><li>'+link('金阙主 · Hắc bào, vai vàng và cổ lông trắng','https://www.wansucai.com/sucai/1398')+'</li><li>'+link('寒渊 · Trường bào băng lam và vai pha lê','https://www.wansucai.com/sucai/1412')+'</li><li>'+link('墨羽 · Vai lông đen, vạt choàng tím','https://www.wansucai.com/sucai/1400')+'</li></ul><h3>Phím tắt</h3><p>Dùng phím ← hoặc → để đổi mẫu khi xem chi tiết. Nhấn Esc để đóng. Nhấn / để tìm nhanh trong mục đang mở.</p></section></div><p class="tip">Thư viện dùng ảnh xem trước để tham khảo cá nhân. Tên tiếng Việt, gợi ý phân cấp và cách ghép nhóm do người biên soạn đặt. Tên gốc và trang nguồn có trong từng mẫu. Một số tác giả yêu cầu đăng nhập hoặc trả phí để lấy tệp thiết kế. Khi cần dùng trực tiếp hình trong tác phẩm, hãy xem điều kiện của nguồn.</p></article>')
+}
+function downloadNotes(){
+ const text=items.filter(x=>saved(x.id)).map(x=>'['+x.id+'] '+x.name+(favs.has(x.id)?'  ★':'')+'\n'+x.role+' • '+x.family+'\n'+x.desc+'\n'+(memos[x.id]?'\n'+memos[x.id]+'\n':'')+x.views.map(y=>y.title+'  '+y.src).join('\n')).join('\n\n——————————————————\n\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFFHỌA PHỔ TU TIÊN\n\n'+text.replaceAll('\n','\r\n')],{type:'text/plain;charset=utf-8'}));a.download='Ghi-chu-tu-tien.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)
+}
+async function copyWord(s,el){
+ let ok=false;
+ try{await navigator.clipboard.writeText(s);ok=true}catch{
+  const t=document.createElement('textarea');t.value=s;el.parentElement.append(t);t.select();try{ok=document.execCommand('copy')}catch{}t.remove()
+ }
+ if(ok){if($('copymsg'))$('copymsg').textContent='Đã sao chép '+s;el.innerHTML='✓ Đã sao chép';setTimeout(()=>{el.innerHTML='<span lang="zh-Hans" style="font-size:15px">'+h(s)+'</span>'+icon('copy')},1300)}
+ else{const r=document.createRange();r.selectNodeContents(el);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);if($('copymsg'))$('copymsg').textContent='Nhấn Ctrl + C để sao chép.'}
+}
+function topGrid(){if(window.scrollY>100)topPage()}
+document.addEventListener('click',ev=>{
+ const el=ev.target.closest('[data-do]');if(!el)return;const v=el.dataset.v,act=el.dataset.do;
+ switch(act){
+ case 'tab':switchTab(v);break;
+ case 'start':switchTab('P');break;
+ case 'reset':switchTab(tab);break;
+ case 'top':topPage();break;
+ case 'chip':chip=v===chip?'':v;render();topGrid();break;
+ case 'fav':toggleFavorite(v);break;
+ case 'pin':togglePin(v);break;
+ case 'open':showDetail(v);break;
+ case 'version':showDetail(opened,Number(v));break;
+ case 'close':closePop();break;
+ case 'next':step(1);break;
+ case 'prev':step(-1);break;
+ case 'original':showCompare(v,'ref0',v);break;
+ case 'clear':{const was=pin;pin=[];drawDock();was.forEach(refreshOne);break}
+ case 'compare':showCompare(pin[0],pin[1]||'ref0');break;
+ case 'refs':showCompare('ref0','ref1');break;
+ case 'swapref':{let a=compared.map(k=>k===v?(v==='ref0'?'ref1':'ref0'):k);if(a[0]===a[1])a=compared.slice().reverse();showCompare(a[0],a[1],modalReturn);break}
+ case 'back':if(modalReturn==='ideas'){showIdeas();pop.scrollTop=fromIdeas}else showDetail(modalReturn,ix);break;
+ case 'zoom':zoom(el,v,ev);break;
+ case 'shade':{dimming=!dimming;pop.querySelectorAll('.canvas').forEach(a=>a.classList.toggle('shade',dimming));break}
+ case 'ideas':showIdeas();break;
+ case 'pair':{const [a,b]=v.split(' ');fromIdeas=pop.scrollTop;showCompare(a,b,'ideas');break}
+ case 'guide':showGuide();break;
+ case 'sets':showSets();break;
+ case 'fromset':{const y=pop.scrollTop;switchTab('T',false);f1.value=lookup.get(v).family;render();fromSet=y;showDetail(v);break}
+ case 'toSets':{const y=fromSet;showSets();pop.scrollTop=y;fromSet=null;break}
+ case 'series':closePop();switchTab('T');f1.value=v;render();break;
+ case 'copy':copyWord(v,el);break;
+ case 'export':downloadNotes();break;
+ }
+});
+pop.addEventListener('click',e=>{if(e.target===pop){const r=pop.getBoundingClientRect();if(e.clientX<r.x||e.clientX>r.right||e.clientY<r.y||e.clientY>r.bottom)closePop()}});
+document.addEventListener('keydown',e=>{
+ if(e.target.matches('input,textarea,select')||e.ctrlKey||e.altKey||e.metaKey)return;
+ if(pop.open&&modal==='detail'){
+ if(e.key==='ArrowRight'){e.preventDefault();step(1)}
+ if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}
+ }else if(!pop.open&&e.key==='/'){e.preventDefault();query.focus()}
+});
+for(const node of [f1,f2])node.addEventListener('change',render);
+query.addEventListener('input',render);
+$('searchbox').insertAdjacentHTML('afterbegin',icon('search'));
+for(const [i,what] of ['image','stack','compare','note'].entries())document.querySelectorAll('.toptools button')[i].insertAdjacentHTML('afterbegin',icon(what));
+const deep=location.hash.substring(1).toUpperCase();
+switchTab(lookup.has(deep)?lookup.get(deep).kind:deep==='T'?'T':'P',false);
+if(lookup.has(deep))showDetail(deep);
+
+
+let fromIdeas=0;
+const ideas=[
+ ['P003 T008','Ám vệ và lang vương','Giữ sắc đỏ ở dây tóc và tua đai của ám vệ. Đến khi lang vương xuất hiện, cho sắc đỏ ấy bùng lên ở bờm.'],
+ ['P002 T004','Đạo sĩ và tiên lộc','Lấy màu xanh của đôi gạc làm màu ngọc đeo trước ngực. Đường cong của gạc có thể lặp lại ở nẹp tay áo.'],
+ ['P015 T002','Đan Nhụy và cửu vĩ hồ','Hai cụm hoa đỏ bên tóc cùng màu với đầu đuôi hồ ly. Nét đỏ nhỏ trên áo đủ để gợi mối liên hệ.'],
+ ['P007 T003','Người đeo mặt nạ và minh hổ','Cho hai mấu trán trên mặt nạ cong theo sừng hổ. Vệt tím trên cánh có thể trở thành hoa văn ở lót tay áo.'],
+ ['P004 T005','Kiếm tu và thanh long','Mây ở gấu áo xanh nhắc đến dải lửa trên sống lưng rồng. Dùng nét mây đó cho huy hiệu của tông môn.'],
+ ['P098 T035','Phượng y và chim lửa','Chọn vài nét mắt lông ở đuôi phượng để thêu quanh gấu váy. Khi quay người, tà xòe ra như cánh chim.'],
+ ['P012 T011','Bạch bào và Huyền Vũ','Mượn các ô mai vàng làm hoa văn chìm trên đai và cổ tay. Giữ phần vai lông trắng để bộ áo vẫn nhẹ.'],
+ ['P033 T032','Nữ tu đội nón và hạc','Để tay áo dài mô phỏng hai cánh hạc. Một hạt son trên dây nón là đủ để nhắc lại đỉnh đầu con chim.']
+];
+function showIdeas(){
+ const pairs=ideas.map(([codes,name,desc])=>{
+   const [a,b]=codes.split(' ').map(s=>lookup.get(s));
+   return btn('pair','<span class="pairimgs"><img alt="'+h(a.name)+'" src="'+h(a.views[0].path)+'"><img alt="'+h(b.name)+'" src="'+h(b.views[0].path)+'"></span><span class="pairbody"><span class="row between"><strong>'+h(name)+'</strong><span class="code">'+a.id+' + '+b.id+'</span></span><span class="pairtext">'+h(desc)+'</span></span>','pair',codes);
+ }).join('');
+ display('ideas',header('Gợi ý phối')+'<section class="guide"><h2>Trang phục và linh thú</h2><p>Tám gợi ý cho truyện dựa vào màu sắc, đường nét và hoa văn. Chọn một cặp để xem song song.</p><div class="pairs">'+pairs+'</div></section>');
+}
+</script></body></html>

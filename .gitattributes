@@ -1,0 +1,8 @@
+.gitattributes text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+*.csv -text
+*.txt -text
+*.png binary
+*.jpg binary
+*.webp binary

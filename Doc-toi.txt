@@ -1,0 +1,32 @@
+﻿HỌA PHỔ TU TIÊN
+Phục trang, mặt nạ và linh thú
+
+Mở index.html bằng Chrome hoặc Edge. Thư viện chạy ngoại tuyến. Chỉ các nút đến trang nguồn và các liên kết tìm thêm mới cần mạng.
+
+Bắt đầu từ hai nhân vật mẫu
+• Bên trái    P001 (giáp vai), P003 (ám vệ), P005 (đai chéo), P007 (mặt nạ đồng) và M001 (mặt nạ vàng trên nền đen).
+• Bên phải    P002 (cổ dựng), P004 (mây trên tay áo), P006 (tay áo bất đối xứng) và P010 (ngân quan).
+• Bốn mẫu đã nhắc ở lần tìm đầu có mã P002, P010, P012 và P015. Bấm “Bảng 2” nếu có để xem thêm tư thế.
+• Hai ảnh ban đầu được giữ nguyên trong 00-Anh-doi-chieu.
+
+Cách dùng
+• Chọn một bộ sưu tập rồi tìm theo mã, tên tiếng Việt, tên tiếng Trung hoặc chi tiết. Có thể gõ không dấu.
+• Bấm ảnh để xem lớn. Dùng phím trái và phải để đổi mẫu, Esc để đóng. Khi phóng to, cuộn dọc và ngang để xem phần ngoài khung.
+• Chọn “So sánh” trên hai mẫu rồi bấm “Đặt cạnh nhau”. Có thể so giữa hai mục khác nhau, chẳng hạn bộ áo và linh thú đi cùng.
+• Mục “Gợi ý phối” đặt tám bộ trang phục cạnh linh thú để tham khảo màu sắc và họa tiết.
+• Mục “So theo loài” nhóm các mẫu để quan sát những đặc điểm thay đổi từ thú thường đến đầu đàn và trùm. Đây là các cách phối hợp tham khảo cho truyện.
+• Chọn trái tim hoặc ghi chú trong phần xem lớn. Dữ liệu này lưu trong trình duyệt trên máy, gắn với nơi mở tệp. Trong “Đã lưu”, bấm xuất để cất danh sách riêng trước khi đổi trình duyệt, đổi thư mục hoặc xóa dữ liệu duyệt web.
+
+Nội dung
+01-Trang-phuc                    137 thiết kế, chia thành 8 nhóm màu, tổng cộng 159 bảng hình
+02-Mat-na                         6 bảng, trong đó M002 là bộ 10 mặt nạ
+03-Linh-thu-va-yeu-quai           139 mẫu hoặc bảng hình, trong đó có 26 ảnh động WebP
+Nguon-anh.csv                     304 dòng gồm tên gốc, tên gợi nhớ, đường dẫn và trang nguồn
+
+Để di chuyển thư viện, giữ cả thư mục cùng cấu trúc tệp. Các ảnh được giữ ở định dạng nguồn. Một tệp có thể chứa nhiều tư thế hoặc nhiều sinh vật.
+
+Nguồn hình
+99素材网    https://www.99scw.cn/xiuxian/
+QuDonghua   https://www.qudonghua.com/all
+
+Đây là các ảnh xem trước công khai để tham khảo tạo hình. Tên tiếng Việt, vai trò và các nhóm đối chiếu là gợi ý biên soạn cho truyện, không xác nhận cùng xuất hiện trong một phim cụ thể. Bấm “Nguồn” để xem tên và thông tin của từng mẫu. Thư viện không kèm tệp dựng hoạt hình trả phí hoặc giấy phép xuất bản lại hình.
