@@ -1,0 +1,22 @@
+# Miệng và má
+
+[14 nhóm biểu cảm](../) · [Phân loại từng ảnh](../Phan-loai.csv) · [Sổ tra 256 nét](../../Xem-nhanh/So-tra-256-net-mat.pdf)
+
+Mím môi, nói, cười lệch, má ửng, cắn răng. Bấm vào tên ảnh để xem bảng, bấm vào số nguồn để tới trang gốc. Một số ảnh động có ánh sáng nhấp nháy. Dùng index.html để xem theo từng khung.
+
+| Mã và vai | Ảnh | Gợi ý quan sát | Nguồn |
+| --- | --- | --- | --- |
+| **E025** · Dùng chung<br>Chi tiết rời | **Môi, mũi và đường mày**<br>[Xem ảnh](E025-moi-mui-va-duong-may.png) | Các phần ngũ quan nằm tách rời. So hai nét môi có viền trên rõ với đường mũi chỉ gợi bằng một nét cong. | [1](https://www.qudonghua.com/show/10_1720/) |
+| **E026** · Dùng chung<br>Chi tiết rời | **Khẩu hình tối giản**<br>[Xem ảnh](E026-khau-hinh-toi-gian.png) | Mắt chuyển từ hai chấm sang hai nét chéo. Miệng hé hình ô van hoặc khép ngang, hợp phản ứng ngắn của đám đông. | [1](https://www.99scw.cn/renwu/2756.html) |
+| **E027** · Nữ<br>Ngũ quan rời | **Cười hở miệng và mím môi**<br>[Mi viền sẫm](E027-cuoi-ho-mieng-va-mim-moi-01-mi-vien-sam.png) · [Nhiều màu](E027-cuoi-ho-mieng-va-mim-moi-02-nhieu-mau.png) | Cùng một cặp mắt lớn nhưng độ mở của môi thay đổi. Nhìn cách môi dưới chỉ còn một chấm ngắn khi cười nhẹ. | [1](https://www.99scw.cn/renwu/856.html) · [2](https://www.99scw.cn/renwu/854.html) |
+| **E028** · Nữ<br>Ngũ quan rời | **Miệng tròn khi ngập ngừng**<br>[Mắt lam](E028-mieng-tron-khi-ngap-ngung-01-mat-lam.png) · [Nhiều kiểu](E028-mieng-tron-khi-ngap-ngung-02-nhieu-kieu.png) | Chú ý dáng miệng chữ O và các miệng hình tam giác. Chỉ thay nét môi cũng gợi được tiếng kêu ngắn. | [1](https://www.99scw.cn/renwu/849.html) · [2](https://www.99scw.cn/renwu/852.html) |
+| **E029** · Nữ<br>Ngũ quan rời | **Phồng má và trề môi**<br>[Xem ảnh](E029-phong-ma-va-tre-moi.png) | Màu hồng tụ ở hai bên má. Khi môi dồn lệch khỏi tâm, khuôn mặt trông như đang cố nén một câu đáp. | [1](https://www.99scw.cn/renwu/869.html) |
+| **E030** · Nữ<br>Ngũ quan rời | **Hai gò má đỏ rực**<br>[Xem ảnh](E030-hai-go-ma-do-ruc.png) | Hai quầng đỏ nằm sát chân mắt, có lúc lan thành một vệt ngang. So miệng cười rộng với miệng lí nhí cùng hàng. | [1](https://www.99scw.cn/renwu/9107.html) |
+| **E031** · Nữ<br>Ngũ quan rời | **Cười khẩy và môi lệch**<br>[Xem ảnh](E031-cuoi-khay-va-moi-lech.png) | Khóe môi cao một bên đi cùng cặp mắt liếc. Ở những ô đỏ mặt, các nét nhăn cạnh mũi làm vẻ trêu chọc rõ hơn. | [1](https://www.99scw.cn/renwu/9105.html) |
+| **E032** · Nam<br>Ngũ quan rời | **Nhe răng và cắn môi**<br>[Xem ảnh](E032-nhe-rang-va-can-moi.png) | Khóe miệng giãn lên sát má khi cười lớn. Lúc tức tối, môi dưới và cằm dồn lại ngay dưới hàm răng. | [1](https://www.99scw.cn/renwu/874.html) |
+| **E033** · Dùng chung<br>Ngũ quan rời | **Nhếch môi không nói**<br>[Xem ảnh](E033-nhech-moi-khong-noi.png) | Bốn nét cười đặt dưới cặp mắt lim dim. Chênh một chút ở đuôi môi đã chuyển vẻ bình thản sang đắc ý. | [1](https://www.qudonghua.com/show/10_2344/) |
+| **E034** · Dùng chung<br>Ngũ quan rời | **Miệng méo khi hét**<br>[Xem ảnh](E034-mieng-meo-khi-het.png) | Cùng cặp mắt cau nhưng khẩu hình lúc nhe răng, lúc há rộng hoặc khép chặt. Hợp một nhịp gào rồi nín. | [1](https://www.qudonghua.com/show/10_2347/) |
+| **E035** · Nữ<br>Ngũ quan rời | **Môi và răng cách điệu**<br>[Xem ảnh](E035-moi-va-rang-cach-dieu.png) | Bốn khẩu hình có viền môi rất đậm. Dùng để so độ lộ của răng và góc gập ở khóe miệng trong cảnh hài. | [1](https://www.qudonghua.com/show/10_2348/) |
+| **E036** · Dùng chung<br>Hiệu ứng phụ | **Tiếng đáp và vệt bật lời**<br>[Thoại · 6 khung](E036-tieng-dap-va-vet-bat-loi-01-thoai.gif) · [Vệt bật lời · 6 khung](E036-tieng-dap-va-vet-bat-loi-02-vet-bat-loi.gif) | Vệt trắng bật ra trước mặt rồi thu lại. Đặt cạnh bảng khẩu hình để xem nhịp nhấn của một tiếng gọi. | [1](https://www.99scw.cn/texiao/3596.html) · [2](https://www.99scw.cn/texiao/10534.html) |
+| **E133** · Nữ<br>Ngũ quan rời | **Miệng tí hon dưới mắt sáng**<br>[Nét tròn](E133-mieng-ti-hon-duoi-mat-sang-01-net-tron.png) · [Nét mảnh](E133-mieng-ti-hon-duoi-mat-sang-02-net-manh.png) | Hai bảng mắt và môi trên nền trắng. So môi hé thành hình tròn nhỏ, môi khép và miệng kéo ngang khi cười. | [1](https://www.99scw.cn/renwu/846.html) · [2](https://www.99scw.cn/renwu/853.html) |
+| **E134** · Dùng chung<br>Ngũ quan rời | **Nhe răng, há miệng và mắt xoáy**<br>[Xem ảnh](E134-nhe-rang-ha-mieng-va-mat-xoay.png) | Phía trên là những nét miệng rất nhỏ. Hàng dưới có tròng mắt tròn, mắt xoáy và vài dấu đi kèm. | [1](https://www.99scw.cn/renwu/859.html) |

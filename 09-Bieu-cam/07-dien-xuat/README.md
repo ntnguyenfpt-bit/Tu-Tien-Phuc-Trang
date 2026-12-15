@@ -1,0 +1,16 @@
+# Diễn xuất
+
+[14 nhóm biểu cảm](../) · [Phân loại từng ảnh](../Phan-loai.csv) · [Sổ tra 256 nét](../../Xem-nhanh/So-tra-256-net-mat.pdf)
+
+Cách một nhân vật chuyển từ cười sang khóc. Bấm vào tên ảnh để xem bảng, bấm vào số nguồn để tới trang gốc. Một số ảnh động có ánh sáng nhấp nháy. Dùng index.html để xem theo từng khung.
+
+| Mã và vai | Ảnh | Gợi ý quan sát | Nguồn |
+| --- | --- | --- | --- |
+| **E073** · Nam<br>Đầu liền tóc | **Một mặt đổi nhiều nét**<br>[Bảng động · 26 khung](E073-mot-mat-doi-nhieu-net.gif) | Nhìn khuôn mặt lớn bên phải thay đổi theo từng khung. Dừng ở một nét rồi tìm lại nét gần nhất trong bảng bên trái. | [1](https://www.99scw.cn/renwu/1521.html) |
+| **E074** · Nam<br>Đầu liền tóc | **Mái rẽ và gương mặt góc cạnh**<br>[Chính diện](E074-mai-re-va-guong-mat-goc-canh-01-chinh-dien.png) · [Góc chếch](E074-mai-re-va-guong-mat-goc-canh-02-goc-chech.png) · [Góc nghiêng](E074-mai-re-va-guong-mat-goc-canh-03-goc-nghieng.png) | Khuôn cằm nhọn làm lộ rõ độ dài từ miệng đến cằm. Giữ khoảng này khi chuyển từ cau mày sang cười khẩy. | [1](https://www.99scw.cn/renwu/197605.html) · [2](https://www.99scw.cn/renwu/197610.html) · [3](https://www.99scw.cn/renwu/197616.html) |
+| **E075** · Nữ<br>Đầu liền tóc | **Má tròn và mái tóc sáng**<br>[Chính diện](E075-ma-tron-va-mai-toc-sang-01-chinh-dien.png) · [Góc chếch](E075-ma-tron-va-mai-toc-sang-02-goc-chech.png) · [Góc nghiêng](E075-ma-tron-va-mai-toc-sang-03-goc-nghieng.png) | Tóc mai sáng làm nổi mi mắt sẫm và đường môi. So dáng đầu ở cả ba bảng trước khi chọn biểu cảm. | [1](https://www.99scw.cn/renwu/197603.html) · [2](https://www.99scw.cn/renwu/197618.html) · [3](https://www.99scw.cn/renwu/197607.html) |
+| **E076** · Nữ<br>Đầu liền tóc | **Nét tinh nghịch của cô gái**<br>[Xem ảnh](E076-net-tinh-nghich-cua-co-gai.png) | Nhiều mức nhếch môi trên cùng khuôn mặt. Nhìn khoảng hở giữa hai mí ở ô gần nhắm mắt và ở ô cười tít. | [1](https://www.99scw.cn/renwu/2141.html) |
+| **E077** · Nam<br>Đầu liền tóc | **Nụ cười dần quá đà**<br>[Cười lệch](E077-nu-cuoi-dan-qua-da-01-cuoi-lech.png) · [Nhướng mày](E077-nu-cuoi-dan-qua-da-02-nhuong-may.png) | Miệng tăng dần bề ngang, chân mày từ thả lỏng chuyển sang vồng cao. Hợp cảnh nhân vật cố giấu vẻ đắc ý. | [1](https://www.99scw.cn/renwu/2753.html) · [2](https://www.99scw.cn/renwu/2754.html) |
+| **E078** · Nam<br>Đầu liền tóc | **Nhịp giật mình và la lớn**<br>[Mắt mở lớn](E078-nhip-giat-minh-va-la-lon-01-mat-mo-lon.png) · [Tối trán](E078-nhip-giat-minh-va-la-lon-02-toi-tran.png) | Bóng trán đổi sắc khi mắt trợn trắng. Đối chiếu miệng há lớn với ô môi co rúm sau lúc giật mình. | [1](https://www.99scw.cn/renwu/2755.html) · [2](https://www.99scw.cn/renwu/2752.html) |
+| **E079** · Dùng chung<br>Đầu liền tóc | **Cười tít và khóc òa**<br>[Xem ảnh](E079-cuoi-tit-va-khoc-oa.png) | So miệng mở tròn, miệng kéo ngang với mày nhấc từ giữa trán. Bảng có cả gương mặt nữ và nam. | [1](https://www.99scw.cn/renwu/885.html) |
+| **E080** · Trẻ nhỏ<br>Ngũ quan rời | **Mắt lam, má ửng tròn**<br>[Xem ảnh](E080-mat-lam-ma-ung-tron.png) | Hai chấm má tròn vẫn giữ nguyên khi tròng mắt biến thành sao hoặc lửa. Chú ý miệng tròn trong nét sững người. | [1](https://www.99scw.cn/renwu/4174.html) |

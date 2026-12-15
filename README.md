@@ -1,8 +1,20 @@
 # Họa phổ tu tiên
 
-**651 mẫu · 813 ảnh tham khảo · 24 gợi ý phối cảnh**
+**791 mẫu · 1.100 ảnh tham khảo · 24 gợi ý phối cảnh**
 
-[Xem nhanh 25 mẫu](Xem-nhanh/Xem-truoc.png) · [Sổ tra 369 mẫu mới cho điện thoại, PDF 64 trang](Xem-nhanh/So-tra-369-mau.pdf)
+## Biểu cảm, mắt và khẩu hình
+
+[Kho 140 bảng](09-Bieu-cam/) · [Sổ tra 256 nét theo cảm xúc](Xem-nhanh/So-tra-256-net-mat.pdf) · [Phân loại 287 ảnh](09-Bieu-cam/Phan-loai.csv) · [Tọa độ mặt, mắt và miệng](09-Bieu-cam/Chi-tiet-net.csv)
+
+Mở **index.html → Biểu cảm** để lọc mắt, miệng, ngũ quan rời, đầu liền tóc, meme và hiệu ứng. Thử **E002** cho nam tu, **E003** cho nữ tu, **E039** cho cảnh hài và **E089** cho nét tà. Vào **Thử biểu cảm** để tra từng nét trong 17 bảng đã đánh dấu, xem riêng mắt và miệng hoặc đối chiếu trên nhân vật.
+
+[![Tám ví dụ biểu cảm trên các nhân vật trong kho](Xem-nhanh/Can-mat.png)](09-Bieu-cam/)
+
+Ảnh trong kho là bản xem trước. Quyền sử dụng trực tiếp trong phim và tệp dựng tại nguồn cần được kiểm tra riêng.
+
+## Nhân vật, bối cảnh và vật phẩm
+
+[Xem nhanh 25 mẫu](Xem-nhanh/Xem-truoc.png) · [Sổ tra 369 mẫu cho điện thoại, PDF 64 trang](Xem-nhanh/So-tra-369-mau.pdf)
 
 Trong sổ tra, chạm vào tên nhóm ở mục lục để nhảy tới phần cần xem. Người phàm bắt đầu ở trang 2, bối cảnh ở trang 13, pháp thuật ở trang 27, vật phẩm ở trang 44 và tóc ở trang 61. Mỗi ảnh động có một khung đại diện. Gõ mã mẫu vào thư viện HTML để xem chuyển động.
 
@@ -15,7 +27,7 @@ Mở **index.html** trên máy để tra theo nhân vật, bối cảnh, pháp t
 
 ## Mở ngoại tuyến
 
-1. Đăng nhập GitHub bằng tài khoản có quyền truy cập rồi [tải bản ZIP của nhánh main](https://github.com/ntnguyenfpt-bit/Tu-Tien-Phuc-Trang/archive/refs/heads/main.zip).
+1. [Tải bản ZIP của nhánh main](https://github.com/ntnguyenfpt-bit/Tu-Tien-Phuc-Trang/archive/refs/heads/main.zip).
 2. Giải nén toàn bộ vào cùng một thư mục. Giữ **Khung-hinh.js** cạnh **index.html** để có bộ điều khiển ảnh động.
 3. Mở **index.html** bằng Chrome hoặc Edge. Việc duyệt hình, tìm kiếm, xem chậm, so sánh và ghi chú đều dùng được khi máy không có mạng. Các liên kết nguồn cần mạng.
 
@@ -37,6 +49,7 @@ git clone https://github.com/ntnguyenfpt-bit/Tu-Tien-Phuc-Trang.git
 | [Pháp tướng, chiêu thức và hiệu ứng](06-Phap-tuong-va-chieu-thuc/) | H001 – H100 | 100 | 120 |
 | [Pháp khí và vật phẩm](07-Phap-khi-va-vat-pham/) | V001 – V100 | 100 | 113 |
 | [Tóc và phụ kiện](08-Toc-va-phu-kien/) | K001 – K022 | 22 | 22 |
+| [Biểu cảm và mắt](09-Bieu-cam/) | E001 – E140 | 140 | 287 |
 
 [Hai hình mẫu ban đầu](00-Anh-doi-chieu/) được giữ riêng. Mỗi mã là một thẻ, có thể gồm nhiều góc nhìn hoặc nhiều mẫu vật trên cùng một bảng. Có 68 địa điểm với nhiều ảnh và 20 hiệu ứng kèm bản tĩnh từ nguồn thứ hai.
 
@@ -83,7 +96,7 @@ Trong thư viện, mở một mẫu H rồi nhấn **Phát**, đổi tốc độ
 Đánh dấu yêu thích hoặc viết trong ô **Ghi chú cho truyện**. Trình duyệt lưu riêng theo nơi mở tệp. Vào **Đã lưu → Xuất danh sách và ghi chú** trước khi chuyển máy, đổi thư mục hoặc xóa dữ liệu trình duyệt. Ghi chú cá nhân không tự đưa lên GitHub.
 
 - [Hướng dẫn và từ khóa](Doc-toi.txt) có các mã gần với hai nhân vật gốc.
-- [Bảng nguồn ảnh](Nguon-anh.csv) ghi 813 hàng gồm tên gốc, tên gợi nhớ, đường dẫn và một trang nguồn cho từng ảnh.
+- [Bảng nguồn ảnh](Nguon-anh.csv) ghi 1.100 hàng gồm tên gốc, tên gợi nhớ, đường dẫn và một trang nguồn cho từng ảnh.
 - Kho tham khảo gồm [99素材网](https://www.99scw.cn/xiuxian/) và [QuDonghua](https://www.qudonghua.com/all). Ưu tiên hình người đầu lớn trong trang phục cổ phong, bối cảnh 2D và hiệu ứng của dòng hoạt hình tu tiên 沙雕动画.
 
 Ảnh là bản xem trước công khai phục vụ tham khảo cá nhân. Tên Việt, cách phân loại, nghề gợi ý và các cảnh phối do người biên soạn đặt. Hình được chọn theo độ hợp nét, chưa có xác nhận mọi mẫu thuộc một phim hoặc một họa sĩ. Chất lượng ảnh động tùy bản xem trước. Xem điều kiện của từng nguồn trước khi dùng trực tiếp hình trong tác phẩm.

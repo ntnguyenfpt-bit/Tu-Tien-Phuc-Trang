@@ -1,9 +1,16 @@
 HỌA PHỔ TU TIÊN
-651 mẫu • 813 ảnh tham khảo • 2 hình đối chiếu
+791 mẫu • 1.100 ảnh tham khảo • 2 hình đối chiếu
 
-Mở index.html bằng Chrome hoặc Edge. Giữ tệp Khung-hinh.js và các thư mục 00 đến 08 ở vị trí ban đầu. Thư viện dùng được khi không có mạng. Chỉ cần mạng khi chuyển đến các trang nguồn.
+Mở index.html bằng Chrome hoặc Edge. Giữ tệp Khung-hinh.js và các thư mục 00 đến 09 ở vị trí ban đầu. Thư viện dùng được khi không có mạng. Chỉ cần mạng khi chuyển đến các trang nguồn.
 
 Mở thư mục Xem-nhanh để xem bảng 25 mẫu và sổ tra PDF có mục lục tương tác. Trong PDF, bấm vào hình hoặc số nguồn để đến trang gốc. Gõ mã mẫu trong index.html để phát các hiệu ứng.
+
+BIỂU CẢM • E001 - E140
+• Mở mục Biểu cảm để xem 140 bảng với 287 ảnh trong 14 nhóm. Chọn vai, lứa tuổi rồi lọc theo thành phần, góc nhìn, cảm xúc hoặc nền ảnh.
+• Nam tu E002, nữ tu E003, biểu cảm hài E039, trưởng bối E065 và E066, trẻ nhỏ E069 và E070, nét tà E089. Tra E025 đến E035 cho khẩu hình. Xem E093 đến E120 cho nước mắt, mồ hôi và các dấu phản ứng.
+• Sổ tra So-tra-256-net-mat.pdf trong Xem-nhanh có 12 nhóm cảm xúc. Mã E002-15 chỉ một nét trong bảng E002. Mở Thử biểu cảm rồi gõ mã vào ô tìm và chọn nét muốn xem.
+• Phan-loai.csv trong 09-Bieu-cam có 287 dòng dữ liệu. Chi-tiet-net.csv có tọa độ 256 nét trên 17 bảng. Xem phần hướng dẫn trong 09-Bieu-cam/README.md trước khi dùng làm tư liệu dựng cảnh.
+• 66 ảnh động mới đều có nền liền. Các bản xem trước không kèm tệp dựng hoặc giấy phép dùng trong phim.
 
 ĐỌC NHANH
 • Theo cảnh có 24 gợi ý. Bấm từng hình để xem ghi chú và các góc khác. Ô tìm kiếm ở đây tra cả thư viện theo mã, tên tiếng Việt có dấu hoặc không dấu, tên gốc tiếng Trung và chi tiết tạo hình.
@@ -61,6 +68,6 @@ Trong Từ khóa & nguồn có thể bấm để sao chép.
 NGUỒN
 99素材网    https://www.99scw.cn/xiuxian/
 QuDonghua   https://www.qudonghua.com/all
-Nguon-anh.csv liệt kê từng hình, giữ tên nguyên bản và địa chỉ trang nguồn. Có 129 ảnh động trong 813 ảnh tham khảo. Một bảng có thể chứa nhiều mẫu hoặc góc nhìn.
+Nguon-anh.csv liệt kê từng hình, giữ tên nguyên bản và địa chỉ trang nguồn. Có 195 ảnh động trong 1.100 ảnh tham khảo. Một bảng có thể chứa nhiều mẫu hoặc góc nhìn.
 
 Hình được tuyển từ hai kho tư liệu hoạt hình theo phong cách chung. Tên gọi, vai trò và cách phối cảnh là gợi ý cho truyện. Chưa có xác nhận tất cả thuộc cùng một phim. Một số ảnh xem trước có kích thước nhỏ. Nếu muốn dùng nguyên hình trong tác phẩm, kiểm tra điều kiện tại trang nguồn. Thư viện không kèm tệp dựng hoạt hình trả phí hoặc giấy phép xuất bản lại hình.
