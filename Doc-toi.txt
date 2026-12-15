@@ -1,9 +1,12 @@
 HỌA PHỔ TU TIÊN
-791 mẫu • 1.100 ảnh tham khảo • 2 hình đối chiếu
+807 mẫu • 1.116 ảnh tham khảo • 2 hình đối chiếu
 
-Mở index.html bằng Chrome hoặc Edge. Giữ tệp Khung-hinh.js và các thư mục 00 đến 09 ở vị trí ban đầu. Thư viện dùng được khi không có mạng. Chỉ cần mạng khi chuyển đến các trang nguồn.
+Mở index.html bằng Chrome hoặc Edge. Giữ tệp Khung-hinh.js và các thư mục 00 đến 10 ở vị trí ban đầu. Thư viện dùng được khi không có mạng. Chỉ cần mạng khi chuyển đến các trang nguồn.
 
 Mở thư mục Xem-nhanh để xem bảng 25 mẫu và sổ tra PDF có mục lục tương tác. Trong PDF, bấm vào hình hoặc số nguồn để đến trang gốc. Gõ mã mẫu trong index.html để phát các hiệu ứng.
+
+CỬ CHỈ TAY • G001 - G016
+• G001 đến G004 cho thủ ấn và hành lễ. G005 đến G010 cho đối thoại. G011 đến G013 cho sinh hoạt. G014 đến G016 là các bảng nhiều dáng tay.
 
 BIỂU CẢM • E001 - E140
 • Mở mục Biểu cảm để xem 140 bảng với 287 ảnh trong 14 nhóm. Chọn vai, lứa tuổi rồi lọc theo thành phần, góc nhìn, cảm xúc hoặc nền ảnh.
@@ -68,6 +71,6 @@ Trong Từ khóa & nguồn có thể bấm để sao chép.
 NGUỒN
 99素材网    https://www.99scw.cn/xiuxian/
 QuDonghua   https://www.qudonghua.com/all
-Nguon-anh.csv liệt kê từng hình, giữ tên nguyên bản và địa chỉ trang nguồn. Có 195 ảnh động trong 1.100 ảnh tham khảo. Một bảng có thể chứa nhiều mẫu hoặc góc nhìn.
+Nguon-anh.csv liệt kê từng hình, giữ tên nguyên bản và địa chỉ trang nguồn. Có 195 ảnh động trong 1.116 ảnh tham khảo. Một bảng có thể chứa nhiều mẫu hoặc góc nhìn.
 
 Hình được tuyển từ hai kho tư liệu hoạt hình theo phong cách chung. Tên gọi, vai trò và cách phối cảnh là gợi ý cho truyện. Chưa có xác nhận tất cả thuộc cùng một phim. Một số ảnh xem trước có kích thước nhỏ. Nếu muốn dùng nguyên hình trong tác phẩm, kiểm tra điều kiện tại trang nguồn. Thư viện không kèm tệp dựng hoạt hình trả phí hoặc giấy phép xuất bản lại hình.
