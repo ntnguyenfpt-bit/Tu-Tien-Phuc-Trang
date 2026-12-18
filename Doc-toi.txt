@@ -1,9 +1,15 @@
 HỌA PHỔ TU TIÊN
-855 mẫu • 1.164 ảnh tham khảo • 2 hình đối chiếu
+1.702 mẫu • 2.011 ảnh tham khảo • 2 hình đối chiếu
 
-Mở index.html bằng Chrome hoặc Edge. Giữ tệp Khung-hinh.js và các thư mục 00 đến 11 ở vị trí ban đầu. Thư viện dùng được khi không có mạng. Chỉ cần mạng khi chuyển đến các trang nguồn.
+Mở index.html bằng Chrome hoặc Edge. Giữ tệp Khung-hinh.js và các thư mục 00 đến 12 ở vị trí ban đầu. Thư viện dùng được khi không có mạng. Chỉ cần mạng khi chuyển đến các trang nguồn.
 
 Mở thư mục Xem-nhanh để xem bảng 25 mẫu và sổ tra PDF có mục lục tương tác. Trong PDF, bấm vào hình hoặc số nguồn để đến trang gốc. Gõ mã mẫu trong index.html để phát các hiệu ứng.
+
+CỔ TRÙNG • U001 - U849
+• Mở Cổ trùng để xem 847 biểu tượng PNG nền trong suốt, 34 × 34 px. Mỗi hình có nút 1×, 4× và 8×. Lọc theo cấp chuyển, dáng, lưu phái, vai trò hoặc tông màu.
+• Thử U025 cho bọ cạp, U274 cho Kim Tằm, U061 cho lá cuộn và U773 cho vòng có gai. Mở U703 rồi chọn So với để đặt hai hình rết cùng tên cạnh nhau.
+• Xem-nhanh/Co-trung.png có 30 mẫu chọn lọc. Thư mục 12-Co-trung-Co-Tien-Lo/Xem-nhanh có đủ 6 bảng theo cấp chuyển.
+• Danh-muc.csv trong thư mục 12 có 849 mục và đường dẫn đến từng trang. U518 và U583 chỉ có chữ L và Q trên wiki, chưa có ảnh.
 
 DỊ THÚ VÀ KỲ VẬT • Y001 - Y048
 • Mở Kỳ vật, chọn một trong sáu nhóm. Lọc theo dáng, biến thể, chi tiết hoặc loại nền. Có 11 ảnh có vùng trong suốt và 37 ảnh nền trắng.
@@ -79,12 +85,14 @@ AN修仙特效 真气环绕 突破光柱 渡劫    Vận khí, phá cảnh và �
 炼丹炉 丹药瓶 仙草 灵植 法宝素材    Lò đan, bình thuốc, tiên thảo và linh thực vật
 古风Q版 发髻 发冠 发簪 发带 三视图    Búi tóc, phát quan, trâm và dây buộc
 古代发型 双髻 束发 头饰 素材    Búi đôi, buộc tóc và đồ đội đầu
+蛊虫 金蚕蛊 春秋蝉    Cổ trùng, Kim Tằm và Xuân Thu Thiền
 Trong Từ khóa & nguồn có thể bấm để sao chép.
 
 NGUỒN
 沙雕素材    https://www.sdsucai.com/
 99素材网    https://www.99scw.cn/xiuxian/
 QuDonghua   https://www.qudonghua.com/all
-Nguon-anh.csv liệt kê từng hình, giữ tên nguyên bản và địa chỉ trang nguồn. Có 195 ảnh động trong 1.164 ảnh tham khảo. Một bảng có thể chứa nhiều mẫu hoặc góc nhìn.
+Cổ Tiên Lộ   https://cotienlo.com/wiki/co.html
+Nguon-anh.csv liệt kê từng hình, giữ tên nguyên bản và địa chỉ trang nguồn. Có 195 ảnh động trong 2.011 ảnh tham khảo. Một bảng có thể chứa nhiều mẫu hoặc góc nhìn.
 
-Hình được tuyển từ ba kho tư liệu hoạt hình theo phong cách chung. Tên gọi, vai trò và cách phối cảnh là gợi ý cho truyện. Chưa có xác nhận tất cả thuộc cùng một phim. Một số ảnh xem trước có kích thước nhỏ. Nếu muốn dùng nguyên hình trong tác phẩm, kiểm tra điều kiện tại trang nguồn. Thư viện không kèm tệp dựng hoạt hình trả phí hoặc giấy phép xuất bản lại hình.
+Hình được tuyển từ ba kho tư liệu hoạt hình và Wiki Cổ Tiên Lộ. Tên cổ, cấp chuyển, lưu phái và vai trò của cổ theo wiki. Các nhãn tạo hình và cách phối cảnh là gợi ý cho truyện. Chưa có xác nhận tất cả thuộc cùng một phim. Một số ảnh xem trước có kích thước nhỏ. Nếu muốn dùng nguyên hình trong tác phẩm, kiểm tra điều kiện tại trang nguồn. Thư viện không kèm tệp dựng hoạt hình trả phí hoặc giấy phép xuất bản lại hình.
