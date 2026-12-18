@@ -1,6 +1,12 @@
 # Họa phổ tu tiên
 
-**807 mẫu · 1.116 ảnh tham khảo · 24 gợi ý phối cảnh**
+**855 mẫu · 1.164 ảnh tham khảo · 24 gợi ý phối cảnh**
+
+## Dị thú và kỳ vật
+
+[48 mẫu mới trong sáu nhóm](11-Di-thu-va-ky-vat/) gồm cổ trùng bọc giáp, mặt thú và khiên, thân rồng và vây, ấu trùng có cánh, linh diệp và vòng ngọc. Trong **index.html → Kỳ vật**, lọc theo nền hoặc chọn một mẫu để so với hình đã có. Thử **Y003** cho giáp tím, **Y009** cho khiên, **Y017** cho vảy và sừng, **Y027** cho sâu mặt tròn, **Y033** cho dáng lá và **Y041** cho nhẫn đầu rồng.
+
+[![Mười hai hình trong kho dị thú và kỳ vật](Xem-nhanh/Di-thu-va-ky-vat.png)](11-Di-thu-va-ky-vat/)
 
 ## Cử chỉ tay
 
@@ -55,6 +61,7 @@ git clone https://github.com/ntnguyenfpt-bit/Tu-Tien-Phuc-Trang.git
 | [Tóc và phụ kiện](08-Toc-va-phu-kien/) | K001 – K022 | 22 | 22 |
 | [Biểu cảm và mắt](09-Bieu-cam/) | E001 – E140 | 140 | 287 |
 | [Cử chỉ tay](10-Cu-chi-tay/) | G001 – G016 | 16 | 16 |
+| [Dị thú và kỳ vật](11-Di-thu-va-ky-vat/) | Y001 – Y048 | 48 | 48 |
 
 [Hai hình mẫu ban đầu](00-Anh-doi-chieu/) được giữ riêng. Mỗi mã là một thẻ, có thể gồm nhiều góc nhìn hoặc nhiều mẫu vật trên cùng một bảng. Có 68 địa điểm với nhiều ảnh và 20 hiệu ứng kèm bản tĩnh từ nguồn thứ hai.
 
@@ -101,7 +108,7 @@ Trong thư viện, mở một mẫu H rồi nhấn **Phát**, đổi tốc độ
 Đánh dấu yêu thích hoặc viết trong ô **Ghi chú cho truyện**. Trình duyệt lưu riêng theo nơi mở tệp. Vào **Đã lưu → Xuất danh sách và ghi chú** trước khi chuyển máy, đổi thư mục hoặc xóa dữ liệu trình duyệt. Ghi chú cá nhân không tự đưa lên GitHub.
 
 - [Hướng dẫn và từ khóa](Doc-toi.txt) có các mã gần với hai nhân vật gốc.
-- [Bảng nguồn ảnh](Nguon-anh.csv) ghi 1.116 hàng gồm tên gốc, tên gợi nhớ, đường dẫn và một trang nguồn cho từng ảnh.
-- Kho tham khảo gồm [99素材网](https://www.99scw.cn/xiuxian/) và [QuDonghua](https://www.qudonghua.com/all). Ưu tiên hình người đầu lớn trong trang phục cổ phong, bối cảnh 2D và hiệu ứng của dòng hoạt hình tu tiên 沙雕动画.
+- [Bảng nguồn ảnh](Nguon-anh.csv) ghi 1.164 hàng gồm tên gốc, tên gợi nhớ, đường dẫn và một trang nguồn cho từng ảnh.
+- Kho tham khảo gồm [99素材网](https://www.99scw.cn/xiuxian/), [QuDonghua](https://www.qudonghua.com/all) và [沙雕素材](https://www.sdsucai.com/). Ưu tiên hình người đầu lớn trong trang phục cổ phong, bối cảnh 2D và hiệu ứng của dòng hoạt hình tu tiên 沙雕动画.
 
 Ảnh là bản xem trước công khai phục vụ tham khảo cá nhân. Tên Việt, cách phân loại, nghề gợi ý và các cảnh phối do người biên soạn đặt. Hình được chọn theo độ hợp nét, chưa có xác nhận mọi mẫu thuộc một phim hoặc một họa sĩ. Chất lượng ảnh động tùy bản xem trước. Xem điều kiện của từng nguồn trước khi dùng trực tiếp hình trong tác phẩm.

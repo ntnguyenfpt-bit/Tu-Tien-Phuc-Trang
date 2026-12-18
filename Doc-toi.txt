@@ -1,9 +1,16 @@
 HỌA PHỔ TU TIÊN
-807 mẫu • 1.116 ảnh tham khảo • 2 hình đối chiếu
+855 mẫu • 1.164 ảnh tham khảo • 2 hình đối chiếu
 
-Mở index.html bằng Chrome hoặc Edge. Giữ tệp Khung-hinh.js và các thư mục 00 đến 10 ở vị trí ban đầu. Thư viện dùng được khi không có mạng. Chỉ cần mạng khi chuyển đến các trang nguồn.
+Mở index.html bằng Chrome hoặc Edge. Giữ tệp Khung-hinh.js và các thư mục 00 đến 11 ở vị trí ban đầu. Thư viện dùng được khi không có mạng. Chỉ cần mạng khi chuyển đến các trang nguồn.
 
 Mở thư mục Xem-nhanh để xem bảng 25 mẫu và sổ tra PDF có mục lục tương tác. Trong PDF, bấm vào hình hoặc số nguồn để đến trang gốc. Gõ mã mẫu trong index.html để phát các hiệu ứng.
+
+DỊ THÚ VÀ KỲ VẬT • Y001 - Y048
+• Mở Kỳ vật, chọn một trong sáu nhóm. Lọc theo dáng, biến thể, chi tiết hoặc loại nền. Có 11 ảnh có vùng trong suốt và 37 ảnh nền trắng.
+• Mở một mẫu rồi bấm So với kèm mã để đặt hình cũ và mới cạnh nhau. Dùng So sánh trên hai thẻ để tự chọn cặp. Bấm Vừa hình để căn theo chủ thể hoặc 1× để xem toàn khung.
+• Y001 - Y008 giáp gai và nọc. Y009 - Y016 mặt thú và khiên. Y017 - Y024 thân rồng và vây.
+• Y025 - Y032 ấu trùng và cánh. Y033 - Y040 lá và linh vũ. Y041 - Y048 vòng và ngọc.
+• Trong Xem-nhanh, mở Di-thu-va-ky-vat.png để xem 12 hình. Bảng tra trong 11-Di-thu-va-ky-vat/README.md có đường dẫn đến từng mẫu.
 
 CỬ CHỈ TAY • G001 - G016
 • G001 đến G004 cho thủ ấn và hành lễ. G005 đến G010 cho đối thoại. G011 đến G013 cho sinh hoạt. G014 đến G016 là các bảng nhiều dáng tay.
@@ -20,7 +27,7 @@ BIỂU CẢM • E001 - E140
 • Trong một kho, bấm Tìm cả kho để mở rộng kết quả. Các nút hàng trên lọc theo nhóm. Trong thẻ ảnh có đường dẫn đến trang gốc.
 • Dùng ← và → để đổi mẫu, Esc để đóng, phím / để tìm. Bấm ảnh để phóng to, dùng 1× để thu về. Một số hiệu ứng có ánh sáng nhấp nháy khi phát.
 • Với các mẫu H, bấm Phát rồi chọn 1×, ½× hoặc ¼×. Kéo thanh trượt hoặc giữ Shift và bấm ←, → để xem từng khung. Ba vật phẩm V003, V022 và V031 cũng có bộ điều khiển này.
-• Chọn So sánh trên hai thẻ, kể cả ở hai kho khác nhau. Chọn Đặt cạnh nhau. Nếu chọn một thẻ, có thể so với ảnh gốc.
+• Chọn So sánh trên hai thẻ, kể cả ở hai kho khác nhau. Chọn Đặt cạnh nhau. Khi chọn một thẻ, mục Kỳ vật gợi ý một mẫu cũ để đối chiếu. Các mục khác có thể so với ảnh gốc.
 • Mục Gợi ý phối ghép tám bộ trang phục với linh thú. So theo loài cho thấy mười nhóm biến đổi từ thú thường đến đầu đàn hoặc trùm.
 • Bấm trái tim hoặc ghi chú cho truyện. Những gì bạn nhập được giữ trong trình duyệt tại nơi mở tệp. Trước khi đổi máy hoặc chuyển thư mục, vào Đã lưu rồi bấm Xuất danh sách và ghi chú. Tệp xuất là văn bản để đọc riêng.
 
@@ -46,6 +53,12 @@ Bắt đầu từ hai nhân vật mẫu
 • Hai ảnh ban đầu được giữ nguyên trong 00-Anh-doi-chieu.
 
 TỪ KHÓA TIẾNG TRUNG
+沙雕动画 蛊虫 蜈蚣    Sâu giáp và độc trùng
+修仙 法宝 兽面盾    Khiên, mặt thú và pháp ấn
+异兽配件 龙角 龙鳞    Vảy, sừng và đuôi rồng
+灵虫 幼虫 翅膀    Ấu trùng, linh trùng có cánh
+修仙 仙草 灵叶 凤翎    Lá, linh hoa và lông vũ
+龙之戒指 龙纹手镯 飞环    Vòng rồng và ngọc bội
 沙雕动画 古代平民 人物素材 多视角    Trang phục người phàm ở nhiều góc
 古代市井村民 农家女 店小二 沙雕动画    Người trong trấn, thôn nữ và tiểu nhị
 AN古代人物 铁匠 木匠 石匠 绣娘    Thợ rèn, thợ mộc, thợ đá và thợ thêu
@@ -69,8 +82,9 @@ AN修仙特效 真气环绕 突破光柱 渡劫    Vận khí, phá cảnh và �
 Trong Từ khóa & nguồn có thể bấm để sao chép.
 
 NGUỒN
+沙雕素材    https://www.sdsucai.com/
 99素材网    https://www.99scw.cn/xiuxian/
 QuDonghua   https://www.qudonghua.com/all
-Nguon-anh.csv liệt kê từng hình, giữ tên nguyên bản và địa chỉ trang nguồn. Có 195 ảnh động trong 1.116 ảnh tham khảo. Một bảng có thể chứa nhiều mẫu hoặc góc nhìn.
+Nguon-anh.csv liệt kê từng hình, giữ tên nguyên bản và địa chỉ trang nguồn. Có 195 ảnh động trong 1.164 ảnh tham khảo. Một bảng có thể chứa nhiều mẫu hoặc góc nhìn.
 
-Hình được tuyển từ hai kho tư liệu hoạt hình theo phong cách chung. Tên gọi, vai trò và cách phối cảnh là gợi ý cho truyện. Chưa có xác nhận tất cả thuộc cùng một phim. Một số ảnh xem trước có kích thước nhỏ. Nếu muốn dùng nguyên hình trong tác phẩm, kiểm tra điều kiện tại trang nguồn. Thư viện không kèm tệp dựng hoạt hình trả phí hoặc giấy phép xuất bản lại hình.
+Hình được tuyển từ ba kho tư liệu hoạt hình theo phong cách chung. Tên gọi, vai trò và cách phối cảnh là gợi ý cho truyện. Chưa có xác nhận tất cả thuộc cùng một phim. Một số ảnh xem trước có kích thước nhỏ. Nếu muốn dùng nguyên hình trong tác phẩm, kiểm tra điều kiện tại trang nguồn. Thư viện không kèm tệp dựng hoạt hình trả phí hoặc giấy phép xuất bản lại hình.
