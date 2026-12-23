@@ -1,5 +1,8 @@
 # Họa phổ tu tiên
 
+**Giấy phép:** Mã nguồn gốc trong `index.html` và `Khung-hinh.js` được cấp phép MIT. Ảnh tham khảo, biểu tượng, dữ liệu và nội dung bên thứ ba không thuộc phạm vi này. Xem [LICENSE](LICENSE).
+
+
 **1.702 mẫu · 2.011 ảnh tham khảo · 24 gợi ý phối cảnh**
 
 ## Cổ trùng
