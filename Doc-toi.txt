@@ -5,6 +5,12 @@ Mở index.html bằng Chrome hoặc Edge. Giữ tệp Khung-hinh.js và các th
 
 Mở thư mục Xem-nhanh để xem bảng 25 mẫu và sổ tra PDF có mục lục tương tác. Trong PDF, bấm vào hình hoặc số nguồn để đến trang gốc. Gõ mã mẫu trong index.html để phát các hiệu ứng.
 
+XEM ẢNH ĐỘNG RIÊNG
+• Mở Ảnh động riêng hoặc thêm #khung vào cuối địa chỉ của index.html. Thả GIF, WebP hoặc APNG từ máy vào vùng xem. Bấm Phát, kéo thanh trượt hoặc dùng phím ← và → khi con trỏ ở vùng xem.
+• Lưu khung PNG giữ kích thước gốc. Thời lượng CSV ghi thời điểm bắt đầu và độ dài mỗi khung tính bằng mili giây. Tốc độ phát trên màn hình không làm đổi bảng này.
+• Tải HTML độc lập để dùng trình xem ở máy khác. Lấy mã JavaScript để nhúng trình xem vào trang riêng. Hai tệp không kèm ảnh hoặc dữ liệu của thư viện. Có thể đổi giao diện trình xem sang tiếng Anh.
+• MIT chỉ áp dụng cho mã nguồn gốc trong index.html và Khung-hinh.js. Ảnh, biểu tượng, dữ liệu và nội dung bên thứ ba, kể cả khi nhúng trong hai tệp này, đều nằm ngoài phạm vi MIT. Xem LICENSE.
+
 CỔ TRÙNG • U001 - U849
 • Mở Cổ trùng để xem 847 biểu tượng PNG nền trong suốt, 34 × 34 px. Mỗi hình có nút 1×, 4× và 8×. Lọc theo cấp chuyển, dáng, lưu phái, vai trò hoặc tông màu.
 • Thử U025 cho bọ cạp, U274 cho Kim Tằm, U061 cho lá cuộn và U773 cho vòng có gai. Mở U703 rồi chọn So với để đặt hai hình rết cùng tên cạnh nhau.
@@ -35,7 +41,9 @@ BIỂU CẢM • E001 - E140
 • Với các mẫu H, bấm Phát rồi chọn 1×, ½× hoặc ¼×. Kéo thanh trượt hoặc giữ Shift và bấm ←, → để xem từng khung. Ba vật phẩm V003, V022 và V031 cũng có bộ điều khiển này.
 • Chọn So sánh trên hai thẻ, kể cả ở hai kho khác nhau. Chọn Đặt cạnh nhau. Khi chọn một thẻ, mục Kỳ vật gợi ý một mẫu cũ để đối chiếu. Các mục khác có thể so với ảnh gốc.
 • Mục Gợi ý phối ghép tám bộ trang phục với linh thú. So theo loài cho thấy mười nhóm biến đổi từ thú thường đến đầu đàn hoặc trùm.
-• Bấm trái tim hoặc ghi chú cho truyện. Những gì bạn nhập được giữ trong trình duyệt tại nơi mở tệp. Trước khi đổi máy hoặc chuyển thư mục, vào Đã lưu rồi bấm Xuất danh sách và ghi chú. Tệp xuất là văn bản để đọc riêng.
+• Bấm trái tim hoặc viết ghi chú cho truyện. Trước khi chuyển máy hoặc đổi thư mục, chọn Đã lưu → Sao lưu JSON. Bản sao gồm mã mẫu, lượt thích và ghi chú. Hãy giữ tệp riêng tư.
+• Ở máy mới chọn Đã lưu → Nhập bản sao JSON, xem trước rồi chọn Thêm vào Đã lưu. Trình nhập giữ nguyên ghi chú hiện có, bỏ qua mã lạ và không nhân đôi mục trùng. Nếu có hai bản khác nhau khi soạn ở hai cửa sổ, mở thẻ đó để chọn bản cần giữ.
+• Xuất danh sách và ghi chú (TXT) tạo bản để đọc kèm nguồn ảnh. Nhịp diễn có nút Xuất CSV riêng trong Thử biểu cảm. JSON không lưu nhịp diễn hoặc vị trí căn nét.
 
 GỢI Ý TRA CỨU
 D001  Thợ rèn       D007  Thợ mộc       D008  Thợ thêu      D009  Thợ đá

@@ -1,9 +1,32 @@
 # Họa phổ tu tiên
 
-**Giấy phép:** Mã nguồn gốc trong `index.html` và `Khung-hinh.js` được cấp phép MIT. Ảnh tham khảo, biểu tượng, dữ liệu và nội dung bên thứ ba không thuộc phạm vi này. Xem [LICENSE](LICENSE).
+Tra mẫu cho một cảnh, đặt hai hình cạnh nhau hoặc xem từng khung của ảnh động. Thư viện chạy ngay trong trình duyệt, kể cả khi mất mạng.
 
+**Phạm vi [MIT](LICENSE) chỉ gồm mã nguồn gốc trong `index.html` và `Khung-hinh.js`.** Ảnh, biểu tượng, dữ liệu và nội dung bên thứ ba đều nằm ngoài phạm vi này, kể cả khi được nhúng trong hai tệp trên.
 
-**1.702 mẫu · 2.011 ảnh tham khảo · 24 gợi ý phối cảnh**
+[Đóng góp và kiểm thử](CONTRIBUTING.md) · [Tích hợp trình xem](docs/frame-player.md)
+
+**English** · [Inspect your own GIF, WebP or APNG offline](docs/frame-player.md). Export a full-size PNG and frame timings, or use `<hoa-pho-player>` in your app. The standalone viewer needs no gallery assets or third-party libraries.
+
+## Bắt đầu
+
+| Bạn muốn làm gì? | Cách mở |
+| --- | --- |
+| Tra 1.702 mẫu, 2.011 ảnh và 24 gợi ý phối cảnh | [Tải ZIP](https://github.com/ntnguyenfpt-bit/Tu-Tien-Phuc-Trang/archive/refs/heads/main.zip), giải nén toàn bộ và mở `index.html` bằng Chrome hoặc Edge. Ở **Theo cảnh**, gõ `ben do duoi lieu` rồi mở **C001** để đổi góc nhìn. |
+| Xem GIF, WebP hoặc APNG của bạn | Mở **Ảnh động riêng** và thả tệp vào khung. Chọn **Tải HTML độc lập** để có một tệp chạy riêng, không kèm tư liệu. |
+| Nhúng trình xem vào trang khác | Chọn **Lấy mã JavaScript**. [Ví dụ tích hợp](docs/frame-player.md) dùng thẻ `<hoa-pho-player>` và một tệp JS, không cần thư viện ngoài. |
+
+### Xem từng khung trên máy
+
+Mở **Ảnh động riêng** trên máy tính hoặc thêm `#khung` vào cuối địa chỉ tệp `index.html`. Chế độ này chỉ cần [index.html](index.html). Trình xem dùng `ImageDecoder` của trình duyệt. Ảnh đứng yên lúc mở. Bấm vào vùng xem rồi dùng **←** và **→** để đổi khung, hoặc kéo thanh trượt. **Lưu khung PNG** giữ nguyên kích thước khung. **Thời lượng CSV** ghi thời điểm bắt đầu và thời lượng từng khung theo mili giây, độc lập với tốc độ phát đang chọn.
+
+Nếu dùng dòng lệnh, từ thư mục repo chạy lệnh sau với Python 3.12 để lấy cùng hai tệp mà không cần mở trình duyệt.
+
+```sh
+python tools/export_player.py ../hoa-pho-player
+```
+
+Mở `hoa-pho-player.html` bằng Chrome hoặc Edge, hoặc dùng `hoa-pho-player.js` trong dự án của bạn. Cả hai giữ thông báo MIT của mã gốc. Tệp người dùng mở và dữ liệu thư viện không đi theo bản xuất.
 
 ## Cổ trùng
 
@@ -117,7 +140,15 @@ Trong thư viện, mở một mẫu H rồi nhấn **Phát**, đổi tốc độ
 
 ## Giữ ghi chú và tra nguồn
 
-Đánh dấu yêu thích hoặc viết trong ô **Ghi chú cho truyện**. Trình duyệt lưu riêng theo nơi mở tệp. Vào **Đã lưu → Xuất danh sách và ghi chú** trước khi chuyển máy, đổi thư mục hoặc xóa dữ liệu trình duyệt. Ghi chú cá nhân không tự đưa lên GitHub.
+Đánh dấu yêu thích hoặc viết trong ô **Ghi chú cho truyện**. Trình duyệt có thể lưu riêng theo nơi mở tệp.
+
+1. Trước khi chuyển máy, đổi thư mục hoặc xóa dữ liệu trình duyệt, chọn **Đã lưu → Sao lưu JSON**. Bản sao gồm mã mẫu, lượt thích và ghi chú của toàn bộ kho, kể cả khi đang lọc.
+2. Ở máy mới, chọn **Nhập bản sao JSON** và xem số mục sắp thêm. Mã không có trong kho được báo riêng. Nếu hai ghi chú khác nhau, trình nhập giữ bản trên máy.
+3. Chọn **Thêm vào Đã lưu**. Nhập lại cùng bản sao sẽ không nhân đôi dữ liệu.
+
+Giữ riêng tệp JSON vì có thể chứa ghi chú cá nhân. **Xuất danh sách và ghi chú (TXT)** tạo bản để đọc kèm nguồn ảnh. Nhịp diễn trong **Thử biểu cảm** có nút **Xuất CSV** riêng. JSON không lưu nhịp diễn hoặc vị trí căn nét.
+
+### Nguồn tư liệu
 
 - [Hướng dẫn và từ khóa](Doc-toi.txt) có các mã gần với hai nhân vật gốc.
 - [Bảng nguồn ảnh](Nguon-anh.csv) ghi 2.011 hàng gồm tên gốc, tên gợi nhớ, đường dẫn và một trang nguồn cho từng ảnh.
